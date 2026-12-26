@@ -16,6 +16,7 @@ All the code was written by Claude, Anthropic's AI, to the wishes and the tests 
 ## Play
 **Mac and Windows:** take the zip from the Releases page and follow [PLAY.txt](PLAY.txt): starting it, the keys, controllers, where your save is.
 The Windows version is a first one. It has been tried only through CrossOver on a Mac, not yet on a real Windows computer. Please report what happens.
+Controllers (Xbox, PlayStation, Nintendo) have so far been tried only with a simulated one.
 
 **iPhone:** there is no ready download. You build it with Xcode and your own Apple account, see below.
 
