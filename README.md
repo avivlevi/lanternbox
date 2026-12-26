@@ -6,6 +6,8 @@ Plays your own copy of Pokémon FireRed as a live 3D diorama: pixel characters i
 
 All the code was written by Claude, Anthropic's AI, to the wishes and the tests of one player.
 
+**This is an alpha.** Expect quite a few bugs.
+
 ## What is different from the original
 - Fights in real time, against wild creatures and trainers: you move the Pokémon yourself. The original's own turn-based fights can be switched on again.
 - Walking in every direction, visible wild creatures, a companion that follows you.
@@ -31,6 +33,9 @@ You need a Mac with Xcode, also for the Windows version. The Windows version nee
 - **iPhone:** write `DEVELOPMENT_TEAM = <your Apple team>` into `ios/Local.xcconfig`, put a name of your own in place of `io.github.avivlevi` in `ios/project.yml`, then `cd ios && xcodegen generate` and open the project in Xcode. You pick the game file inside the app.
 
 `PIPELINE.md` tells how more of the game is converted and how it is checked, `CLAUDE.md` where things are. Many checks need saved states that you have to make yourself.
+
+## Bugs, wishes and your own additions
+Open an issue for a bug or a wish. Pull requests are welcome; the owner looks at each one and decides what goes in. Please never put anything of a game into them: no game files, saves, pictures, music or texts.
 
 ## Credits and licences
 - The code and the scenery of this project: MIT, see `LICENSE`. The scenery and the icon are original, made by the scripts in `tools/`.
