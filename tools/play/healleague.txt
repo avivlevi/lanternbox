@@ -1,0 +1,10 @@
+# the healing in the hall before the league
+state build/ui_kit.state
+badges
+hp 3
+go 13 0 13 12
+k U6 _20
+healing 0 0
+mash 700
+free
+pic healed

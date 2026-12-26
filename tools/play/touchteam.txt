@@ -1,0 +1,38 @@
+# the team, its small list, the pages about one creature and its moves
+state build/ui_kit.state
+k S3 _40
+tap 190 29
+k _150
+screen 0811eba1
+tap 150 40
+k _40
+pic ask
+says SUMMARY
+tap 40 40
+k _40
+pic no
+tap 150 63
+k _40
+tap 190 97
+k _200
+screen 08137ee9
+pic info
+swipe 180 90 -60 0
+k _80
+pic skills
+swipe 180 90 -60 0
+k _80
+pic moves
+tap 180 60
+k _60
+pic detail
+tap 180 60
+k _20
+pic second
+k B3 _60 B3 _100
+screen 0811eba1
+tap 200 150
+k _120
+pic menu
+k B3 _30
+free

@@ -1,0 +1,19 @@
+state build/ui_kit.state
+badges
+say start
+loose 1
+mon 9,60,1000,150,57,58,44,56
+rt 2
+go 3 21 16 6
+free
+pic there
+towards 16 9 200
+stick .3 1 14
+pic seen
+until 1500
+pic fight
+fight 6000
+pic over
+free
+stick .7 .7 40
+pic end

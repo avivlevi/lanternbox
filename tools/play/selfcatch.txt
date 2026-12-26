@@ -1,0 +1,24 @@
+# playing as the creature: the bag closed without using anything, then a ball, and what is caught
+state build/ui_kit.state
+badges
+say start
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+self 1
+only
+calm
+grass 3 19
+expect 1
+press bag
+k _300 B3 _150
+expect 1
+pic closed
+press bag
+k _300 R3 _80 R3 _80
+pic balls
+k D3 _20 A3 _60 A3 _300
+pic throw
+mash 900 3
+waits 3000 400
+free
+pic end

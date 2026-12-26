@@ -1,0 +1,24 @@
+# Rayquaza on the roof of the tower comes once the two others are caught, and nobody stays who was caught; Kyogre in its water
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+rt 2
+go 2 9 9 8
+k _60
+legend 0
+have 382 383
+go 3 1 26 28
+go 2 9 9 8
+k _60
+legend 1
+pic rayquaza
+go 1 87 5 10
+k _60
+legend 0
+unflag 0x82c
+go 1 120 7 7
+k _60
+legend 0
+go 1 3 7 4
+k _60
+legend 1

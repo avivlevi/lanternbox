@@ -1,0 +1,28 @@
+# a potion by a touch, one dragged onto a creature, one thrown away, one given and taken back
+state build/ui_kit.state
+k _30
+write 0x020242DA 2 9
+movie shots/play/handuse/film.mp4 1902x1338
+palm 1 2
+k S3 _50
+touch 6 0
+k _50
+touch 8 0
+k _40
+touch 5 0
+k _120
+carry 6 2 5 1 40
+k _120
+carry 6 0 6 3 40
+k _60
+touch 6 1
+k _30
+touch 8 2
+k _30
+touch 8 1
+k _30
+touch 5 3
+k _150
+palmis 1 -1 0 0
+movie
+pic end

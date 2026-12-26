@@ -1,0 +1,15 @@
+# in the middle of a leader's fight the game asks about a fifth move; when the fight goes on, his ground is still there
+state build/ui_kit.state
+badges
+say start
+mon 4,6,20,250,33,45,43,232
+only
+rt 2
+talk 6 2 1 2
+until 1500
+fight 5000
+pic ask
+mash 1500 3
+until 2400
+pic on
+ground 1

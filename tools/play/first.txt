@@ -1,0 +1,38 @@
+# choosing the first creature: Squirtle comes out, no, it goes back; then Charmander, yes; the rival's Squirtle comes out; ours walks along afterwards
+state build/lab.state
+loose 1
+rt 2
+roam 0 1
+k _30
+towards 6.5 6 200
+towards 9.5 6 200
+stick 0 -1 60
+loose 0
+k _20
+first 0
+k A3 _24
+first 100
+k _46
+first 110
+pic squirtle
+k _60
+first 200 1500 2
+first 0 60
+pic back
+k _30 R16 _8 U4 _16 A3 _70
+first 110
+pic charmander
+first 310 1500 1
+k _20
+pic joy
+first 410 90
+k _400
+first 411 1500 2
+k _40
+pic rival
+mash 700 2
+free
+k _40
+first -1
+mate 1
+pic along

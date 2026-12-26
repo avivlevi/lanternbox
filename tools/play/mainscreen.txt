@@ -1,0 +1,38 @@
+# the app's button "Main screen": nothing that was not saved may get lost, and one can go to and fro between the old game and a new one
+state build/route1.state
+rt 2
+roam 0 0
+home build/play_kept.state 1        # nothing saved yet: the title, not straight into a new game
+back build/play_kept.state
+where 3 19 12 20
+save
+loose 1
+towards 12.5 24.5 200
+k _30
+where 3 19 12 24
+home build/play_kept.state
+pic list
+boot 4000                            # Continue: the saved place
+where 3 19 12 20
+back build/play_kept.state           # and the place that was not saved
+where 3 19 12 24
+save                                 # saved now: the cartridge has to give this one from here on
+home build/play_kept.state
+boot 4000
+where 3 19 12 24
+home build/play_kept.state
+k D4 _20 A4 _60
+boot 20000                           # a new game, up to the bedroom
+where 4 1 6 6
+back build/play_kept.state           # the old game again, the new one is kept
+where 3 19 12 24
+back build/play_kept.state
+where 4 1 6 6
+save                                 # the new game lies over the old one in the cartridge (the original asks first)
+back build/play_kept.state           # still the old game, and saved again it opens as the old game
+where 3 19 12 24
+save
+home build/play_kept.state
+boot 4000
+where 3 19 12 24
+pic end

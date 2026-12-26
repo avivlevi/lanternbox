@@ -1,0 +1,26 @@
+state build/ui_kit.state
+badges
+say start
+item 291 1
+mon 6,60,1000,150,33,45,52,10
+go 3 19
+free
+k S3 _40 D3 _20 D3 _20 A3 _150 R3 _60 D3 _20 D3 _20 A3 _60 A3 _250
+pic case
+k A3 _60 A3 _250
+pic who
+k A3 _200
+pic teach
+k A3 _300
+pic ask
+k A3 _300
+pic moves
+k A3 _400
+pic forgot
+k A3 _300 A3 _300
+pic learned
+k A3 _300 A3 _300 A3 _300
+pic done
+k B3 _200 B3 _200 B3 _200
+free
+pic end

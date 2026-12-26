@@ -1,0 +1,34 @@
+# choosing the first creature in a hurry: a press ends every wait; then it gets a name, and behind the naming screen it still stands there
+state build/lab.state
+loose 1
+rt 2
+roam 0 1
+k _30
+towards 6.5 6 200
+towards 8.5 6 200
+stick 0 -1 60
+loose 0
+k _20
+first 0
+k A3 _22 A3 _14
+first 110
+pic cut
+first 310 1500 1
+k _12 A3 _4
+first 410
+pic chosen
+mash 560
+pic naming
+mash 120
+pic letters
+k S3 _40 A3 _150
+first 410
+pic named
+first 411 1500 2
+pic rival
+mash 700 2
+free
+k _40
+first -1
+mate 1
+pic along

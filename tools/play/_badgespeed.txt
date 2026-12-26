@@ -1,0 +1,15 @@
+# how long a picture takes while a leader's badge goes into the case
+state build/ui_kit.state
+badges
+mon 9,60,1000,150,57,58,44,56
+rt 2
+talk 6 2 1 2
+until 1500
+speed 60
+fight 5000
+speed 200
+press 1
+speed 200
+press 1
+speed 200
+speed 200

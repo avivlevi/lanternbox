@@ -1,0 +1,37 @@
+# the menus made for a hand: trainer, options, saving, the book, with a finger
+state build/ui_kit.state
+badges
+k _30
+movie shots/play/handmenu/film.mp4 932x1356
+palm 1 2
+k S3 _50
+touch 4 3
+k _50
+touch 3 1
+k _30
+touch 4 5
+k _40
+touch 15 2
+k _30
+touch 15 9
+k _30
+touch 3 1
+k _30
+touch 4 4
+k _40
+touch 8 24
+k _200
+free
+k S3 _50
+touch 4 0
+k _60
+pull 9 6 0 -300 10 0
+k _60
+pull 9 6 0 500 10 0
+k _60
+touch 11 4
+k _60
+touch 3 1
+k _40
+movie
+pic end

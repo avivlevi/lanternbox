@@ -1,0 +1,20 @@
+# the ship has sailed: the hero is let through to the quay, and the way into the ship is closed
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+rt 2
+flag 0x84a
+var 0x407e 3
+flag 0x87
+var 0x4053 0
+go 3 5 22 30
+noreplay
+k D20 _30 D20 _60
+pic guard
+mash 900
+free
+k D90 _150
+pic quay
+k D20 _20 D20 _20 D20 _20 D20 _20 D20 _20 D20 _20 D20 _20 D20 _20 D20 _20 D20 _60
+pic quayend
+free

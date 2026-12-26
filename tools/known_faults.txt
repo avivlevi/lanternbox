@@ -1,0 +1,157 @@
+# area  first square, last square (x,y,x,y)   # what was marked
+5.4  4,2,4,3      # basket of flowers on the left end of the counter
+5.4  10,2,10,3    # basket of flowers on the right end of the counter
+4.0  4,4,5,5      # two chairs left of the table
+4.0  8,4,8,5      # chairs right of the table
+4.0  6,0,6,1      # smear above the fridge
+31.0 4,4,4,5      # chairs left of the table
+31.0 7,4,7,5      # chairs right of the table
+1.60 0,0,38,33    # stripes all over the floor
+1.78 0,0,25,7     # upper wall of the arena
+2.10 6,3,9,6      # chain of red boxes
+2.10 7,6,10,9     # counter with a statue
+12.1 0,0,40,12    # glass table and seats
+5.1  8,4,17,12    # inner walls of different height
+13.0 0,3,6,9      # red counter
+13.0 10,2,22,10   # plants and wall on the right
+4.0b 5,4,8,5      # ragged edge under the table with the cloth
+4.0b 5,4,5,4      # yellow carpet dots on the side of a chair
+4.0b 5,5,5,5      # the same, chair below
+4.0b 8,4,8,4      # the same, chair on the right
+4.0b 8,5,8,5      # the same, chair on the right below
+1.60b 10,3,11,4     # stairs that are a flat board
+1.60b 10,14,11,15   # the same on the floor below
+1.78b 2,5,2,9       # horns with loose fragments
+1.78b 10,5,10,9     # the same on the right
+5.1  0,1,0,7      # stepped wall on the left
+5.1  4,1,4,3      # stepped wall
+5.1  8,4,9,6      # stepped wall
+5.1  7,7,7,14     # stepped wall
+5.1  9,7,9,8      # stepped corner
+5.1  5,8,5,12     # stepped wall
+5.1  11,4,11,6    # stepped corner
+5.1  2,12,3,18    # wide wall split into compartments
+2.10b 5,8,6,9     # the back wall jumps forward beside the machine
+1.78c 1,14,5,15   # open slit between the top of the wall and its front
+1.60c 9,5,9,5     # shaded floor stands up as a box
+14.3 1,2,8,6     # white strips over the floor
+14.3 11,2,18,6   # the same in the middle room
+12.0 3,2,8,14    # long brown line over the floor
+6.2 1,0,11,2     # the back wall jumps
+6.2 3,2,11,8     # boulders cut to pieces
+7.5 1,0,15,2     # the back wall jumps
+1.42 10,12,10,13   # only the pot of the plant stands, the leaves lie on the floor
+1.42 6,11,8,12     # inner wall falls to pieces
+1.95 20,7,22,8     # walls without a body
+14.0-a 1,1,1,1     # thin post stands up at the edge of the cupboard
+14.0-a 3,1,4,1     # posts above the sink
+8.2-a 3,1,3,1      # post beside the shelf
+8.2-a 7,1,7,1      # stripes across the window
+39.0-a 0,0,14,2    # the wrong wall behind the shelf
+4.1-b 8,4,8,4      # the rim of the carpet stands up like a black fence
+12.0-b 23,20,23,20 # the white dots of the statue's foot lie on the floor
+1.10-b 3,4,4,7     # holes in the table top
+1.42-b 4,30,6,30   # a slit in the table top
+1.45-b 5,23,9,23   # a slit in the table top
+2.10-b 17,10,17,10 # a line stands up beside the flap of the counter
+10.19-b 0,6,0,6    # the sofa is a frame without a seat
+1.95-b 1,16,2,18   # sacks grow into posts
+5.0-b 0,6,10,6     # grey dots of the plant's outline lie around it on the floor
+5.1-c 5,2,14,7     # the rim of the walls lies on the floor behind them
+10.16-c 8,3,9,4    # trees behind each other are bent, a sliver stands between them
+2.10-d 6,9,6,9      # a line of floor runs through the box between the counter and the wall
+1.95-e 4,1,8,3     # spikes grow from the sacks onto the wall
+1.95-e 7,24,9,26   # the same in another room
+1.89-e 7,1,8,3     # the same from the gravestones
+1.59-e 27,10,28,12 # the same from the boulders
+1.60-e 30,14,30,16 # the same from a boulder
+5.4-l 0,8,0,8    # the black corner outside the room stands up and eats the floor
+5.3-l 0,7,0,7    # the same in the shop
+5.3-l 10,7,10,7    # the same on the right
+5.3-l 0,1,0,1    # crack and zigzag lines across the slanted corner
+10.16-b 4,2,9,2    # the crowns of the bushes in the last row are missing
+1.5-w 17,1,17,6    # hollow wall
+1.54-o 12,0,14,2    # sliver of wall in the darkness
+1.62-o 0,0,1,2    # gap at the post
+1.62-o 36,0,37,3    # gap at the post
+1.62-o 24,5,25,7    # step in the wall tops
+1.62-o 0,22,1,24    # step in the wall tops
+1.59-o 31,31,31,33    # hollow wall
+1.114-o 21,24,21,25    # hollow wall
+1.114-o 28,12,28,14    # hollow wall
+5.3-o 0,0,1,2    # slanted wall too high
+13.0-o 0,0,1,2    # slanted wall too high
+32.0-o 0,0,1,2    # slanted wall too high
+10.16-o 0,0,1,1    # dashes
+14.9-o 0,8,2,9    # lines on the couch
+1.95-o 38,3,38,5    # floating bar
+1.95-o 43,3,43,5    # torn barrel
+14.4-o 2,0,2,1    # folded fridge
+1.50-o 24,8,24,9    # end of a wall on the floor
+1.51-o 34,6,34,7    # end of a wall on the floor
+12.0-o 0,4,0,7    # slits in the wall's side
+30.0-o 4,4,8,7    # tank
+1.95-p 12,37,20,38    # the last rows of floor hidden behind the wall
+1.95-p 27,15,29,16    # machines without a top
+1.95-p 28,35,30,35    # blue strip floating over the machine
+1.51-p 7,19,8,20    # black end of a door
+1.45-p 13,13,13,15    # stair rail jumps in the middle
+14.9-p 1,8,1,10    # small statue in two pieces
+11.0-p 0,2,0,2    # pot torn by the box before it
+1.62-p 34,29,34,30    # foot of the stairs
+1.62-p 1,3,8,8    # rows of machines
+1.57-p 5,6,5,8    # machine
+1.8-p 21,5,21,5    # waste basket
+14.3-p 14,7,15,7    # lamp on the wall
+30.0-p 5,4,6,5    # laboratory computer
+9.3-p 5,3,6,4    # flat seat
+9.3-p 7,5,7,6    # flat seat
+14.9-p 7,4,8,5    # flat seat
+10.8-p 6,9,6,11    # flat couch
+1.42-q 18,3,18,3    # hollow box, open at the back
+1.43-q 17,2,17,2    # hollow box, open at the back
+13.0-q 8,2,8,2    # hollow box, open at the back
+14.4-q 7,4,7,4    # hollow box, open at the back
+2.8-q 8,7,8,8    # hollow box, open at the back
+35.4-q 5,4,7,4    # hollow box, open at the back
+5.5-q 4,3,4,3    # hollow box, open at the back
+1.47-m 31,1,33,3    # staircase up without steps
+1.50-m 26,1,28,3    # staircase up without steps
+1.89-m 2,9,4,11    # staircase up without steps
+4.0-m 11,1,12,3    # staircase up without steps
+10.8-m 0,1,2,3    # staircase up without steps
+1.6-m 3,2,4,3    # staircase down stands up like a block
+1.7-m 19,2,20,3    # staircase down stands up like a block
+6.1-m 9,7,10,9    # staircase down stands up like a block
+14.1-m 8,1,9,3    # staircase down stands up like a block
+4.1-m 8,1,9,3    # staircase down stands up like a block
+1.47-m 1,3,6,7    # reception counter in two heights
+1.53-m 9,3,12,5    # reception counter in two heights
+2.58-m 0,0,16,4    # wall with safe and corner posts
+10.9-m 0,1,0,3    # rail end folded up on the wall
+1.55-m 12,4,12,7    # end of a wall open towards the dark
+1.45-n 13,13,13,15    # stair rail
+1.9-n 8,2,20,5    # sunken roof of the ship's upper house
+4.3-n 8,4,10,5    # ball floats behind the table, the hero stands in the air before it
+31.1-n 3,3,5,7    # chair and desk
+10.8-r 0,6,2,8    # end of the couch
+1.42-s 19,18,23,21    # upper edge of the gate
+10.0-s 0,9,0,10    # flat white sofa
+10.0-s 12,9,12,10    # flat white sofa
+7.5-s 7,4,9,7    # starting block without edges
+33.0-s 11,5,11,6    # seat of the armchair broken
+30.0-s 0,8,3,9    # pair of plants as one box
+11.2-s 0,8,1,9    # pair of plants as one box
+12.2-s 0,8,1,9    # pair of plants as one box
+28.0-s 13,9,14,10    # pair of plants as one box
+6.0-s 24,8,25,9    # pair of plants as one box
+1.9-s 15,2,19,6    # the ship's railing lies on the deck, one square of it stands
+1.9-s 9,6,9,7    # deck chair lies flat on the deck
+1.9-s 8,7,8,7    # dark slivers under the round table
+2.10-u 0,8,0,10    # the wall lies on top of the machine
+7.6-s 8,1,8,3    # white patch at the foot of the wall
+12.2-s 0,4,0,4    # the hero stands in the air
+1.80-s 4,2,6,2    # the hero stands in the air
+3.1-c 23,25,29,26    # ground and grey shadow in the corners of the health centre
+3.2-c 26,16,31,18    # ground and grey shadow in the corners of the shop
+6.5-c 14,6,14,6    # the man sinks into the stool

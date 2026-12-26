@@ -1,0 +1,20 @@
+# drawings that are meant to be flat (floor patterns, papers, shadows) or painted on something. Each was looked at by eye.
+4ecc 317 31f   # building plans on the table
+4f2c 2ca 2b8 2ba 2c8   # paving and earth
+50c4 321 323-325   # floor drawing of the arena
+4d4c 294 2b9   # machine top, name plate of a statue
+4f44 294   # strip of the counter
+4f14 2cc   # table cloth
+4ca4 297   # name plate of a statue
+4d7c 28a 2c0-2c1 2c8   # shadows, buttons
+4c8c 2d3   # paper on the counter
+4be4 362 32f   # name plates
+4f74 30f-310 2c0   # display cases, couch
+5094 292 2b9
+4eb4 28a   # lid of the machine
+4bb4 025 031 006 085 0e0 128   # rug, sinks, steps, table, screen
+4c74 28c   # pillow
+4cbc 289 28a   # arrows on the floor
+4bcc 2a5   # paper
+4c2c 2a3 2b8   # shadow, handrail
+4d34 2a8   # striped bin

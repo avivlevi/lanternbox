@@ -1,0 +1,15 @@
+# playing as the creature: running away from a wild one
+state build/ui_kit.state
+badges
+say start
+mon 143,30,500,0,33,29,34,111
+self 1
+calm
+grass 3 19
+expect 1
+k L60
+press run
+fight 900
+free
+k L40 R40
+pic end

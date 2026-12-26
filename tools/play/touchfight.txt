@@ -1,0 +1,9 @@
+state build/ui_fight.state
+k _20 A3 _400
+pic acts
+tap 150 125
+k _30
+pic moves
+tap 120 125
+k _30
+pic used

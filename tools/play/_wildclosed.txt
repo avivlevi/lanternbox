@@ -1,0 +1,11 @@
+# on the closed phone (tools/all.sh gives its shape and where the thumbs lie): the strip must not cover the hero
+state build/ui_kit.state
+badges
+say start
+mon 5,16,12,0,52,10,232,45
+only
+calm
+grass 3 19 1
+rt 2
+seen 47
+pic after

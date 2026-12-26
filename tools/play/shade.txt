@@ -1,0 +1,11 @@
+state build/area_3.0.state
+go 3 0
+free
+loose 1
+roam 0 0
+towards 11.5 9 400 1
+towards 11.5 8.6 60
+light 0
+towards 11.5 5.6 120 1
+light 55
+pic shade

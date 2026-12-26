@@ -1,0 +1,14 @@
+# only for pictures: the team laid out, for every shape of the screen (HD_SHAPE, HD_FOLD)
+state build/lass.state
+say start
+mon 25,18,120,0,84,98,45,86
+party 143,20;17,20;6,40;130,22;1,9
+write 33702818 2 0
+self 1
+rt 1
+until 1500
+k .420
+press back
+choosing 1
+pic open
+press down

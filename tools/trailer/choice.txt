@@ -1,0 +1,18 @@
+# for the trailer (tools/trailer.sh): three balls on a table
+state build/lab.state
+loose 1
+rt 2
+k _30
+towards 6.5 6 200
+towards 9.5 6 200
+music 0
+rec shots/promo/choice.mp4 1920 1080
+near 1.1 .85 200
+stick 0 -1 60
+k _40
+k A3 _110
+first 110
+k _200
+k A3 _130 A3 _90
+k _240
+rec

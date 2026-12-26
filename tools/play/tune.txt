@@ -1,0 +1,6 @@
+# a wild fight and a trainer's end with the song of victory: it is never hurried, although the original runs ten pictures at a time behind it
+state build/lass.state
+mon 19,17,120,0,33,98,158,116
+rt 2
+until 1500
+tune 1500 1

@@ -1,0 +1,11 @@
+# how long a picture takes at the phone's sharpness while mewtwo is met: dark and rising, the place opening, its name, the fight
+state build/leg_mewtwo.state
+until 1500
+k _30
+speed 60
+k _30
+speed 90
+k _30
+speed 90
+k _80
+speed 200

@@ -1,0 +1,15 @@
+state build/ui_kit.state
+badges
+say start
+mon 25,60,1000,110,85,98,86,21
+k _7
+talk 3 26 12
+mash 560
+expect 0
+k _400
+pic menu
+mash 1500 9
+expect 0
+mash 1500
+free
+pic end

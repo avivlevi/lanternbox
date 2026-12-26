@@ -1,0 +1,25 @@
+# legendary creatures wait in their places (all but the first three after the league, which 'badges' sets)
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+rt 2
+go 1 4 52 3
+k _60
+legend 1
+pic mew
+go 1 109 34 38
+k _60
+legend 1
+pic celebi
+go 1 3 7 4
+k _60
+legend 1
+pic jirachi
+go 1 96 11 4
+k _60
+legend 1
+pic regirock
+go 1 113 12 16
+k _60
+legend 1
+pic regice

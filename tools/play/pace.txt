@@ -1,0 +1,10 @@
+# a whole day passes in 24 minutes of play: after one minute the clock stands two and a half further, here from day into evening
+state build/ui_kit.state
+badges
+go 3 1 26 27
+noreplay
+clock 33.5
+part 1
+k _3600
+part 2
+pic evening

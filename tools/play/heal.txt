@@ -1,0 +1,11 @@
+# the healing in a Pokemon Center: heal
+state build/ui_kit.state
+badges
+say start
+hp 3
+go 5 4 7 4
+k U6 _20
+healing 0 0
+mash 700
+free
+pic healed

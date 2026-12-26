@@ -1,0 +1,14 @@
+# the last blow brings a level and a fifth move: first the question, then the prizes after all
+state build/lass.state
+say start
+mon 4,18,120,0,33,45,52,232
+rt 2
+until 1500
+fight 5000
+pic ask
+film a 40
+mash 1500 3
+film
+free
+prize
+pic end

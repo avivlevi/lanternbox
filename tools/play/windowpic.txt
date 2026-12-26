@@ -1,0 +1,11 @@
+# other windows with a picture: a creature one may choose, a fossil in the museum
+state build/ui_kit.state
+go 14 2 5 4
+k U3 _20 A3 _160
+shows
+pic dojo
+state build/ui_kit.state
+go 6 0 4 5
+k U3 _20 A3 _160
+shows
+pic fossil

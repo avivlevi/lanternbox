@@ -1,0 +1,20 @@
+# the last blow on a wild one brings a new shape: the list comes before it and waits as well
+state build/ui_kit.state
+badges
+say start
+mon 4,15,5,0,52,10,108,43
+only
+calm
+grass 3 19
+rt 2
+waits 5000 600
+pic e0
+k _200
+pic e1
+k _400
+pic e2
+mash 1500
+free
+prize
+k _60
+pic end

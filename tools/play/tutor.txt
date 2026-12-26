@@ -1,0 +1,17 @@
+# the old man of the second town shows how to catch: in the world, with our ceremony, and the story goes on
+state build/viridian.state
+party 4,8
+var 0x4051 1
+flag 0x829
+go 3 1 20 12
+k U4 _30
+k U60
+mash 1010
+pic begins
+catching 4
+waits 900 200
+k _60
+free
+mate 1
+where 3 1
+pic end

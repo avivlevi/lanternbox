@@ -1,0 +1,15 @@
+state build/ui_kit.state
+badges
+say start
+mon 4,3,10,5,45
+only
+rt 2
+talk 6 2 1 2
+until 1500
+pic fight
+every x 300 1500
+fight 3000
+mash 900
+pic over
+free
+pic end

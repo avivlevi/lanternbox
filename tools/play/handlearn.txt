@@ -1,0 +1,25 @@
+# a machine taught to a creature that knows four moves
+state build/ui_kit.state
+badges
+item 139 5
+item 142 3
+mon 25,14,0,0,15,57,19,70@2
+mon 1,14,0,0,33@1
+hold 0 13
+write 0x02021D18 4 1
+call 0x0804037C 0x02024478 45 0x02021D18
+write 0x02024029 1 4
+k _30
+movie shots/play/handlearn/film.mp4 932x1356
+palm 1 2
+k S3 _50
+touch 7 2
+k _40
+touch 6 0
+k _40
+touch 8 0
+k _30
+touch 5 0
+k _260
+movie
+pic end

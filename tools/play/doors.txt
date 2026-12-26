@@ -1,0 +1,15 @@
+# in and out of a house without standing still in the dark: a passage takes about half a second (it was two), and the hero walks on
+state build/ui_kit.state
+badges
+clock 10
+loose 1
+go 3 0 6 10
+free
+towards 6.5 9.4 60
+stick 0 -1 110
+passage 8 45
+pic inside
+towards 4.5 8.9 90
+stick 0 1 130
+passage 8 45
+pic outside

@@ -1,0 +1,12 @@
+# the first of the team had fainted: the second one walks along, goes into its ball, and the first comes out
+state build/ui_kit.state
+badges
+hp 0,9
+go 5 4 7 8
+k U70 _70
+mate 1
+healing 0 0 1
+mash 700
+free
+mate 1
+pic healed

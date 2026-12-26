@@ -1,0 +1,50 @@
+name: Lanternbox
+options: {bundleIdPrefix: io.github.avivlevi, deploymentTarget: {iOS: "17.0"}}
+configFiles: {Debug: Signing.xcconfig, Release: Signing.xcconfig}   # the Apple team, see there
+settings:
+  base:
+    SWIFT_VERSION: "5"
+    CLANG_CXX_LANGUAGE_STANDARD: c++17
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Lanternbox:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Assets.xcassets
+      - {path: ../src/engine.cpp}
+      - {path: ../src/engine.h}
+      - {path: ../assets, type: folder, buildPhase: resources}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.avivlevi.lanternbox
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GCC_OPTIMIZATION_LEVEL: "2"
+        CLANG_ENABLE_OBJC_ARC: YES
+        GCC_WARN_INHIBIT_ALL_WARNINGS: YES
+        OTHER_CFLAGS: -DBUILD_STATIC -DHAVE_FREELOCALE -DHAVE_FUTIMENS -DHAVE_FUTIMES -DHAVE_LOCALE -DHAVE_LOCALTIME_R -DHAVE_NEWLOCALE -DHAVE_PTHREAD_CREATE -DHAVE_PTHREAD_SETNAME_NP -DHAVE_SETLOCALE -DHAVE_SNPRINTF_L -DHAVE_STRDUP -DHAVE_STRLCPY -DHAVE_STRNDUP -DHAVE_STRTOF_L -DHAVE_USELOCALE -DHAVE_VASPRINTF -DHAVE_XLOCALE -DM_CORE_GBA -DUSE_PTHREADS -D_DARWIN_C_SOURCE -DGLES_SILENCE_DEPRECATION
+        HEADER_SEARCH_PATHS: [$(SRCROOT)/../third_party/mgba/include, $(SRCROOT)/../third_party/mgba-iphoneos/include, $(SRCROOT)/../src]
+        "LIBRARY_SEARCH_PATHS[sdk=iphoneos*]": $(SRCROOT)/../third_party/mgba-iphoneos
+        "LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]": $(SRCROOT)/../third_party/mgba-iphonesimulator
+        "EXCLUDED_ARCHS[sdk=iphonesimulator*]": x86_64
+        OTHER_LDFLAGS: -lmgba
+    dependencies: [{sdk: OpenGLES.framework},{sdk: GameController.framework},{sdk: AVFoundation.framework},{sdk: UIKit.framework},{sdk: QuartzCore.framework},{sdk: CoreGraphics.framework},{sdk: CoreText.framework},{sdk: Foundation.framework},{sdk: AVFAudio.framework},{sdk: UniformTypeIdentifiers.framework}]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Lanternbox
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        CFBundleURLTypes: [{CFBundleURLName: io.github.avivlevi.lanternbox, CFBundleURLSchemes: [lanternbox]}]
+        ITSAppUsesNonExemptEncryption: false
+        UIRequiresFullScreen: false
+        UIStatusBarHidden: true
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait,UIInterfaceOrientationLandscapeLeft,UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait,UIInterfaceOrientationPortraitUpsideDown,UIInterfaceOrientationLandscapeLeft,UIInterfaceOrientationLandscapeRight]
+        UIApplicationSceneManifest: {UIApplicationSupportsMultipleScenes: false, UISceneConfigurations: {UIWindowSceneSessionRoleApplication: [{UISceneConfigurationName: Default, UISceneDelegateClassName: SceneDelegate}]}}

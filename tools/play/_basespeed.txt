@@ -1,0 +1,13 @@
+# the ordinary game at the phone's sharpness, to compare the ceremonies with
+state build/lab.state
+k _60
+speed 100
+state build/ui_kit.state
+k _60
+speed 100
+go 3 19
+k _60
+speed 100
+go 3 3
+k _60
+speed 100

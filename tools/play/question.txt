@@ -1,0 +1,5 @@
+state build/ui_mart.state
+k L20 _20 U8 _10 A3 _200 A3 _250 A3 _60 U3 _10 A3 _90
+pic a
+k B3 _60 B3 _60
+pic b

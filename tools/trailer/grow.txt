@@ -1,0 +1,15 @@
+# for the trailer (tools/trailer.sh): Wartortle becomes Blastoise, by night
+state build/ui_kit.state
+badges
+mon 8,35,1,0,55,44,110,57
+only
+clock 50
+calm
+grass 3 19
+press 1
+rt 2
+music 0
+rec shots/promo/grow.mp4 1920 1080
+near 1.1 .92 700
+evo 9 0 0
+rec

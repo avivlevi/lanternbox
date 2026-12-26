@@ -1,0 +1,17 @@
+# film: from the fight into the bag, the ball, the page of a new kind, Continue, and back to the walk
+state build/ui_kit.state
+badges
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+luck 5
+grass 3 19
+rec shots/film/endcatch.mp4 1280 902
+k _150
+press bag
+k _200 R3 _80 R3 _80 D3 _20 A3 _60 A3
+k _900
+press go
+k _400
+rec

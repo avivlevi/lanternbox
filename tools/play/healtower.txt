@@ -1,0 +1,10 @@
+# the healing in Trainer Tower
+state build/ui_kit.state
+badges
+hp 3
+go 2 10 4 11
+k U6 _20
+healing 0 0
+mash 700
+free
+pic healed

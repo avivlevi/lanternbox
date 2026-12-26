@@ -1,0 +1,30 @@
+# the boxes made for a hand: two creatures dragged in, one moved, one looked at, one taken back
+state build/ui_pc.state
+k L20 _20 U8 _10 A3 _120 A3 _120 A3 _200
+palm 0 2
+tap 100 60
+k _100
+tap 100 60
+k _200
+movie shots/play/handbox/film.mp4 932x1356
+palm 1 2
+tap 60 30
+k _120
+carry 5 2 12 7 40
+k _50
+carry 5 3 12 0 40
+k _50
+carry 12 7 12 14 30
+k _40
+touch 12 14
+k _60
+touch 3 1
+k _40
+carry 12 0 13 4 40
+k _50
+pull 12 20 -240 0 10 0
+k _50
+touch 1 1
+k _200
+movie
+pic end

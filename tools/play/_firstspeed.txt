@@ -1,0 +1,22 @@
+# how long a picture takes while the first creature comes out; the quiet laboratory first. Use: HD_SHAPE=1920x2712 HD_RS=.55
+state build/lab.state
+loose 1
+rt 2
+roam 0 1
+k _30
+towards 6.5 6 200
+towards 8.5 6 200
+stick 0 -1 60
+loose 0
+k _20
+speed 60
+k A3
+speed 150
+first 200 1500 2
+first 0 60
+k _30 R16 _8 U4 _16 A3
+speed 150
+first 200 1500 2
+first 0 60
+k _30 R16 _8 U4 _16 A3
+speed 150

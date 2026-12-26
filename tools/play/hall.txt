@@ -1,0 +1,11 @@
+# the Hall of Fame as whoever watches sees it: stage, everybody comes out, the list, saving, and on outside. Then once more with a finger that keeps pressing
+state build/ui_kit.state
+party 6,62;18,58;34,57;131,58;65,57;143,59
+badges
+go 1 80
+hall
+state build/ui_kit.state
+party 6,62;18,58;34,57
+badges
+go 1 80
+hall 1

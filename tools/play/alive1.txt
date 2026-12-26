@@ -1,0 +1,36 @@
+# the grass is full before the hero comes near it, and nobody appears or vanishes before his eyes, neither walking nor running
+state build/ui_kit.state
+badges
+clock 12
+go 3 19 12 37
+calm
+noreplay
+k _30
+alive 4 16
+pic route1
+k U60 _10
+alive 3 16
+pic up
+k _600
+alive 3 16
+k D70 _10
+alive 1 16
+pic pallet
+# running the whole way down, over ledges and over the border into the town
+go 3 19 13 2
+noreplay
+calm
+k _60
+alive 0 16
+pic top
+k D90
+alive 0 16
+pic middle
+k D90
+alive 0 16
+k L40 D90
+alive 0 16
+pic lower
+k R40 D90
+alive 0 16
+pic end

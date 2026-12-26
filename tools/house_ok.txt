@@ -1,0 +1,54 @@
+# findings of tools/houses.py that were looked at on 2026-12-24, original beside ours: area kind x,y dots. A note counts only as long as the finding does not grow
+1.0 gap 0,8 46   # a few dots at a cut corner, a door step or behind something that stands before it
+1.0 gap 5,9 320   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.10 shadow 29,30 25   # a line between two houses that touch
+3.10 shadow 37,30 25   # a line between two houses that touch
+3.10 gap 35,5 272   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.10 gap 17,9 39   # the row behind the ridge of the roof
+3.10 gap 18,9 39   # the row behind the ridge of the roof
+3.10 gap 19,9 39   # the row behind the ridge of the roof
+3.10 gap 20,9 39   # the row behind the ridge of the roof
+3.10 gap 21,9 39   # the row behind the ridge of the roof
+3.10 gap 22,9 39   # the row behind the ridge of the roof
+3.10 gap 23,9 39   # the row behind the ridge of the roof
+3.10 gap 24,9 39   # the row behind the ridge of the roof
+3.10 gap 25,9 39   # the row behind the ridge of the roof
+3.10 gap 26,9 39   # the row behind the ridge of the roof
+3.10 gap 27,9 39   # the row behind the ridge of the roof
+3.10 gap 28,9 39   # the row behind the ridge of the roof
+3.10 gap 43,11 19   # a few dots at a cut corner, a door step or behind something that stands before it
+3.10 gap 35,52 272   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.14 gap 16,12 16   # a few dots at a cut corner, a door step or behind something that stands before it
+3.15 shadow 23,26 31   # a line between two houses that touch
+3.16 shadow 20,5 31   # a line between two houses that touch
+3.16 gap 16,6 16   # a few dots at a cut corner, a door step or behind something that stands before it
+3.2 shadow 22,5 34   # a line between two houses that touch
+3.2 gap 12,15 16   # a few dots at a cut corner, a door step or behind something that stands before it
+3.20 gap 14,22 16   # a few dots at a cut corner, a door step or behind something that stands before it
+3.20 gap 19,46 272   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.20 gap 6,51 272   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.23 gap 25,38 272   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.24 gap 13,5 272   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.3 gap 30,28 20   # a few dots at a cut corner, a door step or behind something that stands before it
+3.30 gap 14,21 224   # the entrance under the roof is a real room: its dark drawing is not on a wall
+3.34 gap 24,15 294   # a few dots at a cut corner, a door step or behind something that stands before it
+3.34 gap 22,15 14   # a few dots at a cut corner, a door step or behind something that stands before it
+3.34 gap 26,15 14   # a few dots at a cut corner, a door step or behind something that stands before it
+3.41 gap 4,4 39   # a few dots at a cut corner, a door step or behind something that stands before it
+3.41 gap 12,4 39   # a few dots at a cut corner, a door step or behind something that stands before it
+3.5 gap 22,36 51   # a few dots at a cut corner, a door step or behind something that stands before it
+3.5 gap 24,36 60   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 shadow 37,20 24   # a line between two houses that touch
+3.6 gap 9,8 80   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 gap 17,8 80   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 gap 17,14 24   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 gap 11,14 64   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 gap 15,14 64   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 gap 38,19 18   # a few dots at a cut corner, a door step or behind something that stands before it
+3.6 gap 31,20 18   # a few dots at a cut corner, a door step or behind something that stands before it
+3.62 gap 55,5 918   # a few dots at a cut corner, a door step or behind something that stands before it
+3.62 gap 62,5 330   # a few dots at a cut corner, a door step or behind something that stands before it
+3.62 gap 61,6 18   # a few dots at a cut corner, a door step or behind something that stands before it
+3.8 gap 5,9 23   # a few dots at a cut corner, a door step or behind something that stands before it
+3.9 gap 6,5 31   # a few dots at a cut corner, a door step or behind something that stands before it
+3.9 gap 16,5 31   # a few dots at a cut corner, a door step or behind something that stands before it

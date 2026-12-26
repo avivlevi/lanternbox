@@ -1,0 +1,12 @@
+# the same, shortened by a press while it is still on the way into its ball
+state build/ui_kit.state
+badges
+hp 3
+go 5 4 7 8
+k U70 _70
+mate 1
+healing 28 0 1
+mash 700
+free
+mate 1
+pic healed

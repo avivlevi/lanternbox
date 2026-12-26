@@ -1,0 +1,31 @@
+# the boxes on the open phone: out of the first column into the team, slowly, and the box stays the same; held at the arrow it turns
+state build/ui_pc.state
+k L20 _20 U8 _10 A3 _120 A3 _120 A3 _200
+palm 0 2
+tap 100 60
+k _100
+tap 100 60
+k _200
+movie shots/play/handboxopen/film.mp4 1902x1338
+palm 1 2
+tap 60 30
+k _120
+carry 5 2 12 7 40
+k _50
+carry 5 3 12 0 40
+k _50
+carry 12 7 12 14 30
+k _40
+touch 12 14
+k _60
+touch 3 0
+k _40
+carry 12 0 13 4 90
+k _50
+palmis 1 2 0 0 -1 5
+carry 12 14 14 1 60
+k _10
+touch 1 1
+k _200
+movie
+pic end

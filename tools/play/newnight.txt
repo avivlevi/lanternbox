@@ -1,0 +1,20 @@
+# by night Hoothoot is out on Route 2, a sweet scent brings one: caught, stored, and still there after the game was loaded again
+state build/ui_kit.state
+badges
+say start
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+night 1 1
+grass 3 20
+foe 163 286 290
+pic fight
+press bag
+k _200 R3 _80 R3 _80
+k D3 _20 A3 _60 A3 _300
+mash 900 3
+hurry 3000
+free
+last 163 286 290
+pic end

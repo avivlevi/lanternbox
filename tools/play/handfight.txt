@@ -1,0 +1,27 @@
+# the bag in the middle of a fight, a ball with one touch
+state build/ui_kit.state
+badges
+item 4 5
+item 139 3
+mon 25,60,1000,60,85,98,86,21
+only
+calm
+go 1 120 7 7
+k _60
+legend 1 1
+mash 300
+until 600
+k _400
+movie shots/play/handfight/film.mp4 1338x1902
+palm 1 2
+k _30
+press bag
+k _160
+touch 7 1
+k _30
+touch 6 0
+k _30
+touch 8 0
+k _400
+movie
+pic end

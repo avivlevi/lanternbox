@@ -1,0 +1,41 @@
+# the special things in the bag with a finger: the flute, the map, the cases of machines and berries
+state build/ui_kit.state
+badges
+k S3 _40
+tap 200 44
+k _200
+swipe 180 60 -60 0
+k _60
+tap 150 14
+k _60
+pic flute
+tap 200 100
+k _200
+pic played
+tap 150 40
+k _100
+pic on
+tap 150 40
+k _100
+tap 200 100
+k _30
+screen 8107EE1
+tap 150 27
+k _60
+tap 200 100
+k _250
+pic map
+tap 147 60
+k _200
+pic mapthere
+tap 201 138
+k _250
+pic mapaway
+tap 150 41
+k _60
+tap 200 100
+k _300
+pic machines
+tap 150 41
+k _80
+pic machine

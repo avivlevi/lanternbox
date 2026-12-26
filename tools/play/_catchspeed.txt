@@ -1,0 +1,17 @@
+# how long a picture takes while the ball rocks, on the page of the new kind and in the case of the badges
+state build/ui_kit.state
+badges
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+grass 3 22 1
+k _170
+speed 60
+press bag
+k _200 R3 _80 R3 _80
+k _25
+k A3 _60 A3 _120
+speed 200
+speed 200
+speed 200

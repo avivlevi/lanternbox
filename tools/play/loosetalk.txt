@@ -1,0 +1,16 @@
+state build/ui_kit.state
+badges
+say start
+loose 1
+talk 3 0 1 0 1
+free
+pic beside
+stick -.7 -.7 30
+stick .5 .5 14
+pic near
+k _10 S3 _40
+locked 1
+pic menu
+k B3 _60
+locked 0
+pic after

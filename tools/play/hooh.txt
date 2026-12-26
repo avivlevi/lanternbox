@@ -1,0 +1,12 @@
+# Ho-Oh on the top of Navel Rock, under the open sky
+state build/ui_kit.state
+badges
+mon 25,80,1000,170,85,98,86,21
+rt 2
+go 2 37 9 15
+noreplay
+k U60 _30 U60 _60 U60 _60
+mash 500
+pic meet
+until 300
+pic fight

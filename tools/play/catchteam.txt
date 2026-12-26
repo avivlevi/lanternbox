@@ -1,0 +1,34 @@
+state build/ui_kit.state
+badges
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+party 16,12;43,11
+calm
+grass 3 22 1
+k _170
+say a kind never caught before: throw, shakes without light, its page with Continue and Nickname
+press bag
+k _200 R3 _80 R3 _80
+k _25
+# the ball that always holds: this scene must not hang on luck
+k D3 _20 A3 _60 A3
+catching 4
+k _260
+pic page
+say a name of its own: the original's screen for it, then its place in the team
+press name
+k _200
+pic letters
+k A3 _20 R3 _20 A3 _20 S3 _30 A3 _30
+k _150
+pic team
+k _300
+expect 0
+say four in the team, and the last one is called AB
+must 0x02024029 1 4
+must 0x020243B8 1 0xBB
+must 0x020243B9 1 0xBC
+must 0x020243BA 1 0xFF
+mate 1
+pic end

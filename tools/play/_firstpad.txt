@@ -1,0 +1,26 @@
+# the first creature on the closed phone: whoever plays must see it above the buttons
+state build/lab.state
+loose 1
+rt 2
+roam 0 1
+k _30
+towards 6.5 6 200
+towards 8.5 6 200
+stick 0 -1 60
+loose 0
+k _20 A3 _100
+first 110
+pic bulbasaur
+first 200 1500 2
+first 0 60
+k _30 R16 _8 U4 _16 A3 _100
+first 110
+pic squirtle
+first 200 1500 2
+first 0 60
+k _30 R16 _8 U4 _16 A3 _100
+first 110
+pic charmander
+first 310 1500 1
+k _30
+pic joy

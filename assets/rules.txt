@@ -1,0 +1,3039 @@
+# How single art tiles become 3D. One line each:  tileset  tile[-tile]  kind  [model]  [scale]
+# tileset = last four digits of its address (shown by tools/pipeline.py), kinds: flat tree water card block tall flower wall stack
+#           hedge posth postv railh railv ledge cliff table model.   "model" places one of our own Blender shapes from assets/.
+4d04 29b up
+4d04 2a2-2a4 up
+# rooms: "up" = stands upright (plants), "front N" = its lowest N rows are the front and the rest is the top, "rows FFTT.." = row by row (T top, t top with only painted things on it, F front, . floor), "box" = solid body, "slant" = side wall that comes towards us, "hang" = painted on the wall, "cut" = bands from the top, each ending on a line from left to right
+# 4bb4 shared indoor art
+4bb4 073-074 rows TTTTFFFFFFFFFFFF
+4be4 36e flat
+4be4 28c up
+4be4 294 up
+4bcc 2b5-2b6 up
+4f5c 281-282 up
+4f5c 289-28a up
+4c8c 293-294 up
+4c8c 29b-29c up
+4c8c 29f up
+4c8c 2ab-2ac front 16
+4c8c 2b3-2b4 front 16
+4c8c 2a3-2a4 front 0
+4c74 283-285 front 0
+4c74 28b-28d front 0
+4c74 293-295 front 4
+4c8c 28b-28c front 0
+4c8c 2ba front 0
+4c8c 283-284 front 16
+4c8c 287 front 16
+4c8c 2a8-2aa front 0
+4c8c 2b0-2b2 front 11
+4be4 29e-29f hang
+4be4 2d0 cut .:0-8,F:9-13,D
+4be4 2d1 rows ........FFFFFFFF
+4be4 2d8 cut D:9-16,F
+4be4 2d9 rows FFFFFF..........
+4be4 2e0 rows FFFFFFFF........
+4be4 2e1 rows .FFFFFFF........
+4bcc 28e-28f hang
+4c8c 295 hang
+4be4 29c-29d front 0
+4be4 2a4-2a5 front 6
+4bcc 2b7 front 0
+4bcc 2bc front 0
+4bcc 2b0 front 9
+4bcc 2b2 front 9
+4bcc 2c0-2c2 front 9
+4bb4 0a0 hang
+4bcc 2a8 rows TTTTTTTTTFFFTTTT
+4c74 2b4 up
+# shared furniture: sink, cupboards, fridge, tables, desks, shelves
+4bb4 031-032 front 0
+4bb4 039-03a front 16
+4bb4 0e0-0e1 front 0
+4bb4 148-149 front 16
+4bb4 02d-02f front 0
+4bb4 036 front 8
+4bb4 037 rows TTTTTTTTFFFFFFFF|FFFFFFFFFFFFFFFF
+4bb4 03e-03f front 16
+4bb4 035 front 16
+4bb4 03d front 16
+4bb4 04c-04d front 0
+4bb4 054-055 front 5
+4bb4 05f up
+4bb4 057 up
+4bb4 04f up
+4bb4 047 up
+4bb4 15e up
+4bb4 156 up
+4bb4 030 front 6
+4bb4 038 front 16
+4bb4 02b-02c front 0
+4bb4 033-034 front 10
+4bb4 03b-03c front 16
+4bb4 128-129 rows tttttttttttttttt
+4bb4 131 front 6
+4bb4 161 hang
+4bb4 169 hang
+# 4fa4 the broken house
+4fa4 281-282 front 0
+4fa4 289 front 8
+4fa4 28a rows TTTTTTTTFFFFFFFF|................
+4fa4 291-292 front 16
+4fa4 283-284 hang
+4fa4 28c hang
+4fa4 28b rows ................|................
+4fa4 28f front 6
+4fa4 297 front 16
+4fa4 285-286 front 0
+4fa4 28d-28e front 10
+4fa4 295-296 rows FFFFFFFF........
+4fa4 29d-29e flat
+4fa4 2a6 flat
+4fa4 2b0 front 6
+# 4bcc the shop
+4bcc 286-287 hang
+4bcc 292-294 front 0
+4bcc 29a-29c front 10
+4bcc 2a2-2a4 front 16
+4bcc 295 front 0
+4bcc 29d rows FFFFFFFFFFFFTTTT
+4bcc 2a5 rows tttttttttttttttt
+4bcc 2ad front 9
+# 4be4 the healing centre
+4be4 2c9-2ca front 0
+4be4 2cb-2cc front 10
+4be4 2cd-2ce front 16
+4be4 2b1 rows SSSSSSSSSSSSSSSS
+4be4 2b5 rows SSSSSSSSSSSSSSSS
+4be4 2b9 rows SSSSSSSSSFFFFFFF
+4be4 2bc front 7
+4be4 2bd rows SSSSSSSSSFFFFFFF
+4be4 298 front 7
+4be4 2aa-2ab rows tttFFFFFFttttttt
+4be4 2b2-2b3 rows tttttttFFFFFFttt
+4be4 2b4 rows ttFFFFFFFttttttt
+4be4 28e-28f hang
+4be4 286-287 hang
+# 4f5c the school
+4f5c 285 rows TTTTTTTTFFFFFFFF|................
+4f5c 286 hang
+4f5c 287 rows ................|TTTTTTTTFFFFFFFF
+4f5c 28d rows FFFFFFFFFFFFFFFF|................
+4f5c 28e hang
+4f5c 28f rows ................|FFFFFFFFFFFFFFFF
+4f5c 2a9 hang
+4bb4 02d front 16
+4c74 286 front 16
+4bb4 062 front 14
+4be4 285 front 0
+4be4 295 front 16
+4f5c 29b-29c front 3
+4f5c 2a3-2a4 front 16
+4f5c 299-29a front 7
+# boxes, shelves and pictures of the shared room set
+4bb4 13d-13e front 0
+4bb4 145-146 front 10
+4bb4 14d-14e front 16
+4bb4 181 front 7
+4bb4 182 front 16
+4bb4 150-151 hang
+4bb4 158-159 hang
+4bb4 17b-17d hang
+4bb4 16b hang
+4bb4 165-166 rows tttttttttttttttt
+4bb4 16d-16e front 6
+4f5c 283-284 rows TTTTTTTTFFFFFFFF
+4f5c 28b-28c front 16
+4f5c 293-294 rows FFFFFFFF........
+4be4 28d up
+4f5c 2a0 rows TTTTTTTTFFFFFFFF|................
+4f5c 2a8 rows FFFFFFFFFFFFFFFF|................
+4f5c 295 rows FFFFFFFF........|................
+4f5c 296 flat
+4f5c 297 rows ................|FFFFFFFF........
+# 4f2c burnt house: inner walls 41 dots high ("face N" = wall front, its lowest N rows, the rest is the top of the wall; "high N" = top of a wall N dots high whose front is not in sight)
+4f2c 2a2 face 9
+4f2c 2a1 wall@8 TTTTTTTTTTTTTTTF|TTTTTTTFFFFFFFFF
+4f2c 2a3 wall@8 TTTTTTTFFFFFFFFF|TTTTTTTTTTTTTTTF
+4f2c 2bd face 9
+4f2c 2f3-2f4 face 9
+4f2c 331 face 9
+4f2c 2a0 high 41
+4f2c 2a4 high 41
+4f2c 2a8 high 41
+4f2c 2ac high 41
+4f2c 2b4 high 41
+4f2c 2dc high 41
+4f2c 2e3-2e4 high 41
+4f2c 2ed-2ef high 41
+4f2c 2f5-2f7 high 41
+4f2c 32d-32e high 41
+4f2c 336 high 41
+4f2c 2a5 face
+4f2c 2a9-2ab face
+4f2c 2ad face
+4f2c 2b1-2b3 face
+4f2c 2bf face
+4f2c 2d3 face
+4f2c 2fb-2fc face
+4f2c 303-304 face
+4f2c 317 face
+4f2c 328 face
+4f2c 339 face
+4f2c 341 face
+4f2c 350 face
+4f2c 358 face
+4f2c 374 face
+4f2c 378-381 face
+4f2c 288 wall@8 FFFFFFFF........|................
+4f2c 289 wall@8 ................|FFFFFFFF........
+4f2c 2d0-2d1 flat
+4f2c 2d8-2da rows ....TTTTFFFFFFFF
+4f2c 2ce rows .....TTTTFFFFFF.
+4f2c 2a6 rows .....TTTTFFFFFF.
+4f2c 37a flat
+4f2c 2c7 flat
+4f2c 2cf flat
+4f2c 330 flat
+4f2c 338 flat
+4f2c 340 flat
+4f2c 360 flat
+4f2c 367-36f flat
+4f2c 370 cut .:8-8,T!
+4f2c 2f8-2fa rows TTTTFFFFFFFFFFFF
+4f2c 300-302 front 16
+4f2c 310-312 front 0
+4f2c 318-31a front 0
+4f2c 375-376 front 0
+4f2c 320-322 rows tFFFFFFF........
+4f2c 314 up
+4f2c 31c up
+4f2c 2cb-2cc heap 9/2c1
+4f2c 324 face
+# 50c4 the arena of the boss: walls with a cream top, horns, lamps in the floor
+50c4 283 face 11
+50c4 284-287 face
+50c4 28a-28c face
+50c4 292-294 face
+50c4 290 high 32
+50c4 336 wall@13 FFFFFFFFFFFFFFFF|FF..............
+50c4 33e wall@13 FFFFFFFFFFFFFFFF|................
+50c4 340 wall@3 FF..............|FFFFFFFFFFFFFFFF
+50c4 348 wall@3 ................|FFFFFFFFFFFFFFFF
+50c4 34f up
+50c4 357 up
+50c4 378-379 up
+50c4 2f9-2fa flat
+50c4 323-325 flat
+4bb4 249 up
+4bb4 240-241 up
+4f2c 2d5 face
+50c4 368-369 up
+50c4 370-373 up
+50c4 36a-36b up 8
+# stairs: "stair" gives the line between steps and front in each square (left edge - right edge), "." is the wall or floor behind; the steps reach back to the wall
+4f2c 2d6 stair .:14-6,T
+4f2c 2d7 stair .:6--1,T
+4f2c 2de stair T:18-10,F
+4f2c 2df stair T:10-2,F
+4f2c 2e6 stair T:2--6,F
+4f2c 2e7 stair F
+4f2c 2dd rows@9 ................|TTTTTTTTTTTTTTTT
+4f2c 32f rows@9 ................|TTTTTTTTTTTTTTTT
+4f2c 2e5 rows@9 ................|TTTFFFFFFFFFFFF.
+4f2c 337 rows@9 ................|TTTFFFFFFFFFFFF.
+5094 2e1 stair .:10-2,T
+5094 2e2 stair .:2--6,T
+5094 2d7 stair .:18-10,T
+5094 2e4 stair T:22-13,F
+5094 2e5 stair T:13-5,F
+5094 2e6 stair T:6--3,F
+5094 2e7 stair F
+4ee4 2b6 stair .:8-1,T
+4ee4 2b7 stair .:1--6,T
+4ee4 2af stair .:17-10,T
+4ee4 2be stair T:20-13,F
+4ee4 2bf stair T:13-5,F
+4ee4 2b8 stair T:4--3,F:12-12,.
+4ee4 2b9 stair F:12-12,.
+4ee4 2ad stair .:9-17,T
+4ee4 2b4 stair .:-7-1,T
+4ee4 2b5 stair .:1-8,T
+4ee4 2bc stair T:5-12,F
+4ee4 2bd stair T:12-20,F
+4ee4 2c4 stair F:12-12,.
+4ee4 2c5 stair T:-4-4,F:12-12,.
+4bb4 252 stair .:-6-2,T
+4bb4 253 stair .:2-11,T
+4bb4 25a stair T:6-14,F
+4bb4 25b stair T:14-22,F
+4bb4 262 stair F
+4bb4 263 stair T:-2-6,F
+4bb4 25e-25f flat
+4bb4 266-267 rows ......TTTTTFFFFF
+4d94 2a8 stair .:-4-4,T
+4d94 2a9 stair .:4-13,T
+4d94 2b0 stair T:5-13,F
+4d94 2b1 stair T:13-20,F
+4d94 2b8 stair F
+4d94 2b9 stair T:-3-4,F
+4d94 2d5-2d6 rows ........TTFFFFF.
+4d94 2ab-2ac flat
+4d94 2b3-2b4 rows ........TTFFFFF.
+4efc 29d stair .:12-3,T
+4efc 29f stair .:3--6,T
+4efc 296 stair T:22-14,F
+4efc 2a4 stair T:14-5,F
+4efc 29e stair T:6--2,F
+4efc 2ac stair F
+4e84 2ae stair .:11-3,T
+4e84 2af stair .:3--4,T
+4e84 2a7 stair .:19-12,T
+4e84 2b6 stair T:22-14,F
+4e84 2b7 stair T:14-6,F
+4e84 2be stair T:6--2,F
+4e84 2bf stair F
+4c2c 2b8 stair .:10-3,T
+4c2c 2b9 stair .:3--3,T
+4c2c 2b1 stair .:18-11,T
+4c2c 2c0 stair T:18-12,F
+4c2c 2c1 stair T:12-5,F
+4c2c 2c8 stair T:3--4,F
+4c2c 2c9 stair F
+# 4cbc gym with inner walls 21 dots high
+4cbc 299 face
+4cbc 290-291 face
+4cbc 2b5-2b7 face
+4cbc 2d3 face
+4cbc 298 high 21
+4cbc 2a5-2a6 high 21
+4cbc 2ae high 21
+4cbc 29d high 21
+4cbc 2cc high 21
+4cbc 2b0-2b1 high 21
+4cbc 2b9 high 21
+4cbc 29a-29c face 5
+4cbc 2a0 face 5
+4cbc 2ad face 5
+4cbc 2a2-2a4 face
+4cbc 2a8 face
+4cbc 29f wall@1 TTTTTTTTTTTFFFFF|TTTTTTTTTTTTTTTT
+4cbc 2b8 wall@1 FFFFFFFFFFFFFFFF|TTTTTTTTTTTTTTTT
+4cbc 2d1 face 5
+4cbc 28a flat
+4cbc 2a1 up
+4cbc 2a9 up
+# 5094 hall with red counters
+5094 289-28b face
+5094 291 face
+5094 2b5 face
+5094 2ba-2bc face
+5094 2bf face
+5094 2c2-2c4 face
+5094 2d0-2d1 face
+5094 2d8-2d9 face
+5094 2e0 face
+5094 288 high 32
+5094 28c high 32
+5094 290 high 32
+5094 294 high 32
+5094 28d high 7
+5094 295 high 7
+5094 2a1-2a2 high 7
+5094 2ac-2ad high 7
+5094 2a8-2ab sit
+5094 2b9 high 7
+5094 2ce high 7
+5094 376-377 high 7
+5094 28f stair .:4-4,T
+5094 28e desk 7
+5094 29d-29f desk 7
+5094 2b6-2b7 desk 7
+5094 2c0-2c1 desk 7
+5094 2e8 desk 7
+5094 2d5-2d6 up
+5094 2dd-2de up
+5094 2f0 up
+5094 2cf up
+# 4d04 stone hall: walls 40 high
+4d04 282 face 8
+4d04 295 face 8
+4d04 281 wall@8 TTTTTTTTTTTTTTTT|TTTTTTTTFFFFFFFF
+4d04 286 wall@8 TTTTTTTTFFFFFFFF|TTTTTTTTTTTTTTTT
+4d04 289 face
+4d04 28a face
+4d04 28b-28c face
+4d04 28e face
+4d04 291-292 face
+4d04 296 face
+4d04 280 high 40
+4d04 287-288 high 40
+4d04 28f high 40
+4d04 290 wall@8 ................|TTTTTTTTFFFFFFFF
+4d04 297 wall@8 TTTTTTTTFFFFFFFF|................
+4d04 298 wall@8 ................|FFFFFFFFFFFFFFFF
+4d04 29f wall@8 FFFFFFFFFFFFFFFF|................
+4d04 2a0 wall@8 ................|FFFFFFFFFFFFFFFF
+4d04 2a7 wall@8 FFFFFFFFFFFFFFFF|................
+4d04 299 rows@8 FFFFFFFF........|................
+4d04 29e rows@8 ................|FFFFFFFF........
+4d04 2af up
+4d04 2b2 up
+# 4d1c pool hall: walls 40 high
+4d1c 286 face 8
+4d1c 294 face 8
+4d1c 285 wall@8 TTTTTTTTTTTTTTTT|TTTTTTTTFFFFFFFF
+4d1c 287 wall@8 TTTTTTTTFFFFFFFF|TTTTTTTTTTTTTTTT
+4d1c 28d-28f face
+4d1c 295-297 face
+4d1c 2cb face
+4d1c 2c2 face
+4d1c 2a6-2a7 high 40
+4d1c 2ae-2af high 40
+4d1c 29d rows@8 FFFFFFFF........|................
+4d1c 29f rows@8 ................|FFFFFFFF........
+4d1c 2a4 rows TTTTTTTTTTTTTTTT
+4d1c 2ac rows FFFFFFFF........
+4d1c 2d0-2d2 up
+# 4d34 hall with the beam: walls 24 high
+4d34 292 face 8
+4d34 2c0-2c2 face 8
+4d34 2ca face 8
+4d34 2c8-2c9 face
+4d34 288 high 24
+4d34 28f-290 high 24
+4d34 297-298 high 24
+4d34 29f high 24
+4d34 286 front 16
+4d34 287 rows FFFFFFFF........
+4d34 2b0 rows FFFFFFFF........
+4d34 2ad-2af rows tttttttttttttFF.
+4d34 2a5-2a7 rows ...........ttttt
+4d34 2aa-2ab up
+4d34 285 up
+4d34 28d up
+4d34 2b2-2b3 up
+4d34 2a9 wall@7 TTTTTTTTFFFFFFFF|........FFFFFFFF
+4d34 2b1 wall@7 FFFFFFFFFFFFFFFF|FFFFFFFFF.......
+4d34 2ac wall@9 ........FFFFFFFF|TTTTTTTTFFFFFFFF
+4d34 2b4 wall@9 FFFFFFFFF.......|FFFFFFFFFFFFFFFF
+4d34 2b8 rows@13 tttttttFFFFFFFF.|................
+4d34 2b9-2ba up
+# 4d7c hall of quiz machines: walls 19 high
+4d7c 299-29c face 3
+4d7c 2a1-2a4 face
+4d7c 285-287 high 19
+4d7c 28c-28f high 19
+4d7c 294 high 19
+4d7c 296 high 19
+4d7c 2b0 high 19
+4d7c 2bd-2be high 19
+4d7c 2cb-2cd high 19
+4d7c 2d6-2d7 high 19
+4d7c 2dc-2df high 19
+4d7c 2d3-2d5 face 3
+4d7c 2a5-2a6 face
+4d7c 297 high 16
+4d7c 29f high 16
+4d7c 2a7 desk 16
+4d7c 298 front 16
+4d7c 2a8 front 16
+4d7c 2af up
+4d7c 2b7 up
+# 4d64 purple hall: walls 26 high
+4d64 283 face 10
+4d64 297 face 10
+4d64 2a5 face 10
+4d64 28b face
+4d64 29f face
+4d64 284 high 26
+4d64 28c high 26
+4d64 294-295 high 26
+4d64 29d high 26
+4d64 296 up
+4d64 29e up
+# 4ecc: walls 26 high
+4ecc 289-28b face 10
+4ecc 2a2-2a4 face 10
+4ecc 2ff face 10
+4ecc 291-293 face
+4ecc 2aa-2ac face
+4ecc 288 high 26
+4ecc 28c high 26
+4ecc 290 high 26
+4ecc 294 high 26
+4ecc 298 high 26
+4ecc 29c high 26
+4ecc 2de wall@9 TTTTTTFFFFFFFFFF|TTTTTTFFFFFFFFFF
+4ecc 2df wall@7 TTTTTTFFFFFFFFFF|TTTTTTFFFFFFFFFF
+4ecc 2e6-2e7 face
+4ecc 305-306 front 7
+4ecc 307 front 10
+4ecc 30d-30f rows FFFFFFFF........
+4ecc 2ce-2cf rows ....TTTTTFFFFFFF
+4ecc 2d6-2d7 rows FFFFFFFFFFFF....
+4ecc 2c0-2c2 rows FFFFFFFF........
+4ecc 2bc rows FFFFFFFF........
+4ecc 313-315 rows tttttttttttttttt
+4ecc 31b-31f rows tttttttttttttttt
+4ecc 316-317 rows tttttttttttttttt
+4ecc 323-325 rows tttttttttttttttt
+4ecc 326-327 rows tttttttttttttttt
+4ecc 32e-32f rows tttttttttttttttt
+4ecc 32b-32d rows FFFFFFF.........
+4ecc 3e8 rows FFFFFFF.........
+4ecc 310-311 rows tttttttttttttttt
+4ecc 318-319 front 16
+4ecc 308-309 up
+# 4efc tower: walls 26 high, counter 7
+4efc 288 face 10
+4efc 290 face 10
+4efc 298 face 10
+4efc 2a0 face
+4efc 2ce face
+4efc 28a-28d high 26
+4efc 2d2-2d3 desk 7
+4efc 2d0 desk 7
+4efc 2d1 high 7
+4efc 2c8 high 7
+4efc 2d4 high 7
+# 4e9c power hall: walls 32 high
+4e9c 28c-28e face
+4e9c 291-292 face
+4e9c 294-296 face
+4e9c 299-29a face
+4e9c 2a8 face
+4e9c 2b0 face
+4e9c 2b9-2ba face
+4e9c 2d2-2d7 face
+4e9c 2da-2e0 face
+4e9c 2e6-2e7 face
+4e9c 308 face
+4e9c 283-287 high 32
+4e9c 289-28b high 32
+4e9c 28f high 32
+4e9c 293 high 32
+4e9c 297-298 high 32
+4e9c 2a0-2a7 high 32
+4e9c 2a9-2ae high 32
+4e9c 2b1 high 32
+4e9c 2b4 high 32
+4e9c 2b8 high 32
+4e9c 2bc high 32
+4e9c 2bf high 32
+4e9c 2c7 high 32
+4e9c 2cf high 32
+4e9c 2c0 wall@8 ................|FFFFFFFFFFFFFFFF
+4e9c 2c8 wall@8 ................|FFFFFFFFFFFFFFFF
+4e9c 29c rows@8 FFFFFFFF........|................
+4e9c 29e rows@8 ................|FFFFFFFF........
+4e9c 2b5-2b6 up
+4e9c 2e2 up
+4e9c 2d8 up 2d1
+4e9c 2d9 up
+4e9c 2d0-2d1 up
+4e9c 2ee-2ef front 16
+4e9c 2f6-2f7 rows FFFFFFFF........
+4e9c 310 front 16
+4e9c 318 rows FFFFFFFF........
+4e9c 300-305 wall@8 FFFFFFFF........|FFFFFFFF........
+# cushions beside glass tables, plants of rooms, counter of the hall 13.0
+4bb4 094 up
+4c8c 2ca front 5
+4c8c 2d2 front 5
+4c8c 2c8-2c9 front 0
+4c8c 2d0-2d1 front 6
+4c8c 2c7 up
+4c8c 2bf up
+4c8c 2d4 front 9
+4c8c 2d6-2d7 front 9
+4c8c 2d5 front 0
+4c8c 2cf front 0
+4c8c 2d3 front 0
+4c8c 2d8 up
+4be4 2f5 front 5
+4be4 2fd front 5
+4be4 2fd apart 1
+4be4 300-301 up
+4be4 2e9 desk 7
+4be4 338 high 7
+4be4 331 high 7
+4be4 33e slant
+4be4 33a hang
+4be4 33c hang
+4be4 33b hang
+# 4f74
+4f74 30f-310 rows tttttttttttttttt
+4f74 2e9 rows tttttttFFFFFFFFF
+4f74 2c4 face 12
+4f74 2cc face
+4f74 2d0 face 12
+4f74 2d8 face
+4f74 2cd-2ce rows FFFFF...........
+4f74 2b4 rows FFFTTTTTTFFFFFFF
+4f74 2bc rows FFFFFFFF........
+4f74 2c0 front 0
+4f74 2c8 front 5
+# 4cec game hall
+4cec 2d6 up
+4cec 2ce up
+4cec 2ce on 289
+4cec 2a8-2a9 high 14
+4cec 2b8-2b9 high 14
+4cec 2d8-2d9 high 14
+4cec 2c0-2c1 desk 14
+4cec 2a5 front 0
+4cec 2cf front 0
+4cec 2ad-2af front 11
+4cec 2d7 front 11
+4cec 28d-28e front 16
+4cec 285-286 rows .........FFFFFFF
+4cec 2c4 rows FFFFFFFF........
+4cec 2c6-2c7 rows FFFFFFFF........
+4cec 314 rows FFFFFFFF........
+4bb4 06a face 12
+4bb4 068-069 face 12
+4bb4 070-072 face
+4c8c 316 face 12
+4c8c 2bd-2be face 12
+4c8c 31e face
+4c8c 2c5-2c6 face
+4f74 2b2 face 12
+4f74 298-299 front 0
+4f74 2a0-2a1 front 12
+4f74 2a8-2a9 front 16
+4f74 2bf up
+4f74 2cf up
+# plants
+4eb4 2a3 up
+4f44 289 up
+4f14 296 up
+4f14 2bf up
+# desks with an open book
+4f5c 291 front 0
+# 9.6: the light mat is flat
+4d34 2ad-2af flat
+# stools, bushes, statues, foot of a pillar
+4ecc 2e3-2e4 up
+4d7c 2af up
+4d7c 2b7 up
+4bb4 078 rows FFFFFFF.........
+4bb4 07a rows FFFFFFF.........
+# hedge room: every bush stands by itself
+4d4c 285-286 rows FFFFFFFFFFFFFFFF
+4d4c 295 rows FFFFFFFFFFFF....
+4d4c 2be up
+4d4c 2b8-2b9 up
+4d4c 2b6-2b7 up
+# bike shop: the foot of the wall lies on walkable squares
+4c5c 296 flat
+4c5c 294 up
+4c5c 29c up
+4c5c 283-284 up
+4c5c 2a0-2a1 rows ...ttttttttFFFFF
+4c5c 2a8-2a9 front 16
+4c5c 288 desk 7
+4c5c 299-29a front 7
+4c5c 290 rows ....tttttttttttt
+4c5c 298 front 16
+4c5c 293 front 16
+4c5c 286 hang
+4c5c 28e hang
+4c5c 29b hang
+4c5c 2a4 hang
+# hall with the glass cases: pilasters stand out of the wall, windows and signs hang on it
+4c2c 2a5 up
+4c2c 2ad up
+4c2c 2b6 up
+4c2c 2cb up
+4c2c 2bd face
+4c2c 2c5 face
+4c2c 2c6 rows FFFFFFFF........
+4c2c 2bf hang
+4c2c 2c7 hang
+4c2c 2cf hang
+4c2c 2d7 hang
+4c2c 28b-28e front 7
+4c2c 288-28a rows FFFFFFFF........
+4c2c 296 rows FFFFFFFF........
+4c2c 283-286 rows ........TTTTTTTT
+4c2c 29f rows TTTTTTTTTTTTTTTT
+4c2c 2dd-2de rows FFFFFFF.........
+4c2c 2af front 16
+4c2c 2b7 front 16
+4c2c 293 rows TTTTTTTTTTTTTTTT
+4c2c 29e rows TTTTTTTTTTTTTTTT
+4c2c 2a4 rows TTTTTTTTTTTTTTTT
+4c2c 2a4 full
+4c2c 2a7 rows TTTTTTTTTTTTTTTT
+4c2c 2ac front 5
+4c2c 29c front 5
+4c2c 29b front 5
+# rocks in the sea
+4a94 1cb-1cc water
+4a94 1d3-1d4 water
+# forest of yellow trees: three squares wide, two deep; the shadow drawn at their feet and the top on the square behind are not needed
+5004 281 model none
+5004 288-28a oak
+5004 290-292 oak
+5004 298-29a oak
+5004 2a0-2a2 oak
+5004 2a3-2a5 model none
+# park of big light trees
+4b54 2f4 model bush 1.1
+4b54 2f5-2f7 oak
+4b54 2fc-2ff oak
+4b54 304-307 oak
+4b54 308-30a posth
+4b54 30b-30c oak
+4b54 30d-30f model none
+4b54 310-312 model none
+4b54 313-314 model none
+4b54 315-317 model fern .8
+4b54 318-31a oak
+4b54 31d-323 oak
+4b54 325-327 model none
+# grey cliffs
+504c 334-337 cliff
+504c 33e-33f cliff
+504c 344 model boulder .8
+504c 350-353 cliff
+504c 355 cliff
+504c 358-35d cliff
+# bell posts beside the cycling road
+4b3c 323 railv
+4b3c 32b railv
+4b3c 333 railv
+4b3c 324 card
+# sand that cannot be walked on is sand; round stones and brown rocks stand one by one; narrow trees behind a fence
+4a94 0d4-0d5 flat
+4a94 0d9-0dd flat
+4a94 0e4-0e5 flat
+4a94 09f card
+4a94 01b model none
+4a94 023 model tree_round .95
+4b84 2c6-2c7 card
+4b84 2e9 card
+4b84 2eb card
+5064 2bf posth
+# outdoor things that are no buildings
+5064 2c0-2c1 stack
+5064 2c8-2c9 stack
+5064 2d0-2d1 stack
+5064 2d8-2d9 stack
+4a94 1c1 flat
+4a94 214-216 cliff
+507c 27a-27c cliff
+507c 31d cliff
+507c 31f cliff
+507c 35b-35d model none
+507c 360-363 model none
+507c 364 model tree_pine 1.7
+507c 365 model none
+507c 300-303 model none
+507c 305 model none
+507c 308-30a model none
+507c 30b model tree_pine 1.2
+507c 310 model none
+504c 330-333 model none
+504c 338-33a model none
+504c 33b model tree_pine 1.2
+504c 340 model none
+504c 343 model none
+504c 385 flat
+504c 33c-33d cliff
+504c 35e cliff
+504c 357 card
+504c 2a0-2a1 card
+504c 2a3 card
+504c 2ab card
+504c 2b3 card
+504c 2b9 card
+504c 2bb-2bc card
+504c 2a8 stack
+504c 2b0 stack
+504c 2b8 stack
+504c 2aa stack
+504c 2b2 stack
+504c 2ba stack
+504c 2a9 stack 1
+504c 2b1 stack 1
+4b54 290-295 hedge
+4b54 29b-29c hedge
+4b54 336 card
+4b54 339 card
+4b84 2b6 stack
+4b84 29f stack
+4b84 2ef stack
+4b24 28d-28f stack
+4b24 282-286 block
+4b24 2a0-2a2 block
+4b24 2be block
+4b24 2b6-2b7 block
+4b24 297 stack
+4b24 29f stack
+4b24 2af stack
+4b24 2cf stack
+4b24 2d7 stack
+4b24 2df stack
+4b24 2e7 stack
+# fountain in the square, entrance of the ruins: exact shapes like in a room
+4b3c 2d0-2d8 desk 7
+507c 2c8-2ca front 0
+507c 2d0-2d2 front 0
+507c 2d8-2da front 7
+507c 2e0 front 16
+507c 2e2 front 16
+507c 33c front 16
+507c 33e front 16
+507c 2e1 rows FFFFFFF.........
+507c 33d rows FFFFFFF.........
+4a94 1f5-1f6 cliff
+# buildings: what only stands beside or under them is no part of them
+4a94 0ef railv
+4a94 0de posth
+4a94 132-134 flat
+4af4 2e8-2e9 card
+4b6c 2bf stack
+4b6c 168 stack
+5064 300-304 flat
+4b6c 282-284 block
+4a94 05d block
+4a94 065 block
+4b9c 30d card
+4b9c 31c-31e card
+4b9c 344-347 stack
+4b0c 350 stack top
+4b0c 351-352 stack
+4b0c 2de stack top
+4b0c 2ed stack
+4b0c 353 stack top
+4b0c 357 stack top
+4b0c 354-355 stack
+4a94 0ee railv
+# 4ecc, the office floors: walls 26 high like the hideout below; plants stand up
+4ecc 330 face 10
+4ecc 33e-33f face 10
+4ecc 340-342 face 10
+4ecc 35d-35f face 10
+4ecc 37d face 10
+4ecc 37f face 10
+4ecc 338 face
+4ecc 346-349 face
+4ecc 34f face
+4ecc 365-367 face
+4ecc 387 face
+4ecc 355-356 up
+4ecc 3c0-3c1 face
+4ecc 3c2-3c5 high 26~
+4ecc 364 face
+4ecc 378-37a rows ............tttt
+4ecc 396 rows ..........tttttt
+4ecc 2b8-2ba rows tttttttttttttttt
+4ecc 397-398 rows tttttttttttttttt
+4ecc 380-382 rows FFFFFFFF........
+4ecc 36d-36f rows ...ttttttttttttt
+4ecc 375-377 rows FFFFFFFF........
+4ecc 370-372 front 8
+4ecc 373 rows tttttttttttttttt
+4ecc 36c rows tttttttttttttttt
+4ecc 399-39c rows FFFFtttttttttttt
+4ecc 3ba rows FFFFtttttttttttt
+4ecc 3a1-3a4 front 5
+4ecc 3bb front 5
+4ecc 3b0-3b1 rows ....TTTTFFFFFFFF
+4ecc 3b8-3b9 rows FFFFFFFFFFFFFF..
+4ecc 38a-38b face 10
+4ecc 38c-38d front 11
+4ecc 38e-38f rows FFFFFFFF........
+4ecc 37e rows FFFFFFFF........
+4ecc 383-384 rows FFFFFFFF........
+4ecc 385 front 10
+4ecc 37b-37c front 7
+4ecc 3ef face 10
+4ecc 3bd-3bf low 11
+4ecc 3b5-3b7 rows tttttttttttttttt
+4ecc 3ad rows tttttttttttttttt
+4ecc 3af rows tttttttttttttttt
+4ecc 3ae rows SSSSSSSSSSSSSSSS
+4ecc 3a5-3a7 rows tttttttttttttttt
+# stairs that go down: the steps lie in the floor, a low rail runs around them
+4ecc 354 face
+4bb4 26f face
+4ecc 352 rows@4 TTTTTTTTTTTTTTTT|................
+4ecc 2d0 rows@4 TTTTTTTTTTTTTTTT|................
+4ecc 353 flat
+4ecc 2d1 flat
+4bb4 276 flat
+4ecc 35a rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+4ecc 2d8 rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+4ecc 35b rows .......TTTTFFFFF
+4ecc 2d9 rows .......TTTTFFFFF
+4bb4 27e rows .......TTTTFFFFF
+4ecc 35c rows@2 .......TTTTFFFFF|................
+4bb4 27d rows@14 ................|.......TTTTFFFFF
+4bb4 277 rows@11 ................|TTTTTTTTTTTTTTTT
+4bb4 27f rows@11 .......TTTTFFFFF|TTTTTTTTTTTFFFFF
+4ecc 374 rows SSSSSSSSSSSSSSSS
+# seats back to back
+4ecc 362 rows@11 ....tttttttttttt|.ttttttttttttttt
+4ecc 363 rows@5 .ttttttttttttttt|....tttttttttttt
+4ecc 36a rows@11 TTTTTTTTTTFFFFFF|TTTTTFFFFFFFFFFF
+4ecc 36b rows@5 TTTTTFFFFFFFFFFF|TTTTTTTTTTFFFFFF
+4ecc 3a8 rows SSSSSttttttttttt
+# what is drawn over the lower half of an inner wall stays on that wall
+4ecc 2c5 face 10
+4ecc 2ad face 10
+4ecc 2af face 10
+4ecc 2ca-2cb face
+4ecc 302 face
+4ecc 3f5-3f6 face
+4ecc 2b7 face
+4ecc 3f2-3f3 rows TTTTTTTTTTTTTTTT
+4ecc 3f8-3f9 rows TTFFFFFFFFFFFFFF
+4ecc 2c8-2c9 face
+4bb4 26e face
+4bb4 255-257 face
+# the top of an inner wall reaches onto the lower half of the walkable square behind it
+4f2c 29c cut .:8-8,T!
+4f2c 29f cut .:8-8,T!
+4f2c 2b0 cut .:8-8,T!
+4f2c 2b5 cut .:8-8,T!
+4f2c 2db cut .:8-8,T!
+4f2c 2eb-2ec cut .:8-8,T!
+4f2c 351-353 cut .:8-8,T!
+4f2c 357 cut .:8-8,T!
+4f2c 37b-37d cut .:8-8,T!
+4f2c 29b wall@7 TTTTTTTTTTTTTTTT|........TTTTTTTT
+4f2c 29d wall@8 ........TTTTTTTT|TTTTTTTTTTTTTTTT
+4f2c 332 face 9
+4f2c 33a face
+4f2c 342 face
+4f2c 2d4 face
+4f2c 30b up
+4f2c 313 up
+4f2c 323 up
+4f2c 359 up
+4f2c 361 up
+4f2c 369 up
+4f2c 316 up
+4f2c 32c up
+4f2c 31d-31e rows ..TTTTTTTFFFFFFF
+4f2c 31f front 10
+# tower: every grave is a stone of its own; stairs down with a rail, graves behind the rail
+4efc 291 heap 14/282
+4efc 293 heap 14/282
+4efc 2d8-2d9 heap 14/282
+4efc 2e3-2e4 heap 14/282
+4efc 289 heap 14/282
+4efc 2dc-2dd heap 14/282
+4efc 2ad rows@4 TTTTTTTTTTTTTTTT|................
+4efc 2ae flat
+4efc 2b5 rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+4efc 2b6 rows .......TTTTFFFFF
+4efc 2b9 flat
+4efc 2ba rows@12 ................|TTTTTTTTTTTTTTTT
+4efc 2c1 rows .......TTTTFFFFF
+4efc 2c2 rows@12 .......TTTTFFFFF|TTTTTTTTTTTFFFFF
+4efc 2b1 rows FFFFFFFFTTTFFFFF
+4efc 2a6 rows FFFFFFFFTTTFFFFF
+4efc 2b2 rows@12 FFFFFFFFTTTFFFFF|FFFFFFFFTTTTTTTT
+4efc 2a5 rows@4 FFFFFFFFTTTTTTTT|FFFFFFFFTTTFFFFF
+4efc 2be rows@4 FFFFFFFFTTTTTTTT|FFFFFFFFTTTFFFFF
+# gate houses and look-out rooms: counters of one height, stairs down with a rail, sunlight on the floor, binoculars
+4e84 2a4-2a6 desk 9
+4e84 295 desk 9
+4e84 28d high 9
+4e84 294 high 9
+4e84 296 high 9
+4e84 29c high 9
+4e84 29e high 9
+4e84 28c cut .:12-12,T?
+4e84 28e cut .:12-12,T?
+4e84 293 cut .:12-12,T?
+4e84 29d cut .:12-12,T?
+4e84 29f cut .:12-12,T?
+4e84 2eb-2ed cut .:12-12,T?
+4e84 2aa rows@4 ........TTTTTTTT|........TTTFFFFF
+4e84 2ab rows ........TTTFFFFF
+4e84 2aa-2ab full
+4e84 2b2 rows@4 TTTTTTTTTTTTTTTT|................
+4e84 2b3 flat
+4e84 2ba rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+4e84 2bb rows .......TTTTFFFFF
+4e84 2b8-2b9 flat
+4e84 2a8-2a9 hang
+4e84 2b0-2b1 hang
+4e84 2c0-2c1 up
+4e84 2c8-2c9 up
+4bb4 12b-12c flat
+4bb4 0c2 up
+4bb4 0ca up
+4bb4 132 up
+4bb4 0ce hang
+4bb4 0d6 hang
+# carpets with a border are floor, the statues stand on them
+4e84 30e-30f flat
+4e84 317 flat
+4e84 31b-31e flat
+4e84 323 flat
+4e84 327-329 flat
+4e84 32c-32d flat
+4e84 330 flat
+4e84 332-337 flat
+4e84 32f on 2cb
+4e84 326 cut .:12-12,T?
+4e84 32a-32b cut .:12-12,T?
+4e84 32e-32f up
+4e84 331 up
+4bb4 102-103 up
+4bb4 12e up
+4bb4 136 up
+4e84 2c8 on 2b8
+4e84 2c9 on 2b9
+4e84 2aa-2ab on 281
+# office floors: tables with eight corners, desks with a screen, stairs up along the wall
+4f8c 2c5 cut .:22-9,T?
+4f8c 2c6 cut .:10-10,T?
+4f8c 2c7 cut .:9-22,T?
+4f8c 2cd stair .:7--6,T
+4f8c 2ce rows TTTTTTTTTTTTTTTT
+4f8c 2cf stair .:-6-7,T
+4f8c 2d5 stair T:9-22,F
+4f8c 2d6 rows TTTTTTTTTTTTTTTT
+4f8c 2d7 stair T:22-9,F
+4f8c 2dd stair T:-7-5,F:4-16,.
+4f8c 2de rows TTTTTFFFFFFFFFFF
+4f8c 2df stair T:5--7,F:16-4,.
+4f8c 2d5-2d7 full
+4f8c 2dd-2df full
+4f8c 2b6 stair T:18-10,F
+4f8c 2b7 stair T:10-3,F
+4f8c 2be stair T:2--6,F
+4f8c 2bf stair F
+4f8c 2a5-2a7 rows FFFFFFFF........
+4f8c 295 rows@8 ............TTTT|.........SSSSSSS
+4f8c 296 rows ......SSSSSSSSSS
+4f8c 297 rows ............TTTT
+4f8c 29d rows@8 TTTTTTTTTTTTTTTT|SSSSSSSTTTTTTTTT
+4f8c 29e rows SSSSSSSSTTTTTTTT
+4f8c 29f rows TTTTTTTTTTTTTTTT
+4f8c 2f3 rows@8 ............TTTT|.........SSSSSSS
+4f8c 2b6-2b7 full
+4f8c 2be-2bf full
+4f8c 288 high 26
+4f8c 28c high 26
+4f8c 290 high 26
+4f8c 294 high 26
+4f8c 29c high 26
+4f8c 2fa face 10
+4f8c 2f4 face 10
+4f8c 2fb-2fc face
+4f8c 289 face 10
+4f8c 28b face 10
+4f8c 2b8-2b9 face 10
+4f8c 2a8 face 10
+4f8c 291 face
+4f8c 293 face
+4f8c 2c0-2c1 face
+4f8c 2b0 face
+4f8c 2ca before 291
+4f8c 2e5-2e7 before 291
+4f8c 2ed-2ee before 289
+4f8c 2f5-2f6 before 291
+4f8c 2ba-2bb before 289
+4f8c 2c2-2c3 before 291
+4f8c 2ca up
+4f8c 2c8-2c9 up
+4f8c 2d0-2d1 up
+4f8c 2ed-2ee rows ...........TTTTT
+4f8c 2f5-2f6 rows TTTTTTFFFFFFFFFF
+4f8c 2ed-2ee full
+4f8c 2f5-2f6 full
+4f8c 2ef rows FFFFFFFF........
+4f8c 2f7 rows FFFFFFFF........
+4f8c 2e5-2e7 rows .........TTTTTTT
+4f8c 2a2 rows@4 TTTTTTTTTTTTTTTT|................
+4f8c 2a3 flat
+4f8c 2aa rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+4f8c 2ab rows .......TTTTFFFFF
+4f8c 314 rows .......TTTTFFFFF
+4f8c 315 rows@11 .......TTTTFFFFF|TTTTTTTTTTTFFFFF
+4f8c 30d rows@11 ................|TTTTTTTTTTTTTTTT
+4f8c 30c flat
+4f8c 2aa-2ab full
+4f8c 314-315 full
+# the ship's decks and the lift corridors: white wall tops, stairs, the console in the middle, a row of stools
+2.1-2.8 288 high 26
+2.1-2.8 28c high 26
+2.1-2.8 290 high 26
+2.1-2.8 294 high 26
+2.1-2.8 2e9-2ea face 10
+2.1-2.8 2f2 face 10
+2.1-2.8 2f8 face 10
+2.1-2.8 2f1 face
+2.1-2.8 2f9 face
+2.1-2.8 308 stair .:9-17,T
+2.1-2.8 300 stair .:-7-2,T
+2.1-2.8 301 stair .:2-10,T
+2.1-2.8 302 rows@3 .........TTTTTTT|................
+2.1-2.8 303 stair T:4-11,F
+2.1-2.8 304 stair T:12-20,F
+2.1-2.8 306 stair F
+2.1-2.8 307 stair T:-4-4,F
+2.1-2.8 308 before 2e9
+2.1-2.8 300-302 before 2f1
+2.1-2.8 300-301 full
+2.1-2.8 303-304 full
+2.1-2.8 306-308 full
+2.1-2.8 30a rows@4 ........TTTTTTTT|........TTTFFFFF
+2.1-2.8 30b rows ........TTTFFFFF
+2.1-2.8 30c rows@2 ........TTTFFFFF|................
+2.1-2.8 30d rows@4 TTTTTTTTTTTTTTTT|................
+2.1-2.8 30e-30f flat
+2.1-2.8 310 rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+2.1-2.8 311 rows .......TTTTFFFFF
+2.1-2.8 30a-30c before 2f1
+2.1-2.8 30a-30c full
+2.1-2.8 310-311 full
+2.1-2.8 2eb rows TTTTTTTTTTTTTTTT
+2.1-2.8 2ed rows TTTTTTTTTTTTTTTT
+2.1-2.8 390-397 rows TTTTTTTTTTTTTTTT
+2.1-2.8 39f rows TTTTTTTTTTTTTTTT
+2.1-2.8 2f3 rows TTTTTTFFFFFFFFFF
+2.1-2.8 2f5 rows TTTTTTFFFFFFFFFF
+2.1-2.8 398-39b rows TTTTTTFFFFFFFFFF
+2.1-2.8 2fb rows FFFFFFFFFFFFFFFF
+2.1-2.8 2fd rows FFFFFFFFFFFFFFFF
+2.1-2.8 382 rows FFFFFFFFFFFFFF..
+2.1-2.8 2f3 full
+2.1-2.8 2f5 full
+2.1-2.8 398-39b full
+2.1-2.8 2fb full
+2.1-2.8 2fd full
+2.1-2.8 388-389 heap 9/2ee
+2.1-2.8 380 heap 9/2ee
+2.9 349-34b face 9
+2.9 34d-34f face 9
+2.9 351-353 face
+2.9 355-357 face
+2.9 360 rows@4 ........TTTTTTTT|........TTTFFFFF
+2.9 361 rows ........TTTFFFFF
+2.9 362 rows@2 ........TTTFFFFF|................
+2.9 363 rows@4 TTTTTTTTTTTTTTTT|................
+2.9 364 flat
+2.9 366 rows@4 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+2.9 367 rows .......TTTTFFFFF
+2.9 360-362 before 351
+2.9 360-362 full
+2.9 366-367 full
+2.9 35b high 25
+2.9 354 high 25
+2.9 350 high 25
+2.9 368 wall@8 TTTTTTTTSSSSSSSS|TTTTTTTTSSSSSSSS
+2.9 369-36a wall@8 SSSSSSSSSSSSSTTT|SSSSSSSSSSSSSTTT
+# department store: inner walls with stairs behind them and machines, shelves and counters before them
+4e6c 2a0 wall@9 ....TTTTTTTTTFFF|TTTTTTTTTTTTTFFF
+4e6c 2a8 cut .:4-4,T:13-13,F!
+4e6c 2a7 wall@6 TTTTTTTTTTTTTFFF|....TTTTTTTTTFFF
+4e6c 365 wall@4 TTTTTTTTTTTTTFFF|....TTTTTTTTTFFF
+4e6c 2b0-2b1 high 27
+4e6c 2a1-2a2 cut .:4-4,T:13-13,F!
+4e6c 29b-29c cut .:4-4,T:13-13,F!
+4e6c 370-371 cut .:4-4,T:13-13,F!
+4e6c 374-375 cut .:4-4,T:13-13,F!
+4e6c 2a1-2a2 before self
+4e6c 29b-29c before self
+4e6c 370-371 before self
+4e6c 374-375 before self
+4e6c 2a1-2a2* rows ................
+4e6c 374-375* rows ................
+4e6c 370* stair F:4-4,.
+4e6c 371* stair T:-6-2,F:4-4,.
+4e6c 29b* stair T:2--6,F:4-4,.
+4e6c 29c* stair F:4-4,.
+4e6c 368 stair T:3-9,F
+4e6c 369 stair T:10-17,F
+4e6c 2a5 stair T:17-10,F
+4e6c 297 stair T:9-3,F
+4e6c 299-29a flat
+4e6c 290-296 flat
+4e6c 36c-36d flat
+4e6c 2ad-2af face
+4e6c 2cf face
+4e6c 2e1 face
+4e6c 2b5-2b7 cut F:8-8,.!
+4e6c 2ef before 2ae
+4e6c 2f7 before 2b6
+4e6c 2ef* rows ........FFFFFFFF
+4e6c 2f7* rows FFFFFFFFFFFFFFFF
+4e6c 2ff rows FFFFFFFF........
+4e6c 2d7 before 2ae
+4e6c 2df before 2b6
+4e6c 2d7* rows ........FFFFFFFF
+4e6c 2df* rows FFFFFFFFFFFFFFFF
+4e6c 2e7 rows FFFFFFFF........
+4e6c 2e0 before 2ad
+4e6c 306-307 before 2ae
+4e6c 30d before 2b5
+4e6c 30e-30f before 2b6
+4e6c 2e0* rows ......TTTTTTFFFF
+4e6c 306-307* rows ......TTTTTTFFFF
+4e6c 30d-30f* rows FFFFFFFFFFFFFFFF
+4e6c 2ec before 2af
+4e6c 31c before 2b7
+4e6c 2a0 inner
+4e6c 2a7-2a8 inner
+4e6c 2ad-2b1 inner
+4e6c 2b5-2b7 inner
+4e6c 2cf inner
+4e6c 2ef inner
+4e6c 2f7 inner
+4e6c 2d7 inner
+4e6c 2df inner
+4e6c 365 inner
+4e6c 2de on 2c5
+4e6c 2de rows .....TTTTTFFFFF.
+4e6c 300-302 rows TTTTTTTFFFFFFFFF
+4e6c 31f rows TTTTTTTTTTTTTTTT
+4e6c 327 rows TTTTTTTFFFFFFFFF
+4e6c 31f full
+4e6c 327 full
+4e6c 317 rows ............TTTT
+4e6c 30b rows@2 ...........TTTTT|.........SSSSSSS
+4e6c 30c rows ........SSSSSSSS
+4e6c 313 rows SSSSSSTTTTTFFFFF
+4e6c 314 rows SSSSSSSSTTTFFFFF
+# hall of fame: slanted corners, the band along the walls, the console before the screen
+50dc 281-29a inner
+50dc 2a0-2a2 inner
+50dc 2a8-2aa inner
+50dc 282-286 face 7
+50dc 298-29a face 7
+50dc 28a-28f face
+50dc 2a0-2a2 face
+50dc 292-297 cut F:8-8,.!
+50dc 281 cut .:7-0,T:16-9,F!
+50dc 287 cut .:0-7,T:9-16,F!
+50dc 288-289 face
+50dc 291 cut F:16-8,.!
+50dc 290 cut F:8-16,.!
+50dc 2a8-2aa before 293
+50dc 2a0-2a2 before self
+50dc 2a0* rows@9 ................|............TTTT
+50dc 2a1* rows ............TTTT
+50dc 2a2* rows@7 ............TTTT|................
+50dc 2a8* rows@9 ................|TTTTTTFFFFFFFF..
+50dc 2a9* rows TTTTTTFFFFFFFF..
+50dc 2aa* rows@7 TTTTTTFFFFFFFF..|................
+50dc 2ab flat
+# laboratories: glass cases and shelves at the back wall, computers on their desks, windows in the wall
+4c8c 2f9-2fa rows ...........TTTTT
+4c8c 301-302 rows TTTTTFFFFFFFFFFF
+4c8c 309-30a rows FFFFFFFF........
+4c8c 314 hang
+4c8c 31c hang
+4c8c 304 rows ........TTTTTTTT
+4c8c 062 rows TTFFFFFFFFFFFFFF
+4c8c 30b rows FFFFFFFF........
+4c8c 2b8-2b9 rows .........TTTTTTT
+4c8c 2c0-2c1 rows FFFFFFFFFFFFFFFF
+4c8c 2dc-2dd rows FFFFFFFFFFFFFFFF
+4c8c 318-31a rows ............FFFF
+4c8c 320-322 rows FFFFFFFFFFFFFFFF
+4c8c 328-32a rows FFFFFFFF........
+4c8c 313 rows ............TTTT
+4c8c 31b rows TTTTTTFFFFFFFFFF
+4c8c 323 rows FFFFFFFF........
+4c8c 305 rows@8 ............TTTT|.........SSSSSSS
+4c8c 306 rows@7 .........SSSSSSS|......SSSSSSSSSS
+4c8c 307 rows@8 ......SSSSSSSSSS|............TTTT
+4c8c 30d rows@8 TTTTTTTTTTFFFFFF|SSSSSSSTTTFFFFFF
+4c8c 30e rows SSSSSSSTTTFFFFFF
+4c8c 30f rows@8 SSSSSSSTTTFFFFFF|TTTTTTTTTTFFFFFF
+4c8c 2fb rows@8 .TTTTTTTTTTTTTTT|SSSSSSSSSSSSSSSS
+4c8c 2fc rows@8 SSSSSSSSSSSSSSSS|.TTTTTTTTTTTTTTT
+4c8c 2fd-2ff rows ............TTTT
+4c8c 2e8-2ea rows TTTTTTTTTTTTTTTT
+4c8c 311-312 rows TTTTTTTTTTTTTTTT
+4c8c 2f0-2f2 rows TTTTTTTTTTFFFFFF
+4c8c 2e8-2ea full
+4c8c 311-312 full
+4c8c 2f0-2f2 full
+4c8c 2f9-2fa full
+4c8c 301-302 full
+4bb4 06b-06c rows ...........TTTTT
+4bb4 06b-06c full
+4bb4 073-074 full
+4c8c 2dc-2dd rows FFFFFFFFFFFFFFF.
+4bb4 06d rows ................
+4bb4 06e rows@8 ..............SS|................
+4bb4 075 rows .SSSSSSSSSSSSSST
+4bb4 076 rows@8 SSSSSSSSSSSSSSST|.....TTTTTTTTTTT
+4bb4 07d-07e rows FFFFFFFF........
+4bb4 06e full
+4bb4 075-076 full
+4c8c 2fb-2fc full
+4c8c 305-307 full
+4c8c 30d-30f full
+4c8c 2fb rows@8 .TTTTTTTTTTTTTTT|SSSSSSSSSSSSSSST
+4c8c 2fc rows@8 SSSSSSSSSSSSSSST|.TTTTTTTTTTTTTTT
+4bb4 07b-07c rows FFFFFFFF........
+4bb4 07b-07c full
+# the last hall: high walls with slanted corners
+50c4 380-384 inner
+50c4 388-38c inner
+50c4 3e8-3e9 inner
+50c4 380 cut .:5--10,T:12--3>6,F!
+50c4 381 face 10
+50c4 382 cut .:-10-5,T:-3-12>6,F!
+50c4 383 cut .:21-6,T:28-13,F!
+50c4 384 cut .:6-21,T:13-28,F!
+50c4 38b cut .:5--10,T:12--3,F!
+50c4 38c cut .:-10-5,T:-3-12,F!
+50c4 388-38a face
+50c4 390-394 face
+50c4 3e8-3e9 face
+50c4 3f0-3f2 face
+50c4 296 face
+50c4 399 cut F:7-7,.!
+50c4 398 cut F:13--2>7,.!
+50c4 39a cut F:-2-13>7,.!
+50c4 39b cut F:29-14,.!
+50c4 39c cut F:14-29,.!
+50c4 385 cut F:29-14,.!
+50c4 396 cut F:14-29,.!
+50c4 386 cut F:13--2,.!
+50c4 395 cut F:-2-13,.!
+50c4 38d cut F:13--2,.!
+50c4 39e cut F:-2-13,.!
+50c4 3f8 wall@8 FFFFFFF.........|................
+50c4 3fa wall@8 ................|FFFFFFF.........
+50c4 3f9 flat
+50c4 3fb-3fd flat
+# counters, crates and desks of the ranger's and the school's rooms
+4f14 295 rows .........TTTTTTT
+4f14 29d rows .........TTTTTTT
+4f14 2b6 rows TTTTTTTTTTTTTTTT
+4f14 29c rows TTTTTTTTTTTTTTTT
+4f14 2a4 rows TTTTTFFFFFFFFFFF
+4f14 2a5 rows TTTTTFFFFFFFFFFF
+4f14 2bb before 2a5
+4f14 2bb* rows ........TTTTTTTT
+4f14 2a6 rows TTTTTTTFFFFFFFFF
+4f14 2af rows TTTTTTTTTTTTTTTT
+4f14 2ba rows TTTTTTTTTTTTTTTT
+4f14 29f rows TTTTTTTTTTTTTTTT
+4f14 2a3 rows TTTTTTTTTTTTTTTT
+4f14 2a7 rows TTTTTTTTTTTTTTTT
+4f14 29e rows TTTTTTTTTTTTTTTT
+4f14 287 flat
+4f14 297 on 287
+4f14 2c0 rows .........SSSSSSS
+4f14 2c1 rows@8 ......SSSSSSSSSS|.............TTT
+4f14 2c4 rows SSSSSSSSTFFFFFFF
+4f14 2c5 rows@8 SSSSSSSSTFFFFFFF|TTTTTTTTTFFFFFFF
+4f14 2c0-2c1 full
+4f14 2c4-2c5 full
+4f14 2b6 full
+4f14 29c full
+4f14 2a4-2a5 full
+4f14 2a6 full
+4f14 2af full
+4f14 2ba full
+4f14 29f full
+4f14 2a3 full
+4f14 2a7 full
+4f14 29e full
+50c4 385-386 inner
+50c4 38d-38e inner
+50c4 390-39e inner
+50c4 3f0-3f1 inner
+50c4 3f8-3fa inner
+50c4 296 lift 7
+50c4 3f0-3f1 lift 7
+50c4 337 cut F:2-2,.!
+50c4 336-337 lift 30
+50c4 340 lift 30
+1.79 296 inner
+1.79 3f2 inner
+50c4 29d-29f face
+50c4 2a5-2a7 face
+50c4 330 wall@13 FFFFFFFFFFFFFFFF|FF..............
+50c4 333 wall@13 FFFFFFFFFFFFFFFF|FF..............
+50c4 338 wall@13 FFFFFFFFFFFFFFFF|................
+50c4 33b wall@13 FFFFFFFFFFFFFFFF|................
+50c4 332 wall@3 FF..............|FFFFFFFFFFFFFFFF
+50c4 335 wall@3 FF..............|FFFFFFFFFFFFFFFF
+50c4 33a wall@3 ................|FFFFFFFFFFFFFFFF
+50c4 33d wall@3 ................|FFFFFFFFFFFFFFFF
+50c4 331 cut F:2-2,.!
+50c4 334 cut F:2-2,.!
+50c4 330-335 lift 30
+# healing centres: slanted corners, counters in one piece, machines along the counter
+4be4 2a0 inner
+4be4 2a8 inner
+4be4 2a6 inner
+4be4 2ae inner
+4be4 2a0 cut .:13--2,F!
+4be4 2a6 cut .:-2-13,F!
+4be4 2a8 face
+4be4 2ae face
+4be4 2b0 cut F:15-1,.!
+4be4 2b6 cut F:1-15,.!
+4be4 320 cut F:1-15,.!
+4be4 2da cut F:15-1,.!
+4be4 2da before self
+4be4 2da* rows ............TTTT
+4be4 327 rows ............TTTT
+4be4 328 rows ............TTTT
+4be4 376 rows ............TTTT
+4be4 302 rows ............TTTT
+4be4 363 rows ............TTTT
+4be4 290 rows ............TTTT
+4be4 2f8 rows TTTTTTTTTFFFFFFF
+4be4 37e rows TTTTTTTTTFFFFFFF
+4be4 303 rows TTTTTTTTTFFFFFFF
+4be4 2e9 rows TTTTTTTTTFFFFFFF
+4be4 2f9 rows TTTFFFFFFFF.....
+4be4 2f6 rows FFFFFFFF........
+4be4 2d6 hang
+4be4 2de hang
+4be4 2d7 rows .........TTTTTTT
+4be4 2df rows TTTTTTTTTTTTTTTT
+4be4 2e7 rows TTTTTTTTTTTFFFFF
+4be4 2ef rows FFFFFFFFFFFFFF..
+4be4 326 rows TTFFFFFF........
+4be4 326 lift 13
+4be4 326 before self
+4be4 326* rows ........TTTTTTTT
+4be4 2a9 rows ..........TTTTTT
+4be4 2ad rows ..........TTTTTT
+4be4 2ac rows ........tttttttt
+4be4 349 rows TTTTTTTTTTTTTTTT
+4be4 360 rows TTTTTTTTTTTTTTTT
+4be4 34a rows TTTTTTTTTTTTTTTT
+4be4 351-352 rows TTTTTTTTTTTTTTTT
+4be4 355-356 rows TTTTTTTTTTTTTTTT
+4be4 34d-34e rows TTTTTTTTTTTTTTTT
+4be4 2b0 inner
+4be4 2b6 inner
+4be4 2da inner
+4be4 320 inner
+4be4 2d7 full
+4be4 2df full
+4be4 2e7 full
+4be4 2ef full
+# the prize room and the hotel: shelves, counters with rounded corners, the small gate, the door
+4cec 2db-2dc rows FFFFFFFF....TTTT
+4cec 2c4 rows FFFFFFFF....TTTT
+4cec 2c6-2c7 rows FFFFFFFF....TTTT
+4cec 314 rows FFFFFFFF....TTTT
+4cec 299 rows ............TTTT
+4cec 2b4-2b6 rows ............TTTT
+4cec 287 rows ........TTTTTTTT
+4cec 297 rows TTTTTTTTTTTTTTTT
+4cec 28f rows TTTTTTTTTTTTTTTT
+4cec 2a0-2a2 rows TTTTTTTTTFFFFFFF
+4cec 2a4 rows TTTTTTTTTFFFFFFF
+4cec 29b cut T:5-20<9,F:12-27<16,.
+4cec 2a3 cut T:20-5<9,F:27-12<16,.
+4cec 2f3 rows ....TTTTTTTTTTTT
+4cec 303 rows ....TTTTTTTTTTTT
+4cec 2ec rows TTTTTTTTTTTTTTTT
+4cec 2fa rows TTTTTTTTTTTTTTTT
+4cec 2ed rows ............TTTT
+4cec 2ee rows ............TTTT
+4cec 2f8 rows ............TTTT
+4cec 2f5-2f6 rows TTTTTTTTTFFFFFFF
+4cec 300-301 rows TTTTTTTTTFFFFFFF
+4cec 2f4 cut T:5-20<9,F:12-27<16,.
+4cec 302 cut T:20-5<9,F:27-12<16,.
+4cec 2f9 rows .TTTTTTTTTFF....
+4cec 2f9 lift 5
+4cec 2fe-2ff hang
+4cec 306-308 hang
+4cec 310 hang
+# seaside houses: the side walls, the low walls around the carpet, counters
+4f74 284 inner
+4f74 28c inner
+4f74 294 inner
+4f74 297 inner
+4f74 284 wall@8 TTTTTTTTTTTTTFFF|FFFFFFFFFFFFFFFF
+4f74 28c wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f74 294 wall@8 FFFFFFFF........|................
+4f74 297 wall@8 FFFFFFFF........|................
+4f74 2d3-2d4 rows TTTTTTTTTTTTTTTT
+4f74 2db-2dc rows TFFFFFFF........
+4f74 2f7 rows@8 ................|.........TTTTTTT
+4f74 2f6 rows@8 ................|TTTTTTTTTTTTTTTT
+4f74 2f2 rows@8 ................|TTTTTFFFFFFFFF..
+4f74 2f3 rows@4 ..TTTFFFFFFFFF..|................
+4f74 2fc rows ..TTTFFFFFFFFF..
+4f74 2f5 rows ..TTTFFFFFFFFF..
+4f74 2fd rows@4 ..TTTFFFFFFFFF..|................
+4f74 2f4 rows@12 ................|..TTTFFFFFFFFF..
+4f74 2fe rows@12 ................|..TTTFFFFFFFFF..
+4f74 302 rows@8 .........TTTTTTT|................
+4f74 304 rows@8 TTTTTTTTTTTTTTTT|................
+4f74 2ff rows@8 TTTTTFFFFFFFFF..|................
+4f74 30e rows TTTTTTTTTTTTTTTT
+4f74 2e9 rows TTTTTTTFFFFFFFFF
+4f74 30e full
+4f74 2e9 full
+4f74 313-315 hang
+4f74 31b-31d hang
+4f74 31a rows ........TTTTTTTT
+4f74 319 rows TTTTTTTTTTTTTTTT
+4f74 316 rows ............TTTT
+4f74 318 rows ............TTTT
+4f74 320-321 rows TTTTTTTTTFFFFFFF
+# museum cases and the fossil house
+4c2c 2d8-2db rows ........TTTTTTTT
+4c2c 2d0-2d3 rows TTTTTTTTTTTTTTTT
+4c2c 2e0-2e3 rows TTTTTTTTTFFFFFFF
+4c2c 288-28a rows FFFFFFFF........
+4c2c 296 rows FFFFFFFF........
+4c2c 2d8-2db full
+4c2c 2d0-2d3 full
+4c2c 2e0-2e3 full
+4c2c 2e8-2e9 rows ........TTTTTTTT
+4c2c 2f2-2f3 rows ........TTTTTTTT
+4c2c 2ea-2eb rows TTTTTTTTTFFFFFFF
+4c2c 2f4-2f5 rows TTTTTTTTTFFFFFFF
+4c2c 2ec-2ed rows FFFFFFFF........
+4c2c 2e8-2ed full
+4c2c 2f2-2f5 full
+11.7 125 flat
+11.7 135 flat
+11.7 123 flat
+11.7 133 flat
+4c2c 2e6 rows ............TTTT
+4c2c 2ee rows ............TTTT
+4c2c 2ef rows TTTTTTTTTTTTTTTT
+4c2c 2f0-2f1 rows TTTTTTTTTTTFFFFF
+4f74 286 inner
+4f74 28e inner
+4f74 2f1 inner
+4f74 296 inner
+4f74 286 wall@8 FFFFFFFFFFFFFFFF|TTTTTTTTTTTTTFFF
+4f74 28e wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f74 2f1 wall@8 ................|FFFFFFFF........
+4f74 296 wall@8 ................|FFFFFFFF........
+4f74 2e1 rows TTTTTTTTTTTTTTTT
+4f74 2e1 full
+4cec 29b full
+4cec 2a3 full
+4cec 2f4 full
+4cec 302 full
+4cec 307 back
+4cec 309 hang
+4cec 311 hang
+4cec 2eb hang
+4cec 2e6-2e7 hang
+4cec 2fd hang
+4cec 305 hang
+4f74 285 hang
+4f74 28d hang
+4f74 323-324 rows ...........TTTTT
+4f74 325-326 rows TTTTTTTFFFFFFFFF
+4f74 328-329 rows FFFFFFFF........
+# kitchens in every room: the orange cooler, the sink, the glass cupboard with the pot beside it
+4bb4 0af rows .............TTT
+4bb4 0b7 rows TTTTTTTFFFFFFFFF
+4bb4 0bf rows FFFFFFFF........
+4bb4 0e0-0e1 rows TTTTTTTTTTTTTTTT
+4bb4 0e8-0e9 rows TFFFFFFF........
+4bb4 0ac rows ............TTTT
+4bb4 0ad rows@8 ............TTTT|................
+4bb4 0b4 rows TTTTTTTTFFFFFFFF
+4bb4 0b5 rows@8 TTTTTTTTFFFFFFFF|FFFFFFFFFFFFFFFF
+4bb4 0bc-0bd rows FFFFFFFF........
+4bb4 11c-11d rows FFFFFFFF........
+# reception room
+4c2c 2bd rows TTTTTTTFFFFFFFFF
+4c2c 2c5 rows FFFFFFFFFFFFFFFF
+4c2c 2f8 rows FFFFFF..........
+4c2c 300-301 rows ...........TTTTT
+# restaurant
+4f44 2b4 inner
+4f44 2bc inner
+4f44 2c4 inner
+4f44 2b7 inner
+4f44 2bf inner
+4f44 2c7 inner
+4f44 2b4 wall@8 TTTTTTTTTTTTTTFF|FFFFFFFFFFFFFFFF
+4f44 2bc wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f44 2c4 wall@8 FFFFFFFF........|................
+4f44 2b7 wall@8 FFFFFFFFFFFFFFFF|TTTTTTTTTTTTTTFF
+4f44 2bf wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f44 2bf before self
+4f44 2bf* rows@8 ....TTTTTTTTTTTT|................
+4f44 2c7 wall@8 ................|FFFFFFFF........
+4f44 2c7 before self
+4f44 2c7* rows@8 FFFFFFFFFFFFFFFF|................
+4f44 2be rows@1 ................|....TTTTTTTTTTTT
+4f44 2c6 rows@1 ................|FFFFFFFFFFFFFFFF
+4f44 2ca-2cb rows TTTTTTTTTTTTTTTT
+4f44 2d2-2d3 rows TTTTTTTTTFFFFFFF
+4f44 2d8 rows ........TTTTTTTT
+4f44 2e0 rows TTTTTTTTTTTTTTTT
+4f44 2d9 rows TTTTTTTTTTTTTTTT
+4f44 2e1-2e4 rows TTTTTTTTTFFFFFFF
+4f44 2da-2dc rows ............TTTT
+# underpass
+4d04 2c1 back
+4d04 2c5-2c7 back
+4d04 2c9 back
+4d04 2cd-2cf back
+4d04 2c5 rows ........TTTTTTTT
+4d04 2cd rows TTTTTTTTTTTTTTTT
+4d04 2e3 back
+4c74 291 rows TFFFFFFF........
+4c74 289 rows .....TTTTTTTTTTT
+4c74 290 rows TFFF3TTTTTTFFFFF
+4c74 28f rows@15 SSSSSSSSSSSSSSTT|TTTTTTTTTTTTTTTT
+4c74 28f full
+4bb4 100 rows@15 ...........SSSSS|................
+4ee4 293 flat
+4ee4 29b flat
+4ee4 297 flat
+4ee4 29f flat
+4ee4 2a3-2a7 flat
+4ee4 283 rows FFFFFFFFFFFFFFFF
+4ee4 28b rows FFFFFFFFFFFFFFFF
+4ee4 287 rows FFFFFFFFFFFFFFFF
+4ee4 28f rows FFFFFFFFFFFFFFFF
+4ee4 294-295 flat
+4c2c 2e7 rows ............TTTT
+4f74 320 full
+4f74 281 inner
+4f74 289 inner
+4f74 291 inner
+4f74 283 inner
+4f74 28b inner
+4f74 293 inner
+4f74 281 wall@8 TTTTTTTTTTTTFFFF|FFFFFFFFFFFFFFFF
+4f74 289 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f74 291 wall@8 FFFFFFFF........|................
+4f74 283 wall@8 FFFFFFFFFFFFFFFF|TTTTTTTTTTTTFFFF
+4f74 28b wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f74 293 wall@8 ................|FFFFFFFF........
+4ee4 29e flat
+4ee4 28a flat
+4ee4 288 flat
+4eb4 29c rows TTTTTTTTTFF4TTTT
+4eb4 2a4 rows TTTTTFFFFFFF....
+4eb4 29c full
+4eb4 2a4 full
+4bb4 099 rows TTTTTTTTTFFFFFFF
+4bb4 099 full
+# stairs of the office tower, the flight that climbs to the right
+4bb4 250 cut .:16-16|12-9,T
+4bb4 250 cols 13-15/................
+4bb4 258 rows@13 ................|TTT.............
+4bb4 250 full
+4bb4 258 full
+4bb4 250 lift 6
+4bb4 258 lift 6
+4bb4 251 stair .:7--1,T
+4bb4 259 stair T
+4bb4 268 stair T
+4bb4 279 stair .:14-6,T
+4bb4 260 rows@13 ................|....TTTTFFFFF...
+4bb4 261 stair T:8-0,F:13-13,.
+4bb4 270 stair T:16-8,F
+4bb4 278 stair F:13-13,.
+4e6c 297 full
+4e6c 2a5 full
+4ecc 395 rows TTTTTTTTTTTTTTTT
+4ecc 395 full
+50c4 362 on 285
+4efc 288 inner
+4efc 290 inner
+4efc 298 inner
+4efc 2a0 inner
+4efc 2ce inner
+4efc 28a-28d inner
+50c4 354-356 up
+50c4 361 up
+50c4 360 up 9
+50c4 362 up
+4e6c 29b-29c full
+4e6c 29f inner
+4e6c 29f high 27
+4e6c 298 inner
+4e6c 298 high 27
+50c4 352 on 285
+4eb4 2a0 rows TTTTTTFFFFFFFFFF
+4eb4 2a8 rows FFFFFFFF........
+4eb4 2a8 full
+4f74 2bd-2be before 2b2
+4f74 2c5-2c6 before 2d8
+4f74 2c5-2c6 inner
+4f74 2bd* rows ............TTTT
+4f74 2be* rows@8 ............TTTT|................
+4f74 2c5* rows TTTTTTTTFFFFFFFF
+4f74 2c6* rows@8 TTTTTTTTFFFFFFFF|................
+4f74 2bd-2be face 12
+# lines that rose out of a carpet, a sofa and a counter flap; a statue whose white dots lay on the floor
+4bb4 043-046 flat
+4d7c 2b7 rows FFFFFFFFFFFFFFFF
+5094 2b4 rows@15 TTTTTTTFFFF.....|................
+4f44 2b0 low 5
+4f44 2b8 low 5
+# holes inside tables, machines and sacks
+4ecc 2bb rows tttttttttttttttt
+4ecc 2c3 rows tttttttttttttttt
+4ecc 2b8-2b9 full
+4ecc 305-306 full
+4e9c 2b5-2b6 heap 9/29f
+4e9c 2e2 heap 9/29f
+4f2c 31d-31e full
+4cec 30f full
+4cec 317 full
+4ecc 2bb full
+4ecc 2c3 full
+4ecc 2ba full
+4ecc 2c4 rows tttttttttttttttt
+4ecc 2c4 full
+4ecc 3f4 rows tttttttttttttttt
+4ecc 3f4 full
+4ecc 2c0-2c2 full
+4ecc 2bc full
+# the same potted plant and statue under other numbers (tools/twins.py)
+4e84 2f1 up
+4e84 2f0 up
+4e6c 2c6 up
+4e6c 2c7 up
+4e6c 323 up
+4bb4 15d up
+4c8c 2e7 up
+4bb4 0fe up
+4bb4 0fd up
+4e84 2f7 up
+4cec 2f0 up
+4cec 2f1 up
+4cec 2f2 up
+4f74 2da up
+4f74 2d9 up
+4f74 2b9 up
+4f74 2b8 up
+4e84 2ea up
+4e84 2e9 up
+4e84 2e8 up
+4e6c 2be up
+4e6c 2bf up
+4cec 2d5 up
+4f44 281 up
+4e6c 31b up
+4bb4 155 up
+4bb4 08c up
+4c8c 2df up
+4be4 340 up
+4bb4 0f6 up
+4bb4 0f5 up
+4e84 2ef up
+4eb4 29b up
+4cec 2e8 up
+4cec 2e9 up
+4cec 2ea up
+4c2c 2ca up
+4c2c 2ae up
+4f74 2d2 up
+4f74 2d1 up
+4f74 2b1 up
+4f74 2b0 up
+4ca4 288 up
+4ca4 297 up
+4be4 33d up
+4be4 362 up
+4be4 32f up
+4eb4 2a3 up 288
+# sofas and armchairs seen from the side, a shop shelf, a plant: found by tools/review.py lying
+4c8c 2de low 5
+4c8c 2e3-2e6 low 5
+4c8c 2eb low 5
+4be4 2a7 low 5
+4be4 2af low 5
+4be4 2bf low 5
+4cec 2ca-2cd up
+4cec 2da up
+4cec 295-296 up
+4cec 313 up
+4d94 30b up
+4d94 313 up
+# the ship's deck: a railing that runs at a slant and the round windows in the hull are drawn, not built
+4d94 351-353 flat
+4d94 358-35a flat
+4d94 360-362 flat
+4d94 368-36c flat
+4d94 370-374 flat
+4d94 378-379 flat
+4d94 37a-37c flat
+4d94 35b-35c flat
+4d94 363-364 flat
+4d94 3ae flat
+4d94 3b0-3b3 flat
+4d94 39a rows TTTTTTTTTTTTTTTT
+4d94 39a full
+4d94 39b rows TTTTTTTTTTTTTTTT
+4d94 39b full
+# the harbour's pier: a low kerb along the edges, a gate with a striped roof, crates, a van
+4b24 302-303 heap 3/1c1
+4b24 302-303 on 1c1
+4b24 31b on 1c1
+4b24 325 on 1c1
+4b24 31f on 1c1
+4b24 30b-30d on 1c1
+4b24 2d4-2d6 on 1c1
+4b24 306-307 on 1c1
+4b24 315-31a on 1c1
+4b24 313-314 on 12b
+4b24 31b rows TTTTTFFF........
+4b24 325 rows@8 TTTTTTTTTTTTTFFF|TTTTTFFF........
+4b24 31f rows TTTTTTTTFFFFFFF.
+4b24 30b rows@8 TTTTTTTTTTTTTTTT|............TTTT
+4b24 30c rows ............TTTT
+4b24 30d rows@8 ............TTTT|TTTTTTTTTTTTTTTT
+4b24 2d4-2d6 rows TTTTTTTTTTFFFFFF
+4b24 306-307 card
+4b24 313-31a card
+4b24 31d rows ........TTTTTFFF
+4b24 31e rows@8 ........TTTTTFFF|TTTTTTTTTTTTTFFF
+4b24 31d-31e on 1c1
+# the ship's dining tables: one plate, no steps; the monitor belongs to the back wall
+4d94 2d0-2d4 rows TTTTTTTTTTTTTTTT
+4d94 2d0-2d4 full
+5094 302 face
+4ecc 2a1 flat
+4d94 3bf hang
+4d94 281 hang
+4d94 3a4 face
+4d94 2a8-2a9 before 294
+4d94 2e6-2e7 before 294
+4d94 2e6-2e7 face
+4d94 2e6* rows@8 FFFFFFFFFFFFFFFF|................
+4d94 2e7* rows@8 ................|FFFFFFFFFFFFFFFF
+4d94 28b-28d face 9
+4d94 293 face
+4d94 295 face
+# power plant: the round machine stands before the wall, it is no part of it
+4e9c 2e8-2ed before 295
+4e9c 2e8* stair .:22-10,T
+4e9c 2eb* stair .:22-10,T
+4e9c 2e9* rows ........TTTTTTTT
+4e9c 2ec* rows ........TTTTTTTT
+4e9c 2ea* stair .:10-22,T
+4e9c 2ed* stair .:10-22,T
+4e9c 2f0 rows@3 ................|FFFFFFFFFFFFFFFF
+4e9c 2f3 rows@3 ................|FFFFFFFFFFFFFFFF
+4e9c 2f1 rows FFFFFFFFFFFFFFFF
+4e9c 2f4 rows FFFFFFFFFFFFFFFF
+4e9c 2f2 rows@13 FFFFFFFFFFFFFFFF|................
+4e9c 2f5 rows@13 FFFFFFFFFFFFFFFF|................
+4e9c 2f8 rows@3 ................|FFFFFFFFFFFFF...
+4e9c 2fb rows@3 ................|FFFFFFFFFFFFF...
+4e9c 2f9 rows FFFFFFFFFFFFFFF.
+4e9c 2fc rows FFFFFFFFFFFFFFF.
+4e9c 2fa rows@13 FFFFFFFFFFFFF...|................
+4e9c 2fd rows@13 FFFFFFFFFFFFF...|................
+# stairs that go up to the right, in the ship and under the ground
+4d94 2e8-2e9 before 294
+4d94 2e8 stair .:12-4,T
+4d94 2e9 stair .:4--4,T
+4d94 2f0 stair T:20-13,F
+4d94 2f1 stair T:13-5,F
+4d94 2f8 stair T:4--3,F:12-12,.
+4d94 2f9 stair F:12-12,.
+4d94 3a0 stair T:4--3,F:12-12,.
+4d94 3a1 stair F:12-12,.
+4ee4 2c6 stair T:4--3,F:12-12,.
+4ee4 2c7 stair F:12-12,.
+4f2c 2d6-2d7 before 2d5
+# trees in the park: every one of the four is a thing of its own
+4d4c 28d round 9/4=
+4e9c 2f0-2f5 full
+4e9c 2f8-2fd full
+# lower corridor of the ship: its map begins with a dark row, the back wall comes below it
+1.8 28c face
+1.8 286-287 face
+1.8 3bf face
+1.8 281-282 face
+1.8 294 face
+1.8 354 face
+1.8 3a3 face
+4d94 36d-36e flat
+4d94 375 flat
+4d94 37d flat
+4d94 381 flat
+4d94 385 flat
+4d94 388-389 flat
+4d4c 285-286 on 281
+4d4c 28d on 281
+4d4c 295 on 281
+# waste basket: a round opening and a round front
+4d94 289 rows .TTTTTTTTFFFFFF.
+4d94 289 on 298
+# the tree in the shade of the wall
+4d4c 2ba rows FFFFFFFFFFFFFFFF
+4d4c 2ba on 289
+4d4c 2bf rows FFFFFFFFFFFF....
+4d4c 2bf on 289
+# orange shelves: a stack of boxes stands before their left half
+4ecc 319 full
+4ecc 393-394 rows FFFFFFF8TTTTTTTT
+4ecc 393-394 full
+# yellow stairs up to the right
+14.0 0eb-0ec before 0b0
+14.0 0eb stair .:16-8,T
+14.0 0ec stair .:8-0,T
+14.0 0f3 stair T:14-6,F
+14.0 0f4 stair T:6--2,F
+14.0 0fb-0fc stair F:8-8,.
+# dish counter: its near side is out of sight behind the wall in front
+1.10 2bf rows TTTTTTTTTTTTTTTT
+1.10 2ea-2eb rows TTTTTTTTTTTTTTTT
+1.10 2bf full
+1.10 2ea-2eb full
+1.10 2bf lift 8
+4ecc 392 rows FFFFFFFFFFFFFFFF
+4ecc 392 full
+# purple stairs up to the right
+4ecc 2c5 before 289
+4ecc 2c5 stair .:17-9,T
+4ecc 2cb-2cd before 291
+4ecc 2cc stair .:9-1,T
+4ecc 2cd stair .:1--7,T
+4ecc 2cb rows@13 ................|.........FFFFFFF
+4ecc 2d3 rows@13 ................|FFF.............
+4ecc 2d4 stair T:18-10,F
+4ecc 2d5 stair T:10-2,F
+4ecc 2dc stair T:2--6,F:13-13,.
+4ecc 2dd stair F:13-13,.
+4ecc 2db rows@13 ................|....FFFFFFFFF...
+# the house on the roof: its foot is hidden by the railing
+4e6c 336 rows TTTTTTTTTTTTTTTT
+4e6c 33f rows TTTTTTTTTTTTTTTT
+4e6c 33c-33e rows FFFFFFFFFFFFFFFF
+4e6c 344-346 rows FFFFFFFFFFFFFFF.
+4e6c 347 rows FFFFFFFFFFFFFFFF
+4e6c 336 full
+4e6c 33f full
+4e6c 33c-33e full
+4e6c 344-346 full
+4e6c 347 full
+4e6c 349-34a rows FFFFFFF7FFFFFFFF
+4ee4 2ac stair .:8-16,T
+# corners and ends of the walls lie on squares one can walk behind
+4e9c 281-282 high 32
+4e9c 290 high 32
+# tile maze: the rim of a wall is drawn on the lowest dots of the square behind it; it belongs to the wall
+4cbc 293 rows ............TTTT
+4cbc 2c4-2c5 rows ............TTTT
+4cbc 2c9 rows ............TTTT
+4cbc 292 rows@1 ................|............TTTT
+4cbc 2d0 rows@1 ................|............TTTT
+4cbc 2d2 rows@1 ................|............TTTT
+4cbc 2bb-2bc rows@1 ................|............TTTT
+4cbc 2c1 rows@1 ................|............TTTT
+4cbc 294 rows@15 ............TTTT|................
+4cbc 2cb rows@15 ............TTTT|................
+4cbc 2ba rows@15 ............TTTT|................
+4cbc 2c2 rows@15 ............TTTT|................
+4cbc 292-294 full
+4cbc 2c4-2c5 full
+4cbc 2c9 full
+4cbc 2cb full
+4cbc 2d0 full
+4cbc 2d2 full
+4cbc 2ba-2bc full
+4cbc 2c1-2c2 full
+4cbc 292-294 on 281
+4cbc 2c4-2c5 on 281
+4cbc 2c9 on 281
+4cbc 2cb on 281
+4cbc 2d0 on 281
+4cbc 2d2 on 281
+4cbc 2ba-2bc on 281
+4cbc 2c1-2c2 on 281
+# counters and glass cases: the far rim of their top is drawn on the square behind them
+4bcc 2bf rows ............TTTT
+4bcc 2aa rows@15 ............TTTT|.............TTT
+4bcc 2aa full
+4bcc 2bf full
+4bcc 2aa on 281
+4bcc 2bf on 281
+4c8c 2cc rows ............TTTT
+4c8c 2ce rows ............TTTT
+4c8c 2cd rows@15 ............TTTT|.............TTT
+4c8c 2cc-2ce full
+4c8c 2cc on 079
+4c8c 2ce on 079
+4c8c 2cd on 081
+4e6c 2f8 rows@1 .............TTT|............TTTT
+4e6c 308 rows@1 .............TTT|............TTTT
+4e6c 2f9 rows ............TTTT
+4e6c 309 rows ............TTTT
+4e6c 2fa rows@15 ............TTTT|.............TTT
+4e6c 303 rows@15 ............TTTT|.............TTT
+4e6c 30a rows@15 ............TTTT|.............TTT
+4e6c 2f8-2fa full
+4e6c 303 full
+4e6c 308-30a full
+4e6c 2f8-2fa on 2c5
+4e6c 303 on 2c4
+4e6c 308-30a on 2c0
+4e84 2fb rows@1 ...........TTTTT|..........TTTTTT
+4e84 2fc rows ..........TTTTTT
+4e84 2fd rows@15 ..........TTTTTT|...........TTTTT
+4e84 2fb-2fd full
+4e84 2fb on 2ec
+4e84 2fc-2fd on 281
+# the ship's great hall: the whole block has one height, its first row belongs to it; + = it goes on where the floor ends, like the walls beside it
+# the ship's kitchen: plates lie flat on the counter
+1.10 2f2 rows TTTTTTTTTTTTTTTT
+1.10 2f2 full
+1.10 2ea-2eb lift 8
+1.10 2f2 lift 8
+5094 2c7 reach
+5094 295 reach
+# a side wall that ends in one plane
+4f44 287 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f44 28f wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+# the round tank in the laboratory: its rim and its shoulders are one body
+4c8c 2ab-2ac reach
+4c8c 2b3-2b4 reach
+# the cut corners of the floor: black that only means "here the room ends"
+4be4 2a1-2a2 flat
+4bcc 2bd-2be flat
+# the shop's slanted corners, made like those of the healing centre
+4bcc 290 inner
+4bcc 291 inner
+4bcc 298 inner
+4bcc 299 inner
+4bcc 2a0 inner
+4bcc 2a1 inner
+4bcc 290 cut .:13--2,F!
+4bcc 291 cut .:-2-13,F!
+4bcc 298-299 face
+4bcc 2a0 cut F:15-1,.!
+4bcc 2a1 cut F:1-15,.!
+4d4c 291 slant
+4d4c 292 slant
+4d4c 299 slant
+4d4c 29a slant
+4d4c 2a1 slant
+4d4c 2a2 slant
+4d4c 287 rows FFFFFFFFFFFFFFFF
+4d4c 297 rows FFFFFFFFFFFFFFFF
+4d4c 287 on 281
+4d4c 297 on 281
+# the saloon deck: side walls with an even top
+4d7c 2c8-2c9 on 28b
+4d7c 2a8 on 289
+4d7c 2c8 rows TTTTTTTTTTTFFFFF
+4d7c 2c9 rows@8 TTTTTTTTTTTFFFFF|FFFFFFFFFFTTTFFF
+4c8c 318-31a on 069
+4c8c 313 on 069
+4c8c 2b8-2b9 on 069
+4c8c 318-31a apart 1
+4c8c 320-322 apart 1
+4c8c 328-32a apart 1
+4c8c 313 apart 2
+4c8c 31b apart 2
+4c8c 323 apart 2
+4efc 2da heap 14/282
+4efc 2b3 heap 14/282
+4d94 3a7 as 298
+4d94 3a8 as 2a4
+4d94 2e4 as 2a4
+4c8c 2dc-2dd slim
+4d7c 2a8 slim
+4d7c 2c9 slim
+4c8c 2c0 rows@2 ............FFFF|FFFFFFFFFFFFFFFF
+4c8c 2c1 rows@14 FFFFFFFFFFFFFFFF|............FFFF
+4d7c 290 before 2a2
+4d7c 2a0 before 2a2
+4d7c 290* rows TTTTTTTTTTTFFFFF
+4d7c 2a0* rows@8 TTTTTTTTTTTFFFFF|..........TTTFFF
+4efc 2d6 heap 14/282
+4f5c 287 full
+4f5c 283-284 full
+4f5c 2a0 full
+4f5c 28f full
+4f5c 28b-28c full
+4f5c 2a8 full
+4f74 298-299 on 2b2
+4f74 2a0-2a1 on 2ba
+4e9c 2b4 inner
+4e9c 2bc inner
+4e9c 2a0 inner
+4f14 28d on 28d
+4f14 28b on 28b
+4f14 294 rows .........TTTTTTT
+4d7c 283 on 283
+4cec 28c on 28c
+4cec 28d-28e behind 28c/15
+4d94 2e6 behind 294
+4be4 2d7 behind 284
+4be4 33d on 33a/2
+1.5 283-284 high 25+
+1.5 2ad high 25+
+1.5 290 high 25+
+1.5 2a7 high 25+
+1.5 285 high 25+
+1.5 2a6 high 25+
+1.5 2ae-2af high 25+
+1.5-1.11 28e-28f high 25+
+1.5-1.11 284 high 25+
+1.5-1.11 2b6 high 25+
+1.5-1.11 2be high 25+
+1.5-1.11 286 high 25+
+4bcc 2a2-2a4 rows FFFFFFFF........
+4c8c 326 rows ....TTTTTTTTTFFF
+4c8c 32e rows FFFFFFFF........
+4d94 286-287 rim 7
+4d94 28b-28d rim 7
+4d94 3a3-3a4 rim 7
+4d94 3bf rim 7
+4d94 286 cap 2
+4d94 28e cap 2
+4d94 287 cap 1
+4d94 28f cap 1
+4d94 286 behind 28c
+4d94 28e behind 294
+4d94 2ee rows FFFFFFFF........
+4d94 2ef rows FFFFFFFF........
+4d94 2ee-2ef apart 1
+1.10 3be high 25+
+1.10 296-297 high 25+
+4d94 3b8-3b9 rows TTTTTTTTFFFFFFFF
+4d94 3ba-3bb rows FFFFFFFFFFFFFFFF
+4e6c 372 rows@4 ..FFFFFFFFFF....|................
+4bb4 005-006 rows TTTTTTTTTTTTTTTT
+4e6c 2a4 rows@12 ................|..FFFFFFFFFF....
+4e6c 372 apart 1
+4e6c 2a4 apart 1
+4bb4 005-006 full
+4ecc 288-289 rim 6
+4ecc 28a-28c rim 6
+4ecc 2ad rim 6
+4ecc 2af rim 6
+4ecc 2ff rim 6
+4ecc 2c5 rim 6
+4ecc 26c rim 6
+4ecc 288 cap 2
+4ecc 290 cap 2
+4ecc 28c cap 1
+4ecc 294 cap 1
+4ecc 2e1 high 26
+4ecc 2b3 high 26
+4ecc 2e1 from 8
+4ecc 2b3-2b4 from 8
+4ecc 2b4 high 26
+4ecc 2e0 high 26
+4ecc 2e0 from 8
+4ecc 339-33a high 26
+4ecc 3a0 high 26
+4ecc 3ed-3ee high 26
+4ecc 339-33a from 8
+4ecc 3a0 from 8
+4ecc 3ed-3ee from 8
+4ecc 3c4-3c5 from 0
+4ecc 330 rim 6
+4ecc 340-342 rim 6
+4ecc 35d-35f rim 6
+4ecc 37d rim 6
+4ecc 37f rim 6
+4ecc 38a-38b rim 6
+4ecc 2f8 face
+4ecc 2fb-2fc face
+# the box and the pile of books before it are two things
+4eb4 2b3 apart 1
+# flower hall: the walls towards us are 24 high, the back wall's top lies at the same height
+4d4c 2a0 high 24
+4d4c 298 high 24
+4d4c 290 high 24
+4d4c 293 high 24
+4d4c 29b high 24
+# laboratory: the back wall's top is five rows deep and the posts that come forward have their own
+4bb4 068 wall@8 TTTTTTTTTTTTFFFF|TTTTTFFFFFFFFFFF
+4bb4 06a wall@8 TTTTTFFFFFFFFFFF|TTTTTTTTTTTTFFFF
+4bb4 070 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4bb4 072 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4bb4 078 wall@8 FFFFFFF.........|................
+4bb4 07a wall@8 ................|FFFFFFF.........
+4bb4 068-06e rim 5
+4c8c 2b8-2b9 rim 5
+4c8c 2bd-2be rim 5
+4c8c 2f9-2fa rim 5
+4c8c 304 rim 5
+4c8c 313-316 rim 5
+4c8c 318-31a rim 5
+4c8c 324 rim 5
+4c8c 28d rim 5
+4c8c 29d rim 5
+4bb4 098 rim 5
+# restaurant: the same with six rows
+4f44 2b5-2b6 rim 6
+4f44 2b4 wall@8 TTTTTTTTTTTTTTFF|TTTTTTFFFFFFFFFF
+4f44 2b7 wall@8 TTTTTTFFFFFFFFFF|TTTTTTTTTTTTTTFF
+4d4c 2a0 full
+4d4c 298 full
+4d4c 290 full
+4d4c 293 full
+4d4c 29b full
+# posts in the corners come forward over their whole height, not only with their foot
+4bb4 068 inner
+4bb4 06a inner
+4bb4 070 inner
+4bb4 072 inner
+4bb4 078 inner
+4bb4 07a inner
+4d04 281 inner
+4d04 286 inner
+4d04 289 inner
+4d04 28e inner
+4d04 291 inner
+4d04 296 inner
+4d04 299 inner
+4d04 29e inner
+4d1c 285 inner
+4d1c 287 inner
+4d1c 28d inner
+4d1c 28f inner
+4d1c 295 inner
+4d1c 297 inner
+4d1c 29d inner
+4d1c 29f inner
+4d4c 2a3 high 24
+4d4c 294 high 24
+4d04 289 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d04 291 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d04 28e wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d04 296 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d04 299 wall@8 FFFFFFFF........|................
+4d04 29e wall@8 ................|FFFFFFFF........
+4d04 280 rim 8
+4d04 282 rim 8
+4d04 287 rim 8
+4d04 295 rim 8
+4d1c 28d wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d1c 295 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d1c 28f wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d1c 297 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4d1c 29d wall@8 FFFFFFFF........|................
+4d1c 29f wall@8 ................|FFFFFFFF........
+4d1c 286 rim 8
+4d1c 294 rim 8
+4d1c 2a6-2a7 rim 8
+4f2c 2a1 inner
+4f2c 2a3 inner
+4f2c 2a9 inner
+4f2c 2ab inner
+4f2c 2b1 inner
+4f2c 2b3 inner
+4f2c 288-289 inner
+4f2c 2a9 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f2c 2ab wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f2c 2b1 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f2c 2b3 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f2c 2a0 rim 7
+4f2c 2a2 rim 7
+4f2c 2a4 rim 7
+4f2c 2dc rim 7
+4f2c 2f7 rim 7
+# the big tank: its lid lies 27 high
+4eb4 291-293 rows TTTTTFFFFFFFFFFF
+4eb4 295-297 rows FFFFFFFFFFFFFFFF
+# what stands before the laboratory's wall has the bare wall behind it, not a picture or a window
+4c8c 320-322 on 071
+4bb4 06b-06c on 069
+4bb4 06d-06e on 069
+4bb4 073-074 on 071
+4bb4 075-076 on 071
+4bb4 085-086 on 071
+4c8c 29d on 069
+4c8c 2ad on 071
+4c8c 2a6 on 071
+4eb4 28e-28f rows TTTTTFFFFFFFFFFF
+4c8c 29d rows ............TTTT
+4c8c 2ad rows TTTTTTFFFFFFFFFF
+4c8c 2b5 rows FFFFFFFF........
+# mansion, basement: the feet of its posts
+4f2c 290-291 inner
+4f2c 290 wall@8 FFFFFFFF........|................
+4f2c 291 wall@8 ................|FFFFFFFF........
+# museum: the foot of the stairs stands on the floor
+4c2c 2c8 full
+# bicycle shop: posts in both corners
+4c5c 285 inner
+4c5c 287 inner
+4c5c 28d inner
+4c5c 28f inner
+4c5c 295 inner
+4c5c 297 inner
+4c5c 285 wall@8 TTTTTTTTTTTTTTTT|TFFFFFFFFFFFFFFF
+4c5c 287 wall@8 TFFFFFFFFFFFFFFF|TTTTTTTTTTTTTTTT
+4c5c 28d wall@8 TFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4c5c 28f wall@8 FFFFFFFFFFFFFFFF|TFFFFFFFFFFFFFFF
+4c5c 295 wall@8 FFFFFFFFFFFFFFFF|................
+4c5c 297 wall@8 ................|FFFFFFFFFFFFFFFF
+4c5c 285-287 rim 1
+# mansion: where two walls meet the top goes on without a gap
+4f2c 30c high 41
+4f2c 335 high 41
+4f2c 30c full
+4f2c 335 full
+4f2c 2ee full
+4f2c 32d-32e full
+4f2c 336 full
+# moving stairs in the healing centres: the far rail is one smooth thin face
+4be4 2d0 slim
+# desk with a computer: the desk ends where its own drawing ends, the stool stands before it
+4c74 291 full
+# the class rooms: the post at the left edge is described dot by dot like the other two
+4f5c 285 full
+4f5c 28d full
+4f5c 295 full
+4f5c 297 full
+# bed in the house on the islands
+4f14 2e8-2ea rows TTTTTTTTTTTTTTTT
+4f14 2f0-2f2 front 5
+4f14 2e8-2ea full
+4f14 2f0-2f2 full
+4f14 2e8 cols 13-15
+4f14 2f0 cols 12-15
+4f14 2ea cols 0-4
+4f14 2f2 cols 0-4
+# shop roof: the railing stands
+4e6c 33a rows ........FFFFFFFF
+4e6c 342 rows ........FFFFFFFF
+4e6c 341 rows FFFFFFFFTTTTTTTT
+4e6c 339 rows ........FFFFFFF8
+4e6c 339 full
+4e6c 339 on 357
+4e6c 338 rows ........TTTTTTTT
+4e6c 35d rows ........TTTTTTTT
+4e6c 338 on 357
+4e6c 35d on 357
+4e6c 340 rows TTTTTTTTTTTTTTTT
+4e6c 348 rows TTTTTTTTTTTTTTTT
+4e6c 351 rows TTTTTTTTTTTTTTTT
+4e6c 359 rows TTTTTTTTTTTTTTTT
+4e6c 350 rows TTTTTTTTTTFFFFFF
+4e6c 352 rows TTTTTTTTTTFFFFFF
+4e6c 358 rows FFFFFFFFTTTTTTTT
+4e6c 35a rows FFFFFFFFTTTTTTTT
+4e6c 338 cols 8-15
+4e6c 340 cols 8-15
+4e6c 348 cols 8-15
+4e6c 350 cols 8-15
+4e6c 358 cols 8-15
+4e6c 35d cols 0-7
+4e6c 351 cols 0-7
+4e6c 359 cols 0-7
+4e6c 352 cols 0-7
+4e6c 35a cols 0-7
+# drinks machines: the yellow lid is the top, the rest their front
+4e6c 325 rows TTTTTTTTFFFFFFFF
+4e6c 32d rows FFFFFFFFFFFFFFFF
+4e6c 325 full
+4e6c 32d full
+# stone figure in the tower, on its high foot
+4efc 2c6 up
+4efc 2cf up
+4efc 2d7 up
+# desk with a computer: beside the stool the desk goes on to its own foot
+4c74 290 cols 3-13/TFFFFFFF........
+4c74 290 full
+# the machine's tongue comes out of the counter: only the belt is raised, beside it the counter's front goes on, before it lies the floor
+4d7c 2d4 rows TTTTTTTTTTTTTFFg
+4d7c 2d4 cols 4-11/TTTTTTTTTTTTTFFF
+4d7c 297 rows TTTTTTTTTTTTTTTT
+4d7c 297 cols 4-11/FFFFFFFFFFFFFFFF
+4d7c 29f rows TTTTTTTTTTTTTTTT
+4d7c 29f cols 4-11
+4d7c 2a7 rows FFFFFFFFFFFFFFFF
+4d7c 2a7 cols 4-11
+4d7c 2d4 full
+4d7c 297 full
+4d7c 29f full
+4d7c 2a7 full
+# shop roof: the lift house has one roof
+4e6c 337 rows TTTTTTTTTTTTTTTT
+4e6c 337 full
+4e6c 32e-32f rows ........TTTTTTTT
+4e6c 34f rows ........TTTTTTTT
+4e6c 32e-32f full
+4e6c 34f full
+4e6c 32e-32f on 357
+4e6c 34f on 357
+# game corner: where two wall tops meet the inner corner is whole
+4e6c 365 wall@7 TTTTTTTTTTTTTFFF|....TTTTTTTTTFFF
+# desk with a screen: keyboard and tower end on the last row
+4bb4 075 rows .SSSSSSSSSSSSSSS
+4bb4 076 rows@8 SSSSSSSSSSSSSSSS|.....TTTTTTTTTTT
+# the machine's low flap: its orange top belongs to it
+4d7c 29d-29e rows ........TTTTTTTT
+4d7c 29d-29e full
+# healing centre: the crate before the counter ends with its own outline
+4be4 37e full
+# stair railing in the hideout: its left end is drawn on the last two columns of the floor square beside it
+4bb4 265 rows ......TTTTTFFFFF
+4bb4 265 full
+4bb4 265 cols 14-15
+4bb4 266 full
+# moving stairs in the healing centres: the flat end of the far rail is as high as the end of its slope
+4be4 2d1 rows ........FFFFFFFF
+4be4 2d9 rows ................
+# and the stairs are two real steps, 7 and 3 dots high, that go on up to the near rail
+4be4 2d0 cut .:-1-7,F:9-9|13,D
+4be4 2d8 cut D:7-15,F
+4be4 2d0 deck 73
+4be4 2d8 deck 73
+4be4 2e1 rows@12 FFFFFFFF........|.FFFFFFF........
+# the big stairs in the mansion: their lowest end is drawn on two squares of floor: rail and first step stand like the rest
+4f2c 36b cut .:16-16|0,.:10--2,T:-60-12<3,F
+4f2c 363 cut .:16-16|0,F:92--16<6,.:260--40<16,T
+4f2c 36b full
+4f2c 363 full
+# stairs in the ship: the end of their rail pokes two dots into the floor square beside them
+1.8 355 rows ...FFFF.........
+1.8 355 cols 14-15
+1.8 355 full
+1.8 355 lift 6
+# the machine on the ground floor of the tower office: its foot has the colour of the floor joints, it is still its foot
+4ecc 3f7 rows FFFFFFFF........
+4ecc 3f7 full
+# the same machine: the white part drawn on the wall is its top, it reaches back to the wall
+4ecc 3ef before 330
+4ecc 3ef* rows ......TTTTTTTTTT
+1.57 062 before 387
+1.57 062* rows TTFFFFFFFFFFFFFF
+# the rows of machines in the mansion: real machines before the wall, 15 or 18 dots high, their feet on the floor square below
+4f2c 317 before 2aa
+4f2c 317* rows ............TTTT
+4f2c 31d-31f before 2b2
+4f2c 31f* rows TTTTTTFFFFFFFFFF
+4f2c 31d-31e* rows ..TTTTTTTFFFFFFF
+4f2c 325-327 rows FFFFFFFF........
+4f2c 325-327 full
+4f2c 36c-36e rows FFFFFFFF........
+4f2c 36c-36e full
+4f2c 317 rows ............TTTT
+# the lamp on a wall: its round back rises over the edge of the wall, it stays as high as the wall
+4d64 2ad cut .:16-12|12-16>13,T
+4d64 2ad full
+4d64 2ad lift 26
+# waste basket: only its round body stands, the shadow around its foot lies on the floor
+4d94 289 cut .:4--1|-1-4>1,T:9-9,F:1-29|29-1<15,.
+4d94 289 cols 1-14
+# laboratory: the back of the computer shows over the edge of its square
+4eb4 2a7 rows@8 ..............TT|................
+4eb4 2a7 full
+4eb4 2a6 rows@8 TTTTFFFFFFFFFFFF|.....TTTTTTTTTTT
+4eb4 2a6 full
+# armchairs and couches one can sit on: none of them lies flat on the floor
+4f74 2c1 front 0
+4f74 2c9 front 5
+4f74 2c2-2c3 rows TTTTTTTTTTTTTTTT
+4f74 2ca-2cb rows TTTTTTTTTTFFFFFF
+4f74 2ca-2cb apart 1
+4f74 2c2-2c3 apart 1
+4f8c 2e0-2e2 rows TTTTTTTTTTFFFFFF
+4f8c 2e0-2e2 full
+4f8c 2cb cut .:4-4|9--9<4>1,T
+4f8c 304 rows TTTTTTTTTTTTTTTT
+4f8c 2d3 rows TTTTTTTTTTFFFFFF
+4f8c 2cb full
+4f8c 304 full
+4f8c 2d3 full
+# the rows of machines in the power plant, like those of the mansion
+4e9c 308 before 28d
+4e9c 308 rows ..........TTTTTT
+4e9c 308* rows ..........TTTTTT
+4e9c 310 before 295
+4e9c 310* rows TTFFFFFFFFFFFFFF
+4e9c 2ee-2ef before 295
+4e9c 2ee-2ef* rows ..TTTTTTTFFFFFFF
+4e9c 2f6-2f7 full
+4e9c 318 full
+# the small statue beside the cupboard stands in one piece
+4f74 2c6* rows@8 TTTTTTTTFFFFFFFF|.........TTFFFFF
+4f74 2cd rows FFFFFFF.........
+4f74 2ce rows FFFFFFF.........
+# the pot at the edge of the hall is no part of the box before it
+11.0 297 rows TTTTTTTTTTTTFFFF
+11.0 297 apart 1
+11.0 297 cols 2-13
+# the shoulders of the round machine follow its drawn outline dot by dot
+4e9c 2e8* cut .:22-15|14-9>10,T
+4e9c 2eb* cut .:22-15|14-9>10,T
+4e9c 2ea* cut .:9-14>10|15-22,T
+4e9c 2ed* cut .:9-14>10|15-22,T
+4e9c 2f0 cut .:6--9,F
+4e9c 2f3 cut .:6--9,F
+4e9c 2f0 cols 3-15
+4e9c 2f3 cols 3-15
+4e9c 2f2 cut .:-9-6,F
+4e9c 2f5 cut .:-9-6,F
+4e9c 2f2 cols 0-12
+4e9c 2f5 cols 0-12
+# the reception counters in the office tower: one height all along, their end reaches the wall
+4ecc 36c full
+4ecc 373 full
+4ecc 369 rows .............TTT
+4ecc 369 full
+4ecc 364 before 338
+4ecc 364* rows .........TTTTTTT
+4ecc 364 rows .........TTTTTTT
+# the portable computer on it: keys and screen stand, the counter around it stays flat
+4ecc 374 cut T:5-5|12--3<5,S:16-16|27-12,T
+4ecc 374 cols 3-14/TTTTTTTTTTTTTTTT
+4ecc 374 full
+# the pool house: the lower half of the back wall stands too, with its safe and its windows
+50ac 298-29a face
+50ac 2c8 face
+50ac 2ca face
+50ac 2c9 face
+50ac 2c3-2c6 inner
+50ac 2cb-2ce inner
+50ac 2c3 wall@8 .........TTTTTTT|.........TTTTTTT
+50ac 2c5 wall@8 .........TTTTTTT|.........TTTTTTT
+50ac 2cb wall@8 TTTTTTTTFFFFFFFF|TTTTTTTTFFFFFFFF
+50ac 2cd wall@8 TTTTTTTTFFFFFFFF|TTTTTTTTFFFFFFFF
+50ac 2c4 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+50ac 2c6 wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+50ac 2cc wall@8 FFFFFFF.........|FFFFFFF.........
+50ac 2ce wall@8 FFFFFFF.........|FFFFFFF.........
+50ac 2c3-2c6 rim 8
+50ac 2cb rim 8
+50ac 2cc-2ce rim 8
+4f8c 305 rows@11 ................|......TTTTTTTTTT
+# the stairs up in the department house: real steps, the end of the rail stands on the floor
+4f8c 300 stair .:0-8,T
+4f8c 301 stair .:8-16,T
+4f8c 308 stair T:3-10,F
+4f8c 309 stair T:11-18,F
+4f8c 310 stair F
+4f8c 311 stair T:-4-3,F
+4f8c 312 rows ..FFFFFFFFFFFFFF
+4f8c 312 cols 0-2/................
+4f8c 312 full
+# more stairs that were plain blocks: the hero's home, the office tower, the ghosts' tower
+4.0 016 stair .:15-8,T
+4.0 017 stair .:7-0,T
+4.0 01e stair T:14-6,F
+4.0 01f stair T:6--2,F
+4.0 026-027 stair F:7-7,.
+4ecc 350 stair .:16-8,T
+4ecc 351 stair .:8-0,T
+4ecc 358 stair T:18-11,F
+4ecc 359 stair T:10-3,F
+4ecc 360 stair T:3--4,F
+4ecc 361 stair F
+4ecc 3a9 rows ..FFFFFFFFFFFFFF
+4ecc 3a9 cols 13-15/................
+4ecc 3a9 full
+4bb4 26a stair .:0-8,T
+4bb4 26b stair .:8-16,T
+4bb4 272 stair T:3-10,F
+4bb4 273 stair T:11-18,F
+4bb4 27a stair F
+4bb4 27b stair T:-4-3,F
+4bb4 27c rows ..FFFFFFFFFFFFFF
+4bb4 27c cols 0-2/................
+4bb4 27c full
+4efc 2bb stair .:-8-0,T
+4efc 2bc stair .:0-8,T
+4efc 2c3 stair T:5-14,F
+4efc 2c4 stair T:14-22,F
+4efc 2cc stair T:-2-6,F
+4efc 2d5 stair F
+# the ship: stairs that go down lie in the floor, only their rail stands
+4d94 3b8-3b9 flat
+4d94 3ba-3bb rows ........TTTTFFFF
+4d94 3ba-3bb full
+4d94 3bc rows ........TTTTFFFF
+4d94 3bc cols 12-15/................
+4d94 3bc full
+# the rails of the stairs that go down end at the wall
+4f8c 2a4 rows@5 ......TTTTTTTTTT|................
+4f8c 2a2 rows@5 TTTTTTTTTTTTTTTT|................
+4f8c 2aa rows@5 TTTTTTTTTTTFFFFF|.......TTTTFFFFF
+# upstairs in the two homes: the steps down lie in the floor, the white rail runs around them up to the wall
+4.1 005 rows@5 TTTTTTTTTTTTTTTT|................
+4.1 006 flat
+4.1 00d rows@5 TTTTTTTTTTFFFFF.|.....TTTTTFFFFF.
+4.1 00e rows .....TTTTTFFFFF.
+4.1 015 rows@5 .........TTTTTTT|................
+4.1 005 full
+4.1 00d full
+4.1 00e full
+14.1 0da rows@5 TTTTTTTTTTTTTTTT|................
+14.1 0db flat
+14.1 0e2 rows@5 TTTTTTTTTTFFFFF.|.....TTTTTFFFFF.
+14.1 0e3 rows .....TTTTTFFFFF.
+14.1 0ea rows@5 .........TTTTTTT|................
+14.1 0da full
+14.1 0e2 full
+14.1 0e3 full
+4.1 015 full
+14.1 0ea full
+# the orange flap at the end of the counter hangs at the height of its top
+4e6c 2a2 cut .:4-4|4-0,T:13-13,F!
+4e6c 374 cut .:0-4|4-4,T:13-13,F!
+4e6c 2a3 rows TTTTFFFFFFFF....
+4e6c 2a3 cols 0-3/................
+4e6c 2a3 full
+4e6c 2a3 lift 19
+4e6c 373 rows TTTTFFFFFFFF....
+4e6c 373 cols 12-15/................
+4e6c 373 full
+4e6c 373 lift 19
+4e6c 2a2 on 281
+4e6c 2a3 on 281
+4e6c 373 on 281
+4e6c 374 on 281
+# the wall behind the end of the rail is the plain one, without the sill of the window beside it
+4f8c 305 on 291
+4f8c 2a4 on 291
+# upper floor of the museum: the steps down lie in the floor between their two rails
+4c2c 2ba-2bb flat
+4c2c 2b2-2b3 rows ........TTTTTFFF
+4c2c 2b2-2b3 full
+4c2c 2c2-2c3 rows ........TTTTTFFF
+4c2c 2c2-2c3 full
+4c2c 2b4 rows ........TTTTTFFF
+4c2c 2b4 cols 0-0/................
+4c2c 2b4 full
+4c2c 2c4 rows ........TTTTTFFF
+4c2c 2c4 cols 0-0/................
+4c2c 2c4 full
+# curtains of the ship: one piece from the rail down to the floor
+4d94 2e6 rows@8 FFFFFFFFFFFFFFFF|................
+4d94 2e7 rows@8 ................|FFFFFFFFFFFFFFFF
+4d94 2ee-2ef apart 0
+# the partition that runs from the back wall towards us: its end lies against the wall
+4e84 297 rows ........TTTTTTTT
+4e84 28d full
+# the roof garden: the painted lines and the rim along its edge lie on the roof, all the way to the far end
+2.9 31a flat
+2.9 370 flat
+2.9 37a flat
+2.9 345 flat
+2.9 378 flat
+2.9 371-374 flat
+2.9 36d flat
+2.9 37c flat
+2.9 31c flat
+2.9 343 flat
+2.9 31a inner
+2.9 370 inner
+2.9 37a inner
+2.9 345 inner
+# and below its rim the front of the building goes down: it lies in one piece, standing it would hide two rows of the roof
+2.9 31e-31f flat
+2.9 321-326 flat
+2.9 328-32e flat
+2.9 330-336 flat
+2.9 338-33e flat
+2.9 340-341 flat
+2.9 346-347 flat
+2.9 36b-36c flat
+2.9 372 flat
+2.9 379 flat
+2.9 37b flat
+# the two poles on the roof of the lift house stand, their shadows lie
+2.9 368 cut T:51-2|2-51>8,S!
+2.9 369-36a cut T:36--6|-6-36<7,S:7-14|14-7<13,T!
+2.9 369-36a cols 4-11/TTTTTTTTTTTTTTTT
+2.9 368-36a full
+# the upper rail of its stairs stands before the wall
+2.9 361-362 fore 3
+2.9 360 fore 3
+2.9 360 before 352
+2.9 362 cut .:8-15|16-16,T:11-11,F
+2.9 362 cols 0-1/................
+# the restaurant: the wall between the two halves is as high as the back wall and runs towards us from it, with a short piece of wall on either side
+4f44 284 inner
+4f44 28c inner
+4f44 294 inner
+4f44 29c inner
+4f44 285 inner
+4f44 28d inner
+4f44 295 inner
+4f44 287 inner
+4f44 28f inner
+4f44 297 inner
+4f44 284 high 26
+4f44 28c high 26
+4f44 294 wall@8 TTTTTTFFFFFFFFFF|TTTTTTFFFFFFFFFF
+4f44 29c face
+4f44 287 wall@8 TTTTTTFFFFFFFFFF|TTTTTTTTTTTTTTFF
+4f44 28f wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f44 297 wall@8 ................|FFFFFFFF........
+4f44 285 wall@8 TTTTTTTTTTTTTTFF|TTTTTTFFFFFFFFFF
+4f44 28d wall@8 FFFFFFFFFFFFFFFF|FFFFFFFFFFFFFFFF
+4f44 295 wall@8 FFFFFFFF........|................
+4f44 284-285 rim 6
+4f44 287 rim 6
+# its staircase
+4f44 290 inner
+4f44 290 before 28d
+4f44 290* stair .:0-8,T
+4f44 298 before 295
+4f44 298* stair T:4-11,F
+4f44 291 stair .:8-16,T
+4f44 299 stair T:12-19,F
+4f44 282-283 rim 6
+4f44 286 rim 6
+# the boards along the side of the shops: their far end is the end of the top, not a cap on the wall
+4cbc 290 rows ............TTTT
+4cbc 290 cols 1-14/................
+4d7c 284 rows .............TTT
+4d7c 2c3 rows ............TTTT
+4cbc 290 full
+4d7c 284 full
+4d7c 2c3 full
+4e84 297 full
+4cbc 290 lift 21
+4d7c 284 lift 19
+4d7c 2c3 lift 19
+4e84 297 lift 9
+4cbc 298 cols 1-15/................
+4cbc 2a5-2a6 cols 1-15/................
+4cbc 29a cols 1-15/................
+4cbc 2a2 cols 1-15/................
+4cbc 2a5-2a6 on 281
+4cbc 29a on 281
+4cbc 2a2 on 281
+4cbc 2ad cols 1-15/................
+4cbc 29d cols 1-15/................
+4cbc 2a8 cols 1-15/................
+4cbc 2ae cols 1-15/............TTTT
+4cbc 2ad-2ae on 281
+4cbc 29d on 281
+4cbc 2a8 on 281
+4cbc 2d1 lift 16
+4cbc 2b0 cols 1-15/................
+4cbc 2b0 on 281
+4cbc 2a0 cols 1-15/................
+4cbc 2a0 on 281
+# the wall begins with its outer outline too
+4d7c 28c full
+# the planters on the roof of the department house: their far half lies on squares one can walk on
+4f8c 340-341 rows ........TTTTTTTT
+4f8c 340 cols 2-15/................
+4f8c 341 cols 0-13/................
+4f8c 348-349 rows TTTTTTFFFFFFFF..
+4f8c 348 cols 2-15/................
+4f8c 349 cols 0-13/................
+4f8c 348-349 full
+# the roof's side walls: their dark foot belongs to them
+10.10 321-322 rows TTTTTTTTTTTTTTTT
+10.10 321-322 full
+# the bed with rounded corners: the floor beside its head stays on the floor
+4f14 2e8 cut .:16-16|7-0,T
+4f14 2e8 cols 13-15/................
+4f14 2ea cut .:0-7|16-16,T
+4f14 2ea cols 0-2/................
+4f14 2f0-2f2 rows TTTTTTTTTTTFFFFF
+4f14 2f0 cols 13-15/................
+4f14 2f2 cols 0-2/................
+4f14 2e8 full
+4f14 2ea full
+4f14 2f0 full
+4f14 2f2 full
+# the pad on the counters of the department house lies flat, also over its far half
+4e6c 2d6 rows TTTTTTTTTTTFFFFF
+4e6c 2d6 full
+4e6c 304 rows ...........TTTTT
+4e6c 304 full
+# the moving stairs' upper rail and the corner of the counter upstairs in the healing centre
+4be4 2db flat
+4be4 330 cut .:12-12|8-15>12,T
+4be4 330 full
+# the moving stairs that go down: the steps and the sinking half of the rails lie in the floor, the level half of the rails stands
+4be4 2e3-2e4 flat
+4be4 2eb flat
+4be4 2dc rows ........FFFFFFFF
+4be4 2ec rows FFFFFFFF........
+# the ship's upper house: its whole roof and its sloping side are one height, cut along the drawn edges
+4d94 383 rows TTTTTTTTTTTTTTTT
+4d94 383 full
+4d94 381 rows TTTTTTTTTTTTTTTT
+4d94 381 full
+4d94 389 rows TTTTTTTTTTTTTTTT
+4d94 389 full
+4d94 36d cut .:16-16|15-8,T
+4d94 36d full
+4d94 36e cut .:7-0|0-0,T
+4d94 36e full
+4d94 375 cut .:7-0|0-0,T
+4d94 375 full
+4d94 388 cut .:7-0|0-0,T
+4d94 388 full
+4d94 380 cut .:16-16|15-8,T
+4d94 380 full
+4d94 37d rows TTTTTTTTTTTTTTTT
+4d94 37d cols 1-15/................
+4d94 37d full
+4d94 385 rows TTTTTTT.........
+4d94 385 cols 0-14/TTTTTTTTTTTTTTTT
+4d94 385 full
+4d94 376 cut T:8-8,F:16-16|15-8,T
+4d94 380-383 apart 1
+4d94 385 apart 1
+4d94 388-38b apart 1
+4d94 390-393 apart 1
+4d94 398-39b apart 1
+4d94 36d-36e apart 1
+4d94 375 apart 1
+4d94 37d apart 1
+4d94 35d apart 1
+4d94 365 apart 1
+4d94 380-383 lift 8
+4d94 385 lift 8
+4d94 388-38b lift 8
+4d94 390-393 lift 8
+4d94 398-39b lift 8
+4d94 36d-36e lift 8
+4d94 375 lift 8
+4d94 37d lift 8
+4d94 35d lift 8
+4d94 365 lift 8
+4d94 382 rows TTTTTTTTTTTTTTTT
+4d94 382 full
+4d94 38a-38b rows TTTTTTTTTTTTTTTT
+4d94 38a-38b full
+4d94 390-393 rows TTTTTTTTTTTTTTTT
+4d94 390-393 full
+4d94 398-399 rows TTTTTTTTTTTTTTTT
+4d94 398-399 full
+4d94 365 rows TTTTTTTTTTTTTTTT
+4d94 365 full
+4d94 35d rows TTTTTTTTTTTTTTTT
+4d94 35d full
+4d94 385 rows TTTFFFF.........
+4d94 385 lift 4
+4d94 380 cols 0-14/TTTTTTTTTTTTTTTT
+# the chair before the computer desk: a thing of its own, one sits on it
+4c74 297 rows@4 TFFFFFFF........|TFFFF2..........
+4c74 297 before self
+4c74 297* cut .:36--34|-44-26>6,T:12-12,F
+# two stools, one behind the other: one sits on them
+4f44 2e5 rows TTTTTTTTTTTTFFFF
+# the computer is narrower at its foot than at its screen
+4c74 28f cut S:5-40|40-5<15,T
+4c74 28f cols 1-14/.....TTTTTTTTTTT
+4c74 28f full
+4c74 297 on 009
+4.1 086 on 028
+31.1 086 on 028
+4c74 28f on 028
+4c74 28f behind 086
+# the ring of the hall counter: one flat top all around
+4e6c 2d3 rows TTTTTTTTTTTTTTTT
+4e6c 2d5 rows TTTTTTTTTTTTTTTT
+4e6c 2db rows TTTTTTTTTTTTTTTT
+4e6c 2dd rows TTTTTTTTTTTTTTTT
+4e6c 2e3 rows TTTTTTTTTTTTTTTT
+4e6c 2d3 full
+4e6c 2d5 full
+4e6c 2db full
+4e6c 2dd full
+4e6c 2e3 full
+4e6c 2ce rows ...........TTTTT
+4e6c 2ce full
+# link rooms: the orange line is painted on the floor, the machine is one block with a deep top
+4c44 283-286 flat
+4c44 28c-28d rows ..TTTTTTTTTTTTTT
+4c44 294-295 rows TTTTTTTFFFFFFFFF
+4c44 29c-29d rows FFFFFFFF........
+# the ring counter of the link room: one height, open in the middle
+0.2 338 rows TTTTTTTTTTTTTTTT
+0.2 33b rows TTTTTTTTTTTTTTTT
+0.2 339-33a rows TTTTTTTTTTTTTFFF
+0.2 341-342 rows FFFF.........TTT
+0.2 340 rows@8 TTTTTTTTTTTTTTTT|FFFF.........TTT
+0.2 343 rows@8 FFFF.........TTT|TTTTTTTTTTTTTTTT
+0.2 348-34b rows TTTTTTTTTFFFFFFF
+0.2 338-34b full
+0.2 338 rows@8 TTTTTTTTTTTTTTTT|TTTTTTTTTTTTTFFF
+0.2 33b rows@8 TTTTTTTTTTTTTFFF|TTTTTTTTTTTTTTTT
+4c44 28b rows .........TTTTTTT
+4c44 28b cols 13-15/................
+4c44 28b full
+4c44 28b lift 17
+4c44 28e rows .........TTTTTTT
+4c44 28e cols 0-4/................
+4c44 28e full
+4c44 28e lift 17
+# starting block at the pool: its far edge and its sides belong to it
+4d1c 2d3 rows .............TTT
+4d1c 2d3 full
+4d1c 2a4 full
+# the long white sofas in the department house's hall: seats one can walk onto, as high as their front
+4e6c 316 rows@4 .TTTTTTTTTTTTTTT|....TTTTTTTTTTTT
+4e6c 312 rows@11 ....TTTTTTTTTTTT|.TTTTTTTTTTTTTTT
+4e6c 31e rows TTTTTTTTTTTTTTTT
+4e6c 31a rows TTTTTTTTTTTTTTTT
+4e6c 326 rows TTFFFFFF........
+4e6c 322 rows TTFFFFFF........
+4e6c 316 full
+4e6c 312 full
+4e6c 31e full
+4e6c 31a full
+4e6c 326 full
+4e6c 322 full
+# the light blue armchair at the right wall: one block with a flat seat, not a tub
+4cec 30f rows@11 ....TTTTTTTTTTTT|.TTTTTTTTTTTTTTT
+4cec 317 rows TTTTTTTTTTTFFFFF
+# the ship's railing stands round the whole bow, 12 dots high; behind the crates and the house its foot is out of sight
+4d94 351 cut .:19-11>12,T!
+4d94 351 full
+4d94 352 cut .:11-3>4,T:16-8>9,F!
+4d94 352 full
+4d94 359 cut .:3--5>-4,T:8-0>1,F:20-12>13,.!
+4d94 359 full
+4d94 35a cut F:12-4>5,.!
+4d94 35a full
+4d94 353 cut F:4--4>-3,.!
+4d94 353 full
+4d94 35b cut .:3--1|0-0>0,T:8-4|4-4,F!
+4d94 35b full
+4d94 363 cut F:4-0|0-0,.!
+4d94 363 full
+4d94 35c rows TTTTFFFFFFFFFFFF
+4d94 35c full
+4d94 3b0-3b2 rows TTTTFFFFFFFFFFFF
+4d94 3b0-3b2 full
+4d94 3b4 rows TTTTFFFFFFFFFFFF
+4d94 3b4 full
+4d94 3ae cut T:4-4,p:12-5|5-12>9,T
+4d94 3ae full
+4d94 3ae foot 16
+4d94 3b3 cut T:4-4,p:12-5|5-12>9,T
+4d94 3b3 full
+4d94 3b3 foot 16
+4d94 376 cut T:4-4,p:16-16|15-8,T
+4d94 376 full
+4d94 376 foot 16
+4d94 362 cut .:11-19>12,T!
+4d94 362 full
+4d94 378 cut .:3-11>4,T:8-16>9,F!
+4d94 378 full
+4d94 36a cut .:-5-3>-4,T:0-8>1,F:12-20>13,.!
+4d94 36a full
+4d94 369 cut T:-8-0>-7,F:4-12>5,.!
+4d94 369 full
+4d94 372 cut F:-4-4>-3,.!
+4d94 372 full
+4d94 368 cut F:0-0|1-5,.!
+4d94 368 full
+4d94 361 cut F:4--4>-3,.:3-11>4,T:8-16>9,F!
+4d94 361 full
+4d94 36b cut .:4-8|8-8,T:9-12|12-12,F!
+4d94 36b full
+4d94 36c rows ........TTTTFFFF
+4d94 36c full
+4d94 37e-37f rows ........TTTTFFFF
+4d94 37e-37f full
+4d94 37e-37f on 350
+4d94 398-39b on 350
+4d94 396 on 350
+4d94 38f on 350
+4d94 387 on 350
+4d94 397 on 350
+4d94 387 cut .:12-5|5-12>9,T
+4d94 387 full
+4d94 38f cut T:7-7,p:12-5|5-12>9,T
+4d94 38f full
+4d94 38f foot 16
+4d94 396 cut T:7-7,F:15-15,.
+4d94 396 full
+4d94 397 rows TTTTTTT8TTTTFFFF
+4d94 397 full
+4d94 373 cut F:5-8|8-8,.!
+4d94 373 full
+4d94 374 rows FFFFFFFF........
+4d94 374 full
+4d94 360 cut .:99-99|0-0,p:0-0|-4-3,T:0-0|5-9,F!
+4d94 360 full
+4d94 360 foot 4
+4d94 358 cut .:99-99|10-3>4,T:99-99|45--7>8,F!
+4d94 358 full
+# the deck chairs stand on their legs
+4d94 384 rows .TTTTTTTTTTTTTTT
+4d94 384 cols 1-14/............TTTT
+4d94 384 full
+4d94 38c rows TTTTTTTTTTTTFFFF
+4d94 38c cols 1-14/TTT3............
+4d94 38c full
+# the round table: its foot stands under its whole top
+4d94 377 cut .:3--4|-4-3>0,T:6-14<9|14-6<9,6:7-15<9|15-7<9,.:12-0|0-12,p:13-20|20-13<16,.
+4d94 377 cols 1-14/...TTTT6........
+4d94 377 foot 16
+4d94 377 full
+# the shop's machine before the wall: behind it goes the foot of the wall, its outline belongs to it
+4c5c 290 rows ...ttttttttttttt
+4c5c 290 on 296
+# the machine at the left end of the big healing hall: it stands before the wall, the wall is not its top
+5094 292 face
+5094 2cb cut .:12-5>8|5-12>8,T
+# the lowest row of an arena's front: one can walk along it, but the wall with its sign is drawn on it
+4a94 158-159 block foot
+4a94 15d-15e block foot
+4b9c 310-311 block foot
+4b9c 314-315 block foot
+4b9c 33d-33e block foot
+4b9c 333 block
+4b9c 343 block foot
+# the foot of the pillars is drawn on the upper half of the steps
+4adc 2ba-2bc flat step
+# the league's outer walls and the department store's bays: their lowest rows of dots lie on squares one can walk on
+4b84 318 block foot
+4b84 31a block foot
+4b3c 2a5-2a8 block foot
+4b3c 2ae block foot
+# the low stool in the school: whoever sits there sits on it
+4f5c 288 front 3
+# single pieces of rock at edges of cliffs that were left standing as flat drawings
+4a94 1e4 cliff
+4a94 1f3-1f4 cliff
+4a94 21e-21f cliff
+4a94 27a-27c cliff
+4ac4 2bc cliff
+4af4 305 cliff
+4b0c 2d0 cliff
+4b0c 34d cliff
+4b0c 358-359 cliff
+4b24 291-296 cliff
+4b84 2e3-2e4 cliff
+4b84 2ec-2ee cliff
+504c 37f cliff
+504c 387 cliff
+504c 38f cliff
+504c 394-396 cliff
+5064 305-307 cliff
+507c 2db-2dd cliff
+507c 32f-330 cliff
+507c 338 cliff
+507c 33f cliff
+507c 347 cliff
+507c 34f cliff
+507c 354-356 cliff
+# the same for grey cliffs (Mt. Ember, Navel Rock); bushes beside the water of the Safari Zone
+504c 345 cliff
+504c 347 cliff
+504c 34e-34f cliff
+504c 354 cliff
+504c 35f-362 cliff
+504c 366-367 cliff
+504c 36b-36c cliff
+504c 36f-372 cliff
+4b54 29f model bush 1.35
+507c 30d model boulder 1.2

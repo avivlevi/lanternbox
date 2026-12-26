@@ -1,0 +1,12 @@
+# for the trailer (tools/trailer.sh): the town as everybody remembers it; the same steps are filmed twice, once in the original's picture
+state build/ui_kit.state
+badges
+go 3 0 9 14
+roam 0 0
+free
+k _260
+music 0
+rec shots/promo/home.mp4 1920 1080
+near 1.25 .92 600
+k _150 D32 _60 R48 _60 U24 _260
+rec

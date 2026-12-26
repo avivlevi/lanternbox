@@ -1,0 +1,13 @@
+# Deoxys on Birth Island: the fight after the riddle of the triangle (the riddle itself is skipped)
+state build/ui_kit.state
+badges
+mon 25,80,1000,150,85,98,86,21
+rt 2
+go 2 56 15 14
+noreplay
+k U20 _60
+script 0x81652c0
+mash 900
+until 900
+expect 1
+pic fight

@@ -1,0 +1,15 @@
+state build/ui_new.state
+k A3 _90 A3 _90 A3 _90 A3 _90 A3 _150
+pic name
+tap 90 116
+tap 50 88
+tap 90 143
+pic wrote
+tap 204 82
+k _60
+pic other
+tap 204 112
+pic erased
+tap 204 135
+k _120
+pic ok

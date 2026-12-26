@@ -1,0 +1,14 @@
+state build/ui_kit.state
+badges
+say start
+mon 129,10,100,20,150
+only
+calm
+grass 3 19
+every x 200 600
+press 1
+every x 100 300
+press run
+fight 900
+free
+say end

@@ -1,0 +1,20 @@
+# "Main screen" and back, twice, right after the start: everything of ours that lies in the game's memory (creatures, the nurse's question, the legendary ones) must still be there
+state build/ui_kit.state
+badges
+clock 20
+home build/play_new.state 1
+back build/play_new.state
+home build/play_new.state 1
+back build/play_new.state
+newcomers
+hp 3
+go 5 4 7 4
+k U6 _20
+asked
+k D3 _10 A3 _56
+free
+part 2
+go 3 19 12 20
+noreplay
+free
+pic meadow

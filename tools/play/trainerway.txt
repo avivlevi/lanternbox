@@ -1,0 +1,14 @@
+# the older way, from the app's menu: the stick moves the trainer
+state build/lass.state
+say start
+mon 25,18,120,0,84,98,45,86
+party 143,20;17,20
+self 0
+rt 2
+until 1500
+fight 5000
+prize
+people
+free
+pic end
+self 1

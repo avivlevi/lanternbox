@@ -1,0 +1,13 @@
+state build/ui_kit.state
+badges
+say start
+mon 6,60,1000,150,249,57,70,19
+talk 1 41 7 2
+k _80
+pic ask
+k A3 _60 A3 _60 A3 _300
+pic on
+k A3 _100 A3 _200
+free
+k U60 L60 D60 R60 U60 L60 D60 R60
+pic end

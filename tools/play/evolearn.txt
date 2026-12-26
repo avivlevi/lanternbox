@@ -1,0 +1,13 @@
+# the new shape brings a move: the list says so
+state build/ui_kit.state
+badges
+say start
+mon 11,9,1,30,33,10,0,0
+calm
+grass 3 19
+press 1
+rt 2
+evo 12 0 0
+free
+k _60
+pic end

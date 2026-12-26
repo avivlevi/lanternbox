@@ -1,0 +1,13 @@
+# every step shortened with a press
+state build/ui_kit.state
+badges
+say start
+mon 7,15,1,40,33,110,55,0
+calm
+grass 3 19
+press 1
+rt 2
+evo 8 2 0
+free
+k _60
+pic end

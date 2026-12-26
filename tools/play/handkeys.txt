@@ -1,0 +1,28 @@
+# the menus made for a hand, only with keys: a page and back to the place one came from, saving, a creature, the book
+state build/ui_kit.state
+badges
+palm 1
+k S3 _50
+palmis 1 0
+k D3 _10 D3 _10 D3 _10 D3 _10 D3 _10 D3 _10 D3 _10 D3 _10 R3 _10 A3 _50
+pic page
+k B3 _50
+palmis 1 0
+k U3 _10 U3 _10 U3 _10 U3 _10 U3 _10 U3 _10 U3 _10 U3 _10 A3 _50
+palmis 1 3
+pic mon
+k B3 _50
+palmis 1 0
+k R3 _10 D3 _10 A3 _30
+palmis 1 0 0 0 1
+pic opened
+k B3 _20
+palmis 1 0 0 0 -1
+markis 6 1
+pic closed
+k D3 _10
+markis 6 2
+k B3 _60
+palmis 0
+free
+pic out

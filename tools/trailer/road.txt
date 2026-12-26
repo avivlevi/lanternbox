@@ -1,0 +1,87 @@
+# for the trailer: a walk together in every direction, over open ground without a ledge, in one go: no line lets go of the stick
+state build/ui_kit.state
+badges
+mon 7,14,100,0,55,39,110,145
+only
+calm
+roam 0 1
+loose 1
+go 3 19 6 29
+clock 14
+free
+towards 6 29 40
+k _200
+music 0
+rec shots/promo/road.mp4 1920 1080
+near .95 .78 420
+towards 6.33 29.31 30 2
+towards 6.65 29.61 30 2
+towards 6.97 29.89 30 2
+towards 7.30 30.13 30 2
+towards 7.62 30.33 30 2
+towards 7.95 30.48 30 2
+towards 8.28 30.57 30 2
+towards 8.60 30.60 30 2
+towards 8.93 30.57 30 2
+towards 9.25 30.48 30 2
+towards 9.57 30.33 30 2
+towards 9.90 30.13 30 2
+towards 10.22 29.89 30 2
+towards 10.55 29.61 30 2
+towards 10.88 29.31 30 2
+towards 11.20 29.00 30 2
+towards 11.53 28.69 30 2
+towards 11.85 28.39 30 2
+towards 12.18 28.11 30 2
+towards 12.50 27.87 30 2
+towards 12.82 27.67 30 2
+towards 13.15 27.52 30 2
+towards 13.47 27.43 30 2
+towards 13.80 27.40 30 2
+towards 14.12 27.43 30 2
+towards 14.45 27.52 30 2
+towards 14.78 27.67 30 2
+towards 15.10 27.87 30 2
+towards 15.43 28.11 30 2
+towards 15.75 28.39 30 2
+towards 16.07 28.69 30 2
+towards 16.40 29.00 30 2
+towards 16.73 29.31 30 2
+towards 17.05 29.61 30 2
+towards 17.38 29.89 30 2
+towards 17.70 30.13 30 2
+towards 18.02 30.33 30 2
+towards 18.35 30.48 30 2
+towards 18.68 30.57 30 2
+towards 19.00 30.60 30 2
+towards 18.63 30.57 30 2
+towards 18.27 30.48 30 2
+towards 17.90 30.32 30 2
+towards 17.53 30.12 30 2
+towards 17.17 29.88 30 2
+towards 16.80 29.60 30 2
+towards 16.43 29.31 30 2
+towards 16.07 29.01 30 2
+towards 15.70 28.72 30 2
+towards 15.33 28.44 30 2
+towards 14.97 28.20 30 2
+towards 14.60 28.00 30 2
+towards 14.23 27.84 30 2
+towards 13.87 27.75 30 2
+towards 13.50 27.72 30 2
+towards 13.13 27.75 30 2
+towards 12.77 27.84 30 2
+towards 12.40 28.00 30 2
+towards 12.03 28.20 30 2
+towards 11.67 28.44 30 2
+towards 11.30 28.72 30 2
+towards 10.93 29.01 30 2
+towards 10.57 29.31 30 2
+towards 10.20 29.60 30 2
+towards 9.83 29.88 30 2
+towards 9.47 30.12 30 2
+towards 9.10 30.32 30 2
+towards 8.73 30.48 30 2
+towards 8.37 30.57 30 2
+towards 8.00 30.60 30 2
+rec

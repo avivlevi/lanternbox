@@ -1,0 +1,26 @@
+# the shop made for a hand: three balls bought, two sold
+state build/ui_kit.state
+badges
+go 6 3 4 3
+movie shots/play/handshop/film.mp4 932x1356
+palm 1 2
+k L12 _20 A3 _160
+k A3 _120
+touch 10 0
+k _40
+touch 8 21
+k _10
+touch 8 21
+k _20
+touch 8 22
+k _60
+touch 6 0
+k _40
+touch 8 21
+k _20
+touch 8 23
+k _70
+touch 1 1
+k _150
+movie
+pic end

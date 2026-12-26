@@ -1,0 +1,30 @@
+# the video, piece by piece: the picture, wild creatures, walking, fights, things everybody knows, menus, where it runs
+# every cut stands on a bar of the music (112 beats a minute); what the fields mean stands at the top of tools/cut.swift
+wipe | shots/promo/home.mp4 | 0.4 | 6.429 | shots/promo/home_old.mp4 | f=0.24 at=1.55 z=1,1.05 vol=.3
++ feat | .25 | 2.8 | MADE WITH CLAUDE CODE~FireRed, rebuilt as a living 3D world
++ feat | 3.4 | 2.8 | A NEW LOOK~Your own FireRed file, redrawn in HD-2D while you play
+clip | shots/promo/roam.mp4 | 0.2 | 4.526 |  | f=0.24 vol=.7
++ feat | .3 | 3.9 | WILD POKÉMON ROAM FREE~You see them in the grass before you meet them
+clip | shots/promo/night.mp4 | 1.0 | 3.454 |  | f=0.24 vol=.5
++ feat | .25 | 2.9 | DAY AND NIGHT~The light changes while you play
+clip | shots/promo/road.mp4 | 0.2 | 5.597 |  | f=0.24 vol=.6
++ feat | .5 | 4.4 | FREE MOVEMENT~Walk in every direction, your Pokémon at your side
+clip | shots/promo/move.mp4 | 0.9 | 7.740 |  | f=0.24 vol=.8
++ feat | .2 | 2.5 | REAL-TIME BATTLES~You control the Pokémon itself | 800
++ ring | 2.6 | 2.2 | MOVE~Run in every direction | 180 832 118 800 925
++ ring | 4.7 | 2.7 | STRIKE~Four moves. You choose when. | 1688 806 190 800 925
+clip | shots/promo/dodge.mp4 | 0.1 | 3.454 |  | f=0.24 vol=.8
++ ring | .15 | 2.6 | DODGE~The red path shows where it will hit | 1426 949 74 800 925
+clip | shots/promo/brock.mp4 | 20.75 | 6.669 |  | f=0.24 vol=.8
++ feat | 2.7 | 3.5 | GYM LEADERS~Their gym opens into an arena | 340
+wipe | shots/promo/heal.mp4 | 7.5 | 6.669 | shots/promo/heal_old.mp4 | f=0.24 at=.65 old=0 vol=.7
++ feat | 2.8 | 3.1 | POKÉMON CENTER~Watch your whole team heal | 700
+show | shots/promo/menu.mp4 | 0.1 | 6.669 |  | f=0.24 vol=.8
++ under | .3 | 6 | NEW MENUS~Team and bag on one screen. Tap, drag, or use a controller.
+phone | shots/promo/duo/land.png+shots/promo/duo/closed1.png | 0 | 3.454 | shots/promo/home.mp4 | f=0.24
++ feat | .35 | 3 | BUILT FOR THE IPHONE DUO~Folded or open
+show | shots/promo/home.mp4 | 6.6 | 3.454 |  | f=0.24 vol=.4 win=1
++ under | .25 | 3 | ALSO ON MAC AND WINDOWS~With keyboard, mouse or controller
+black |  | 0 | 3.45 |  | f=0.24
++ title | .05 | 3.4 | LANTERNBOX
++ small | .3 | 3.1 | Made with Claude Code. A free fan project: bring your own FireRed file.

@@ -1,0 +1,22 @@
+# a newcomer takes the rod (Route 22): the game's own fishing, the game's own dice
+state build/ui_kit.state
+badges
+say start
+item 264 1
+item 265 1
+mon 25,60,1000,110,85,98,86,21
+only
+rt 2
+calm
+night 0 1
+beside 3 41 0x10 0x15
+k S3 _40 D3 _20 D3 _20 A3 _150 R3 _60 D200 _10 U3 _20 U3 _10 A3 _60
+k A3 _60
+fish
+until 900
+foe 323
+pic fight
+fight 3000
+mash 900
+free
+pic end

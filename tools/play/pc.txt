@@ -1,0 +1,17 @@
+state build/ui_kit.state
+badges
+say start
+only
+party 16,5;19,5
+state build/ui_pc.state
+only
+party 16,5
+k L20 _20 U8 _10 A3 _120 A3 _120 A3 _200 A3 _200
+k D3 _30 A3 _300
+pic dep
+k D3 _20 A3 _60 A3 _120 A3 _200
+pic dep2
+k B3 _60 B3 _60 A3 _60 A3 _300
+pic back
+free
+pic end

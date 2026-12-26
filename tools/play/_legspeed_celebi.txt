@@ -1,0 +1,18 @@
+# how long a picture takes at the phone's sharpness while Celebi is met: dark and rising, the place opening, its name, the fight
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+calm
+go 1 109 34 38
+k _60
+legend 1 1
+mash 300
+until 600
+k _30
+speed 60
+k _30
+speed 90
+k _30
+speed 90
+k _80
+speed 200

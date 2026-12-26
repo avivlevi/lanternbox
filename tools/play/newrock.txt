@@ -1,0 +1,20 @@
+# under a broken rock in Rock Tunnel: Nosepass or Shuckle
+state build/ui_kit.state
+badges
+say start
+mon 6,60,1000,150,53,17,163,89
+only
+rt 2
+calm
+night 0 1
+go 1 82
+free
+k _60
+smash
+until 900
+foe 320 213
+pic fight
+fight 3000
+mash 900
+free
+pic end

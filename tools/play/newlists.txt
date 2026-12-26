@@ -1,0 +1,3 @@
+# assets/newcomers.txt against the game: creatures, places, levels, odds, and the original lists whole afterwards
+state build/ui_kit.state
+newcomers

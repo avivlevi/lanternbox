@@ -1,0 +1,10 @@
+# how long a picture takes while a new shape comes (water, then fire), and the quiet field after it. Use: HD_SHAPE=1920x2712 HD_RS=.55
+state build/t_candy.state
+k _60
+speed 60
+k S3 _40 D3 _20 D3 _20 A3 _150 D200 _10 U3 _10 A3 _60 A3 _250
+k A3 _200 A3 _100 A3 _100 A3 _100 A3 _60 A3 _60 A3 _30
+speed 160
+speed 160
+speed 160
+speed 160

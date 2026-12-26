@@ -1,0 +1,28 @@
+# the stick moves the creature: changing it in the middle of a wild fight, winning with the other one, the prizes
+state build/ui_kit.state
+badges
+say start
+mon 25,20,500,0,84,98,45,86
+only
+party 143,34;17,22
+self 1
+calm
+grass 3 33 1
+rt 1
+pic begins
+k .330
+press back
+pic choosing
+choosing 1
+press 1
+choosing 0
+k .200
+pic changed
+fighter 1
+rt 2
+fight 9000
+prize
+pic end
+free
+mate 1
+self 0

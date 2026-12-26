@@ -1,0 +1,11 @@
+# for the trailer: Moltres takes the place over
+state build/leg_moltres.state
+mon 9,40,1000,0,57,58,44,56
+only
+rt 2
+skill 1
+until 1500
+music 0
+rec shots/promo/legend.mp4 1920 1080
+k _420
+rec

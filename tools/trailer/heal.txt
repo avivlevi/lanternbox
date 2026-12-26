@@ -1,0 +1,12 @@
+# for the trailer: the healing; filmed twice, once in the original's picture
+state build/ui_kit.state
+badges
+hp 3
+go 5 4 7 4
+k U6 _20
+music 0
+rec shots/promo/heal.mp4 1920 1080
+healing 0 0
+mash 420
+free
+rec

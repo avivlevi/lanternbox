@@ -1,0 +1,21 @@
+# a legendary creature is touched, fought in real time, beaten, gone, and there again on the next visit
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+rt 2
+go 1 120 7 7
+k _60
+legend 1 1
+mash 400
+until 600
+pic fight
+fight 5000
+pic over
+free
+ground 0
+legend 0
+go 3 1 26 28
+go 1 120 7 7
+k _60
+legend 1
+pic again

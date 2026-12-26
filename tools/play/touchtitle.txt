@@ -1,0 +1,14 @@
+# the first list of all, with Continue, New Game and Mystery Gift
+state build/route1.state
+rt 2
+roam 0 0
+save
+home build/play_kept.state
+pic list
+tap 120 110
+k _300
+pic other
+home build/play_kept.state
+tap 120 40
+k _200
+pic chosen

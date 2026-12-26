@@ -1,0 +1,30 @@
+state build/ui_kit.state
+badges
+say start
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+item 1 10
+grass 3 19
+press run
+free
+k L60 R30 L20
+mate 1
+say the bag closed without using anything: straight back to the fight
+# the same creature every time (luck set by hand): one that was never caught before, or there is no page about it
+write 0x03005000 1 4
+call 0x08082EC0
+k _200
+press bag
+k _300 B3
+arena 0 150
+expect 1
+pic back
+say a kind never caught before: the page about it waits, then the companion again
+press bag
+k _300 R3 _80 R3 _80 D3 _20 A3 _60 A3
+catching 4
+waits 3000 400
+free
+mate 1
+pic end

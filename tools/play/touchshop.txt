@@ -1,0 +1,23 @@
+# buying: how many, up and down with a finger; then away again
+state build/ui_kit.state
+badges
+go 6 3 4 3
+k L12 _20 A3 _160
+pic menu
+tap 40 20
+k _250
+pic list
+tap 150 50
+k _280
+pic many
+swipe 180 110 0 -40
+k _20
+pic more
+tap 100 150
+k _100
+pic sure
+tap 40 60
+k _200
+pic after
+k B3 _120 B3 _200 B3 _200
+free

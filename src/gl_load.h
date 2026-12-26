@@ -1,0 +1,122 @@
+// OpenGL beyond 1.1 has to be asked for by name everywhere but on Apple's systems. glLoad() does that once the window's OpenGL is there.
+#pragma once
+#include <string>
+#include <SDL3/SDL_opengl.h>
+bool glLoad(std::string& missing);
+#define LB_GL(F) \
+  F(glTexSubImage3D, PFNGLTEXSUBIMAGE3DPROC) \
+  F(glTexImage3D, PFNGLTEXIMAGE3DPROC) \
+  F(glGenerateMipmap, PFNGLGENERATEMIPMAPPROC) \
+  F(glBlitFramebuffer, PFNGLBLITFRAMEBUFFERPROC) \
+  F(glBlendFuncSeparate, PFNGLBLENDFUNCSEPARATEPROC) \
+  F(glBindRenderbuffer, PFNGLBINDRENDERBUFFERPROC) \
+  F(glDeleteRenderbuffers, PFNGLDELETERENDERBUFFERSPROC) \
+  F(glFramebufferRenderbuffer, PFNGLFRAMEBUFFERRENDERBUFFERPROC) \
+  F(glGenRenderbuffers, PFNGLGENRENDERBUFFERSPROC) \
+  F(glRenderbufferStorageMultisample, PFNGLRENDERBUFFERSTORAGEMULTISAMPLEPROC) \
+  F(glActiveTexture, PFNGLACTIVETEXTUREPROC) \
+  F(glAttachShader, PFNGLATTACHSHADERPROC) \
+  F(glBindBuffer, PFNGLBINDBUFFERPROC) \
+  F(glBindFramebuffer, PFNGLBINDFRAMEBUFFERPROC) \
+  F(glBindVertexArray, PFNGLBINDVERTEXARRAYPROC) \
+  F(glBufferData, PFNGLBUFFERDATAPROC) \
+  F(glCheckFramebufferStatus, PFNGLCHECKFRAMEBUFFERSTATUSPROC) \
+  F(glClearBufferfv, PFNGLCLEARBUFFERFVPROC) \
+  F(glClientWaitSync, PFNGLCLIENTWAITSYNCPROC) \
+  F(glCompileShader, PFNGLCOMPILESHADERPROC) \
+  F(glCreateProgram, PFNGLCREATEPROGRAMPROC) \
+  F(glCreateShader, PFNGLCREATESHADERPROC) \
+  F(glDeleteBuffers, PFNGLDELETEBUFFERSPROC) \
+  F(glDeleteFramebuffers, PFNGLDELETEFRAMEBUFFERSPROC) \
+  F(glDeleteProgram, PFNGLDELETEPROGRAMPROC) \
+  F(glDeleteSync, PFNGLDELETESYNCPROC) \
+  F(glDeleteVertexArrays, PFNGLDELETEVERTEXARRAYSPROC) \
+  F(glDrawBuffers, PFNGLDRAWBUFFERSPROC) \
+  F(glEnableVertexAttribArray, PFNGLENABLEVERTEXATTRIBARRAYPROC) \
+  F(glFenceSync, PFNGLFENCESYNCPROC) \
+  F(glFramebufferTexture2D, PFNGLFRAMEBUFFERTEXTURE2DPROC) \
+  F(glGenBuffers, PFNGLGENBUFFERSPROC) \
+  F(glGenFramebuffers, PFNGLGENFRAMEBUFFERSPROC) \
+  F(glGenVertexArrays, PFNGLGENVERTEXARRAYSPROC) \
+  F(glGetActiveUniform, PFNGLGETACTIVEUNIFORMPROC) \
+  F(glGetProgramiv, PFNGLGETPROGRAMIVPROC) \
+  F(glGetShaderInfoLog, PFNGLGETSHADERINFOLOGPROC) \
+  F(glGetShaderiv, PFNGLGETSHADERIVPROC) \
+  F(glGetUniformLocation, PFNGLGETUNIFORMLOCATIONPROC) \
+  F(glGetUniformfv, PFNGLGETUNIFORMFVPROC) \
+  F(glGetUniformiv, PFNGLGETUNIFORMIVPROC) \
+  F(glLinkProgram, PFNGLLINKPROGRAMPROC) \
+  F(glShaderSource, PFNGLSHADERSOURCEPROC) \
+  F(glUniform1f, PFNGLUNIFORM1FPROC) \
+  F(glUniform1fv, PFNGLUNIFORM1FVPROC) \
+  F(glUniform1i, PFNGLUNIFORM1IPROC) \
+  F(glUniform2f, PFNGLUNIFORM2FPROC) \
+  F(glUniform2fv, PFNGLUNIFORM2FVPROC) \
+  F(glUniform3f, PFNGLUNIFORM3FPROC) \
+  F(glUniform3fv, PFNGLUNIFORM3FVPROC) \
+  F(glUniform4f, PFNGLUNIFORM4FPROC) \
+  F(glUniform4fv, PFNGLUNIFORM4FVPROC) \
+  F(glUniformMatrix4fv, PFNGLUNIFORMMATRIX4FVPROC) \
+  F(glUseProgram, PFNGLUSEPROGRAMPROC) \
+  F(glVertexAttribPointer, PFNGLVERTEXATTRIBPOINTERPROC)
+
+#define F(n, t) extern t lb_##n;
+LB_GL(F)
+#undef F
+#undef glTexImage3D
+#define glTexImage3D lb_glTexImage3D
+#undef glTexSubImage3D
+#define glTexSubImage3D lb_glTexSubImage3D
+#define glActiveTexture lb_glActiveTexture
+#define glGenerateMipmap lb_glGenerateMipmap
+#define glBlitFramebuffer lb_glBlitFramebuffer
+#define glBlendFuncSeparate lb_glBlendFuncSeparate
+#define glRenderbufferStorageMultisample lb_glRenderbufferStorageMultisample
+#define glGenRenderbuffers lb_glGenRenderbuffers
+#define glFramebufferRenderbuffer lb_glFramebufferRenderbuffer
+#define glDeleteRenderbuffers lb_glDeleteRenderbuffers
+#define glBindRenderbuffer lb_glBindRenderbuffer
+#define glAttachShader lb_glAttachShader
+#define glBindBuffer lb_glBindBuffer
+#define glBindFramebuffer lb_glBindFramebuffer
+#define glBindVertexArray lb_glBindVertexArray
+#define glBufferData lb_glBufferData
+#define glCheckFramebufferStatus lb_glCheckFramebufferStatus
+#define glClearBufferfv lb_glClearBufferfv
+#define glClientWaitSync lb_glClientWaitSync
+#define glCompileShader lb_glCompileShader
+#define glCreateProgram lb_glCreateProgram
+#define glCreateShader lb_glCreateShader
+#define glDeleteBuffers lb_glDeleteBuffers
+#define glDeleteFramebuffers lb_glDeleteFramebuffers
+#define glDeleteProgram lb_glDeleteProgram
+#define glDeleteSync lb_glDeleteSync
+#define glDeleteVertexArrays lb_glDeleteVertexArrays
+#define glDrawBuffers lb_glDrawBuffers
+#define glEnableVertexAttribArray lb_glEnableVertexAttribArray
+#define glFenceSync lb_glFenceSync
+#define glFramebufferTexture2D lb_glFramebufferTexture2D
+#define glGenBuffers lb_glGenBuffers
+#define glGenFramebuffers lb_glGenFramebuffers
+#define glGenVertexArrays lb_glGenVertexArrays
+#define glGetActiveUniform lb_glGetActiveUniform
+#define glGetProgramiv lb_glGetProgramiv
+#define glGetShaderInfoLog lb_glGetShaderInfoLog
+#define glGetShaderiv lb_glGetShaderiv
+#define glGetUniformLocation lb_glGetUniformLocation
+#define glGetUniformfv lb_glGetUniformfv
+#define glGetUniformiv lb_glGetUniformiv
+#define glLinkProgram lb_glLinkProgram
+#define glShaderSource lb_glShaderSource
+#define glUniform1f lb_glUniform1f
+#define glUniform1fv lb_glUniform1fv
+#define glUniform1i lb_glUniform1i
+#define glUniform2f lb_glUniform2f
+#define glUniform2fv lb_glUniform2fv
+#define glUniform3f lb_glUniform3f
+#define glUniform3fv lb_glUniform3fv
+#define glUniform4f lb_glUniform4f
+#define glUniform4fv lb_glUniform4fv
+#define glUniformMatrix4fv lb_glUniformMatrix4fv
+#define glUseProgram lb_glUseProgram
+#define glVertexAttribPointer lb_glVertexAttribPointer

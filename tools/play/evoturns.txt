@@ -1,0 +1,12 @@
+# a fight by turns in the original's own picture: the new shape comes in the world all the same
+state build/ui_kit.state
+badges
+say start
+mon 4,15,1,40,10,45,52,0
+calm
+rt 0
+grass 3 19 1
+evo 5 0 0
+free
+k _60
+pic end

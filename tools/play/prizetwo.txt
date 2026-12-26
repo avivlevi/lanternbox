@@ -1,0 +1,15 @@
+# two of the team fight the same trainer: both get their line in the list
+state build/lass.state
+say start
+mon 19,17,120,0,33,98,158,116
+rt 2
+until 1500
+k _300
+press run
+film a 40
+fight 5000
+film
+people
+prize
+free
+pic end

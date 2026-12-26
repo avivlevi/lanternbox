@@ -1,0 +1,16 @@
+# the champion gets the two tickets in Vermilion, once
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+rt 2
+var 0x4076 5
+go 3 5 24 20
+noreplay
+k _60
+mash 900
+flagged 0x84a 1
+flagged 0x84b 1
+free
+pic after
+k _120
+free

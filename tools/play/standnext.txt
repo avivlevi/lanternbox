@@ -1,0 +1,16 @@
+# a creature that stands on the map: one of the team falls, the next one comes, and the fight goes on
+state build/ui_kit.state
+badges
+party 6,80
+mon 4,3,10,1,10
+rt 2
+talk 1 87 3 2
+until 1500
+expect 1
+pic begin
+every next 180 6
+fight 14000
+pic after
+mash 600 3
+free
+pic end

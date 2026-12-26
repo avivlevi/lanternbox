@@ -1,0 +1,20 @@
+# the first one falls in a wild fight: the next of the team goes on
+state build/ui_kit.state
+badges
+say start
+mon 25,12,500,2,84,98,45,86
+only
+party 143,30
+self 1
+calm
+grass 3 33 1
+rt 1
+until 900
+k .900
+pic fell
+fighter 1
+rt 2
+fight 4000
+pic end
+free
+self 0

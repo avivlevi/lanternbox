@@ -1,0 +1,23 @@
+state build/ui_kit.state
+badges
+say start
+go 6 3 4 3
+k L12 _20 A3 _160
+pic menu
+k A3 _250
+pic list
+k A3 _60 U3 _10 A3 _90
+k _120
+pic ask
+k A3 _200
+pic sure
+k A3 _250
+pic yes
+k A3 _300
+pic bought
+k B3 _120 B3 _200 B3 _200
+pic back
+k D3 _20 A3 _300
+pic sell
+free
+pic end

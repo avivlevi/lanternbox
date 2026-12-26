@@ -1,0 +1,19 @@
+# a wild creature is beaten: the half screen, then the list, which waits and shows what the game gave
+state build/ui_kit.state
+badges
+say start
+mon 5,16,12,0,52,10,232,45
+only
+calm
+film a 15
+grass 3 19
+rt 2
+waits 5000 600
+fight 600
+film
+people
+prize
+free
+k _60
+mate 1
+pic end

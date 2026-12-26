@@ -1,0 +1,37 @@
+# the nurse: heal, rest until the evening (or the morning), or nothing. Resting does not heal, healing does not ask about the time; with a fixed time she asks as in the original
+state build/ui_kit.state
+badges
+hp 3
+clock 20
+part 1
+go 5 4 7 4
+k U6 _20 A3
+asked
+pic asks
+k D3 _10 A3 _56
+pic dark
+free
+part 2
+pic evening
+k U6 _20 A3
+asked
+pic late
+k D3 _10 A3 _56
+free
+part 0
+k U6 _20 A3
+asked
+k D3 _10 D3 _10 A3 _10
+free
+part 0
+k U6 _20 A3
+asked
+k B3 _10
+free
+part 0
+k U6 _20
+healing 0 0
+mash 700
+free
+part 0
+pic healed

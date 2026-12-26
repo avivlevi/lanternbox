@@ -1,0 +1,33 @@
+# the professor's laboratory: the creature shows in its window, then the first fight of all, against the rival, in real time and won; the story goes on and one can leave
+state build/lab.state
+loose 1
+rt 2
+k _30
+towards 6.5 6 200
+towards 9.5 6 200
+stick 0 -1 60
+pic table
+k A3 _110
+first 110
+pic choose
+k A3 _130 A3 _90
+mash 700
+free
+pic mine
+towards 6.5 6.5 200
+stick 0 1 120
+until 900
+expect 1
+pic begin
+fight 9000
+prize
+mash 1200
+free
+where 4 3
+pic after
+towards 6.5 12.5 300
+stick 0 1 120
+k _120
+free
+where 3 0
+pic outside

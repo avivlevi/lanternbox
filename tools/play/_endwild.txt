@@ -1,0 +1,14 @@
+# film: a wild fight is won, the list, Continue, and back to the walk (OUT = where the film goes)
+state build/ui_kit.state
+badges
+mon 25,14,40,0,85,98,86,21
+only
+calm
+luck 5
+grass 3 19
+rt 2
+rec shots/film/endwild.mp4 1280 902
+fight 1500
+rt 1
+k _150
+rec

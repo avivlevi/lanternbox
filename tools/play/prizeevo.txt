@@ -1,0 +1,19 @@
+# the last blow brings a level and a new shape: the prizes come before it
+state build/lass.state
+say start
+mon 4,15,120,0,52,10,108,43
+rt 2
+until 1500
+film a 30
+fight 5000
+film
+prize
+pic e0
+k _150
+pic e1
+k _400
+pic e2
+mash 1500
+free
+k _60
+pic end

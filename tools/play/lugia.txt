@@ -1,0 +1,12 @@
+# Lugia at the bottom of Navel Rock: the original has it, behind a ticket nobody could get
+state build/ui_kit.state
+badges
+mon 25,80,1000,170,85,98,86,21
+rt 2
+go 2 38 10 18
+noreplay
+k U40 _20 A3 _60
+mash 500
+pic meet
+until 300
+pic fight

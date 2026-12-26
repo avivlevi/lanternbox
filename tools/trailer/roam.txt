@@ -1,0 +1,16 @@
+# for the trailer: wild creatures go about in the grass by day
+state build/ui_kit.state
+badges
+mon 7,14,100,0,55,39,110,145
+only
+calm
+loose 1
+go 3 19 15 12
+clock 20
+free
+k _260
+music 0
+rec shots/promo/roam.mp4 1920 1080
+near .82 .66 380
+k _380
+rec

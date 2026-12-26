@@ -1,0 +1,27 @@
+# a trainer's team with the creature under the stick: changing, the prizes, the walk afterwards
+state build/lass.state
+say start
+mon 25,18,120,0,84,98,45,86
+party 143,20;17,20
+self 1
+rt 1
+until 1500
+k .420
+pic begins
+press back
+pic choosing
+choosing 1
+press 1
+choosing 0
+k .160
+pic changed
+fighter 1
+rt 2
+film a 60
+fight 5000
+film
+prize
+people
+free
+pic end
+self 1

@@ -1,0 +1,259 @@
+# Who else lives where: the creatures the original knows but never lets anybody meet.
+# Read by src/newcomers.h, no rebuild needed. An area: '@ name | bank.number ...'. Below it one line for each creature:
+#   number in the public list, name (only for the reader), where (land, surf, rod, rock), levels, how many of 100 meetings, when (always, day, night)
+# Morning and day are 'day', evening and night are 'night'. All newcomers of an area together stay under a third of its meetings.
+# 'day' and 'night' at the top: those who already live here come out twice as often as at the other time.
+day 10 11 16 17 21 22 23 24 66 67 77 78 84 85
+night 35 41 42 43 44 48 49 52 53 92 93 198
+
+@ Pallet Town | 3.0
+278 Wingull     surf 10-24  8 always
+120 Staryu      rod  15-25  8 always
+@ Route 1 | 3.19
+261 Poochyena   land 2-3   4 always
+263 Zigzagoon   land 2-4   4 always
+@ Route 22 | 3.41
+263 Zigzagoon   land 3-5   4 always
+270 Lotad       land 3-5   4 always
+258 Mudkip      land 4-5   1 always
+79  Slowpoke    surf 20-30  8 always
+339 Barboach    rod  15-25  8 always
+@ Route 2 | 3.20
+163 Hoothoot    land 3-5   4 night
+261 Poochyena   land 3-5   4 always
+265 Wurmple     land 3-4   4 always
+@ Viridian Forest | 1.0
+163 Hoothoot    land 3-5   8 night
+265 Wurmple     land 3-5   4 always
+273 Seedot      land 3-5   4 always
+285 Shroomish   land 4-6   4 always
+266 Silcoon     land 5-6   2 always
+268 Cascoon     land 5-6   2 always
+287 Slakoth     land 5-6   2 always
+325 Spoink      land 3-5   2 always
+172 Pichu       land 3-5   1 always
+252 Treecko     land 4-5   1 always
+@ Route 3 | 3.21
+276 Taillow     land 6-8   4 day
+290 Nincada     land 6-7   4 always
+174 Igglybuff   land 4-7   2 always
+316 Gulpin      land 5-6   2 night
+343 Baltoy      land 5-7   2 always
+255 Torchic     land 5-7   1 always
+@ Mt. Moon | 1.1 1.2 1.3
+296 Makuhita    land 7-10  4 always
+173 Cleffa      land 8-10  2 always
+337 Lunatone    land 9-12  2 night
+338 Solrock     land 9-12  2 day
+374 Beldum      land 10-12  1 always
+@ Route 4 | 3.22
+27  Sandshrew   land 8-12  4 always
+155 Cyndaquil   land 9-12  1 always
+@ Route 24 | 3.43
+69  Bellsprout  land 12-14  8 always
+191 Sunkern     land 10-12  8 day
+280 Ralts       land 9-12  2 always
+@ Route 25 | 3.44
+204 Pineco      land 10-12  4 always
+287 Slakoth     land 10-13  4 always
+313 Volbeat     land 12-14  4 night
+314 Illumise    land 12-14  4 night
+183 Marill      surf 20-28  4 always
+341 Corphish    rod  15-25  8 always
+@ Route 5 | 3.23
+209 Snubbull    land 13-15  8 day
+69  Bellsprout  land 13-16  4 always
+300 Skitty      land 13-15  2 day
+152 Chikorita   land 13-15  1 always
+@ Route 6 | 3.24
+209 Snubbull    land 13-15  4 day
+315 Roselia     land 13-15  4 day
+79  Slowpoke    surf 20-30  8 always
+283 Surskit     surf 20-28  2 always
+339 Barboach    rod  15-25  8 always
+@ Vermilion City | 3.5
+278 Wingull     surf 10-24  8 always
+120 Staryu      rod  15-25  8 always
+@ Route 11 | 3.29
+27  Sandshrew   land 12-15  4 always
+311 Plusle      land 14-15  4 day
+312 Minun       land 14-15  4 day
+241 Miltank     land 13-15  2 day
+@ Diglett's Cave | 1.37
+296 Makuhita    land 17-20  4 always
+328 Trapinch    land 16-20  4 always
+@ Route 9 | 3.27
+27  Sandshrew   land 13-16  4 always
+179 Mareep      land 13-14  4 always
+333 Swablu      land 14-16  4 day
+@ Rock Tunnel | 1.81 1.82
+293 Whismur     land 13-17  4 always
+304 Aron        land 13-16  4 always
+307 Meditite    land 14-16  4 always
+216 Teddiursa   land 13-16  2 always
+236 Tyrogue     land 13-16  2 always
+302 Sableye     land 13-16  2 always
+303 Mawile      land 13-16  2 always
+299 Nosepass    rock 10-20  8 always
+213 Shuckle     rock 15-25  4 always
+@ Route 10 | 3.28
+309 Electrike   land 14-16  8 always
+158 Totodile    land 14-16  1 always
+@ Pokémon Tower | 1.90 1.91 1.92 1.93 1.94
+353 Shuppet     land 15-19  8 always
+355 Duskull     land 15-19  8 always
+200 Misdreavus  land 17-19  4 night
+@ Route 7 | 3.25
+37  Vulpix      land 18-20  4 always
+228 Houndour    land 17-20  4 night
+@ Route 8 | 3.26
+37  Vulpix      land 15-18  4 always
+209 Snubbull    land 17-18  4 day
+@ Route 16 | 3.34
+316 Gulpin      land 18-22  4 night
+@ Route 17 | 3.35
+262 Mightyena   land 25-28  4 night
+@ Route 18 | 3.36
+196 Espeon      land 26-29  1 day
+197 Umbreon     land 26-29  1 night
+@ Route 12 | 3.30
+69  Bellsprout  land 22-26  4 always
+318 Carvanha    rod  15-25  8 always
+369 Relicanth   rod  30-35  2 always
+@ Route 13 | 3.31
+69  Bellsprout  land 22-26  4 always
+264 Linoone     land 25-26  4 always
+185 Sudowoodo   land 25-27  2 always
+@ Route 14 | 3.32
+164 Noctowl     land 25-28  4 night
+70  Weepinbell  land 28-30  2 always
+@ Route 15 | 3.33
+164 Noctowl     land 25-27  4 night
+234 Stantler    land 24-26  4 night
+@ Fuchsia City | 3.7
+341 Corphish    rod  15-25  8 always
+@ Safari Zone | 1.63 1.64 1.65 1.66
+127 Pinsir      land 23-28  4 always
+190 Aipom       land 24-28  4 always
+203 Girafarig   land 25-28  4 day
+212 Scizor      land 27-30  1 always
+@ Power Plant | 1.95
+239 Elekid      land 22-26  4 always
+311 Plusle      land 22-24  4 always
+312 Minun       land 22-24  4 always
+172 Pichu       land 22-24  2 always
+233 Porygon2    land 33-35  1 always
+@ Route 19 | 3.37
+278 Wingull     surf 10-24  8 always
+366 Clamperl    surf 30-35  4 always
+222 Corsola     rod  20-30  8 day
+370 Luvdisc     rod  20-30  4 always
+@ Route 20 | 3.38
+279 Pelipper    surf 25-35  4 always
+321 Wailord     surf 38-40  1 always
+320 Wailmer     rod  20-35  8 always
+170 Chinchou    rod  20-26  4 always
+171 Lanturn     rod  28-34  2 always
+@ Seafoam Islands | 1.83 1.84 1.85 1.86 1.87
+363 Spheal      land 26-31  8 always
+80  Slowbro     land 32-35  4 always
+238 Smoochum    land 23-27  2 always
+361 Snorunt     land 26-30  2 always
+199 Slowking    land 34-36  1 always
+@ Cinnabar Island | 3.8
+120 Staryu      rod  15-25  8 always
+@ Pokémon Mansion | 1.59 1.60 1.61 1.62
+37  Vulpix      land 30-32  4 always
+@ Route 21 | 3.39
+320 Wailmer     rod  20-35  8 always
+170 Chinchou    rod  20-26  4 always
+@ Route 23 | 3.42
+335 Zangoose    land 34-40  4 day
+336 Seviper     land 34-40  4 night
+186 Politoed    rod  30-35  1 always
+@ Victory Road | 1.39 1.40 1.41
+217 Ursaring    land 33-36  4 always
+297 Hariyama    land 38-42  4 always
+302 Sableye     land 40-44  4 always
+303 Mawile      land 40-44  4 always
+305 Lairon      land 40-44  4 always
+308 Medicham    land 40-44  4 always
+28  Sandslash   land 44-46  2 always
+294 Loudred     land 40-42  2 always
+359 Absol       land 38-42  2 always
+68  Machamp     land 46-48  1 always
+208 Steelix     land 46-48  1 always
+@ Kindle Road | 3.45
+327 Spinda      land 30-34  8 always
+322 Numel       land 30-32  4 day
+@ Treasure Beach | 3.46
+357 Tropius     land 31-35  4 day
+@ Mt. Ember | 1.97 1.98 1.99 1.100 1.103 1.104 1.105 1.106 1.107 1.108
+322 Numel       land 29-32  8 always
+126 Magmar      land 38-40  4 always
+240 Magby       land 24-29  4 always
+324 Torkoal     land 28-32  4 always
+323 Camerupt    land 38-42  2 always
+@ Cape Brink | 3.47
+70  Weepinbell  land 36-38  4 always
+@ Bond Bridge | 3.48
+351 Castform    land 30-34  2 day
+@ Berry Forest | 1.109
+352 Kecleon     land 30-35  1 always
+79  Slowpoke    surf 15-35  4 always
+349 Feebas      rod  15-25  1 always
+@ Four Island | 3.15
+183 Marill      surf 5-25  8 always
+@ Icefall Cave | 1.110 1.111 1.112 1.113
+238 Smoochum    land 24-28  4 always
+361 Snorunt     land 26-32  4 always
+363 Spheal      land 26-31  4 always
+215 Sneasel     land 30-34  2 always
+364 Sealeo      land 43-47  2 always
+@ Lost Cave | 2.13 2.23
+200 Misdreavus  land 15-22  4 always
+354 Banette     land 41-44  2 always
+356 Dusclops    land 43-46  2 always
+358 Chimecho    land 37-42  2 always
+94  Gengar      land 48-52  1 always
+@ Resort Gorgeous | 3.54
+223 Remoraid    rod  15-24  8 always
+370 Luvdisc     rod  20-30  4 always
+367 Huntail     rod  30-35  1 always
+@ Water Labyrinth | 3.55
+223 Remoraid    rod  15-24  8 always
+368 Gorebyss    rod  30-35  1 always
+@ Water Path | 3.60
+223 Remoraid    rod  15-24  4 always
+@ Pattern Bush | 1.121
+352 Kecleon     land 20-28  2 always
+@ Altering Cave | 1.122
+179 Mareep      land 6-13  4 always
+190 Aipom       land 18-24  2 always
+204 Pineco      land 19-24  2 always
+216 Teddiursa   land 18-24  2 always
+228 Houndour    land 12-20  2 always
+235 Smeargle    land 18-24  2 always
+@ Ruin Valley | 3.61
+235 Smeargle    land 20-24  4 always
+343 Baltoy      land 20-25  4 always
+298 Azurill     land 15-18  2 always
+360 Wynaut      land 15-18  2 always
+183 Marill      surf 5-25  8 always
+@ Sevault Canyon | 3.64
+207 Gligar      land 24-32  4 always
+331 Cacnea      land 20-30  4 night
+328 Trapinch    land 20-30  2 always
+371 Bagon       land 25-29  2 always
+345 Lileep      rock 25-30  1 always
+347 Anorith     rock 25-30  1 always
+@ Trainer Tower | 3.62
+226 Mantine     surf 35-40  2 always
+@ Tanoby Ruins | 3.65
+226 Mantine     surf 35-40  2 always
+230 Kingdra     rod  32-35  1 always
+@ Cerulean Cave | 1.72 1.73 1.74
+65  Alakazam    land 58-64  1 always
+76  Golem       land 55-60  1 always
+80  Slowbro     surf 45-55  4 always
+350 Milotic     rod  30-35  1 always

@@ -1,0 +1,29 @@
+# one of the new creatures is caught: its page, its number among all kinds, its place in the team
+state build/ui_kit.state
+badges
+say start
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+night 1 1
+grass 3 20
+foe 163 286 290
+press bag
+k _200 R3 _80 R3 _80
+k D3 _20
+k A3 _60 A3
+catching 4
+k _260
+pic page
+press name
+k _200
+pic letters
+k A3 _20 R3 _20 A3 _20 S3 _30 A3 _30
+k _150
+pic team
+k _300
+expect 0
+free
+last 163 286 290
+pic end

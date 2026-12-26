@@ -1,0 +1,17 @@
+# the last blow on a wild one brings a level and a fifth move: first the question, then the list after all
+state build/ui_kit.state
+badges
+say start
+mon 4,18,5,0,33,45,52,232
+only
+calm
+grass 3 19
+rt 2
+fight 5000
+pic ask
+film a 40
+mash 1500 3
+film
+free
+prize
+pic end

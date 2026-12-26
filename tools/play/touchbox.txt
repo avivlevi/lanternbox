@@ -1,0 +1,50 @@
+# the boxes with a finger: put one away, find it in the box, take it back
+state build/ui_pc.state
+k L20 _20 U8 _10 A3 _120 A3 _120 A3 _200
+tap 100 60
+k _100
+tap 100 60
+k _200
+pic menu
+tap 60 30
+k _320
+pic dep
+tap 150 45
+k _90
+pic asked
+tap 200 40
+k _200
+pic which
+tap 193 86
+k _40
+pic next
+tap 128 86
+k _40
+tap 160 86
+k _250
+pic stored
+tap 205 8
+k _160
+pic question
+tap 205 98
+k _300
+pic out
+tap 60 47
+k _320
+pic move
+tap 172 96
+k _60
+pic spot
+tap 118 8
+k _120
+pic team
+tap 150 45
+k _90
+pic mon
+k B3 _60
+tap 150 144
+k _120
+pic closed
+tap 205 8
+k _160
+pic bye

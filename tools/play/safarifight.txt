@@ -1,0 +1,23 @@
+state build/ui_kit.state
+badges
+say start
+go 11 0 4 5
+k U40 _60
+mash 1000
+free
+say in
+calm
+grass 1 63
+expect 0
+pic start
+k _300
+pic menu
+k A3 _400
+pic ball
+mash 700
+pic after
+k R3 _10 D3 _10 A3 _300
+pic ran
+mash 500
+free
+pic end

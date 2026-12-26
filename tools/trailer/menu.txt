@@ -1,0 +1,17 @@
+# for the trailer: team and bag, by a finger: the order of the team, a potion carried to the hurt one, the book
+state build/ui_kit.state
+badges
+hp 3
+k _60
+palm 1 2
+k S3 _80
+music 0
+rec shots/promo/menu.mp4 1920 1080
+k _45
+carry 5 0 5 2 55
+k _50
+carry 6 0 5 1 65
+k _150
+touch 4 0
+k _80
+rec

@@ -1,0 +1,12 @@
+state build/ui_kit.state
+badges
+say start
+mon 4,3,10,1,10
+only
+calm
+grass 3 33
+pic fight
+fight 3000
+pic lost
+free
+pic end

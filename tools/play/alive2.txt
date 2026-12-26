@@ -1,0 +1,26 @@
+# towns are for people: no wild creatures in them, on land or on the water, by day or by night
+# (from Pallet Town the grass of Route 1 can be seen, and somebody lives there)
+state build/ui_kit.state
+badges
+clock 12
+go 3 0 12 10
+k _60
+alive 0 2
+pic pallet
+go 3 3 22 21
+k _60
+alive 0 0
+pic cerulean
+go 3 5 26 28
+k _60
+alive 0 0
+pic vermilion
+clock 20
+go 3 4 12 10
+k _60
+alive 0 0
+pic lavender
+go 3 7 25 30
+k _60
+alive 0 0
+pic fuchsia

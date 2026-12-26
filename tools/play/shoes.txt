@@ -1,0 +1,42 @@
+# the running shoes from the first step, and nobody who brings them after the first leader
+state build/ui_kit.state
+say start
+flag 0x2E
+call 0x0806E6A8 0x82F
+call 0x0806E6A8 0x820
+call 0x0806E6A8 0x4B0
+call 0x0806E584 0x406C 0
+k _10
+gives 1 0x0806E6D0 0x82F
+gives 0 0x0806E568 0x406C
+loose 1
+go 3 19 10 17
+free
+# running is twice as fast as walking: a second to the left is seven squares, not three or four
+stick -1 0 60 1
+where 3 19 3 17
+pic run
+mon 9,60,1000,150,57,58,44,56
+rt 2
+# the leader for real: he moves the story on and calls the helper
+talk 6 2 1 2
+until 1500
+fight 5000
+free
+pic beaten
+gives 1 0x0806E6D0 0x820
+gives 2 0x0806E568 0x406C
+gives 1 0x0806E6D0 0x92
+rt 1
+go 3 2 40 22
+free
+nobody 3 2 7
+pic city
+# over the three squares where the helper stopped him, and on to the next route
+stick 1 0 100
+nobody 3 2 7
+locked 0
+pic east
+stick 1 0 150
+where 3 21
+pic route

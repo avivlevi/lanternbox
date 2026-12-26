@@ -1,0 +1,21 @@
+state build/ui_kit.state
+badges
+clock 12
+go 3 19 12 37
+calm
+noreplay
+k _90
+speed 200
+go 3 19 13 12
+calm
+noreplay
+k _90
+speed 200
+go 1 0 20 30
+calm
+noreplay
+k _90
+speed 200
+go 3 3 22 21
+k _90
+speed 200

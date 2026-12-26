@@ -1,0 +1,16 @@
+# a leader, two creatures one after the other: what was won is counted over both, and the second of the team joins in
+state build/ui_kit.state
+badges
+say start
+mon 6,15,1,150,53,17,163,89
+rt 2
+talk 6 2 1 2
+until 1500
+film a 25
+fight 5000
+people
+film
+free
+pic end
+prize
+badge 1

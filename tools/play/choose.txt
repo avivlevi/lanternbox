@@ -1,0 +1,36 @@
+# "Swap" in the middle of a fight: it stands still, the team is laid out; going back, one that has fallen, choosing with a finger
+state build/lass.state
+say start
+mon 25,18,120,0,84,98,45,86
+party 143,20;17,20;6,40;130,22;1,9
+write 33702818 2 0
+self 1
+rt 1
+until 1500
+k .420
+press back
+choosing 1
+pic open
+press down
+pic down
+press 2
+choosing 0
+fighter 0
+press back
+press card3
+choosing 1
+pic fallen
+fighter 0
+press card1
+choosing 0
+fighter 0
+press back
+press card4
+choosing 0
+k .160
+fighter 3
+pic changed
+press back
+press no
+choosing 0
+fighter 3

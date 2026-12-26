@@ -1,0 +1,16 @@
+state build/ui_kit.state
+badges
+say start
+item 350 1
+flag 0x23d
+mon 6,80,1000,200,53,17,163,89
+rt 2
+talk 3 30 5 2
+mash 900
+until 600
+pic fight
+fight 5000
+people
+pic over
+free
+pic end

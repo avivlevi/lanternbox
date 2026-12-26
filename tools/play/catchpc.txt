@@ -1,0 +1,25 @@
+state build/ui_kit.state
+badges
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+party 16,12;43,11;74,13;129,9;41,12
+calm
+grass 3 22 1
+k _170
+press bag
+k _200 R3 _80 R3 _80
+k _25
+# the ball that always holds: this scene must not hang on luck
+k D3 _20 A3 _60 A3
+catching 4
+k _260
+say the team is full: it goes to the PC, under its own name
+press go
+k _110
+pic box
+k _200
+expect 0
+must 0x02024029 1 6
+mate 1
+pic end

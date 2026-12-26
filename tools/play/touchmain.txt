@@ -1,0 +1,19 @@
+# the first list of the game, the list of Pokémon and the two cases in the bag, with a finger
+state build/ui_kit.state
+badges
+k S3 _40
+tap 200 14
+k _250
+pic dex
+tap 60 40
+k _200
+pic dexlist
+swipe 120 110 0 -60
+k _40
+pic dexdown
+tap 120 60
+k _200
+pic dexmon
+tap 120 60
+k _160
+pic dexback

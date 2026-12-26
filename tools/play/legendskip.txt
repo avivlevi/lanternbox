@@ -1,0 +1,10 @@
+state build/leg_moltres.state
+rt 1
+k _10
+until 900
+k _50
+press 1
+pic pressed
+k _70
+pic fight
+fight 9000

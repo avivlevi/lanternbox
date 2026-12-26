@@ -1,0 +1,20 @@
+# the boxes with a controller only
+state build/ui_pc.state
+k L20 _20 U8 _10 A3 _120 A3 _120 A3 _200
+palm 0 2
+tap 100 60
+k _100
+tap 100 60
+k _200
+movie shots/play/handkeysbox/film.mp4 932x1356
+palm 1 2
+tap 60 30
+k _120
+k D3 _10 A3 _50 B3 _40
+k D3 _10
+k s3 _20 D3 _10 D3 _10 R3 _10 A3 _40
+k A3 _40 B3 _40
+k l3 _30 r3 _30
+k B3 _200
+movie
+pic end

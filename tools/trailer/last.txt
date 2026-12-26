@@ -1,0 +1,18 @@
+# for the trailer: the same fight; the last blow in slow motion
+state build/leg_moltres.state
+mon 9,40,1000,0,57,58,44,56
+only
+rt 2
+skill 1
+until 1500
+k _390
+luck 1
+k _960
+rec shots/promo/last.mp4 1920 1080
+near 1 .75 200
+k _60
+slow .25
+k _420
+slow 1
+k _200
+rec

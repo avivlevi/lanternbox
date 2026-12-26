@@ -1,0 +1,24 @@
+# the new shape would bring a fifth move: after our list the original asks, and nothing is forgotten without the player
+state build/ui_kit.state
+badges
+say start
+mon 11,9,1,30,33,10,16,18
+calm
+grass 3 19
+press 1
+rt 2
+evo 12 0 0
+k _120
+pic ask
+k A3 _150 A3 _150 A3 _150
+pic four
+k A3 _150
+pic five
+k B3 _150
+pic stop
+k A3 _150
+pic after
+mash 900 1
+free
+lead 12 10
+pic end

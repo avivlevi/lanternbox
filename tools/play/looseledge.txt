@@ -1,0 +1,11 @@
+state build/ui_kit.state
+badges
+say start
+loose 1
+go 3 19 10 17
+free
+pic above
+stick .3 1 26
+pic jump
+stick .3 1 60
+pic below

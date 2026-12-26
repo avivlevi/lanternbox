@@ -1,0 +1,15 @@
+# a creature after number 151 changes its shape although the hero has no full Pokedex yet: Poochyena at level 18
+state build/ui_kit.state
+badges
+say start
+mon 286,17,1,60,33,44,28,0
+calm
+grass 3 19
+press 1
+rt 2
+fight 4000
+mash 1500
+free
+k _60
+lead 287 18
+pic end

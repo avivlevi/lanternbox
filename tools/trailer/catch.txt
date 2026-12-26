@@ -1,0 +1,19 @@
+# for the trailer: a throw, three shakes, and it is ours
+state build/ui_kit.state
+badges
+say start
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+music 0
+rt 2
+grass 3 44
+expect 1
+press bag
+k _200 R3 _80 R3 _80
+k D3 _20
+rec shots/promo/catch.mp4 1920 1080
+k A3 _60 A3 _300
+mash 900 3
+rec

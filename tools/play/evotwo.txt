@@ -1,0 +1,16 @@
+# two of the team after one fight: the one that fought, then another one that only held the Exp. Share and comes out of its ball
+state build/ui_kit.state
+badges
+say start
+mon 4,15,1,40,10,45,52,0
+mon 16,17,1,40,33,28,16,0@1
+hold 1 182
+calm
+grass 3 19
+press 1
+rt 2
+evo 5 0 0
+evo 17 0 1
+free
+k _60
+pic end

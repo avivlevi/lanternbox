@@ -1,0 +1,21 @@
+# choosing the first creature when nobody walks along: at the end it goes into its ball, and so does the rival's
+state build/lab.state
+loose 1
+rt 2
+roam 0 0
+k _30
+towards 6.5 6 200
+towards 10.5 6 200
+stick 0 -1 60
+loose 0
+k _20 A3 _70
+first 110
+first 410 1500 1
+k _400
+first 411 1500 2
+pic rival
+mash 700 2
+free
+k _60
+first -1
+pic alone

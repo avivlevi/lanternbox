@@ -1,0 +1,20 @@
+# a look into the bag in the middle of the fight: afterwards the creature's ground is still there
+state build/ui_kit.state
+badges
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+go 1 120 7 7
+k _60
+legend 1 1
+mash 300
+until 600
+expect 1
+k _450
+ground 1
+press bag
+k _200 B3 _200
+expect 1
+ground 1
+pic after

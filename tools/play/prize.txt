@@ -1,0 +1,18 @@
+# a trainer is beaten: what the list shows is what the game gave, nobody flashes up when the walk goes on, the companion is there
+state build/lass.state
+say start
+mon 19,17,120,0,33,98,158,116
+rt 2
+until 1500
+film a 30
+waits 5000 900
+fight 600
+film
+people
+prize
+badge 0
+pic back
+free
+k _60
+mate 1
+pic end

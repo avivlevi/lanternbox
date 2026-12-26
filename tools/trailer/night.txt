@@ -1,0 +1,16 @@
+# for the trailer: one place, and the light goes from afternoon to night, about 95 times as fast as it does
+state build/ui_kit.state
+badges
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+go 3 3 24 20
+clock 32
+free
+k _200
+music 0
+hours 95
+rec shots/promo/night.mp4 1920 1080
+near 1.1 1 340
+k _340
+rec

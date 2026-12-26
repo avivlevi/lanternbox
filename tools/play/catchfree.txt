@@ -1,0 +1,19 @@
+state build/ui_kit.state
+badges
+item 4 10
+mon 25,60,1000,110,85,98,86,21
+only
+party 16,12;43,11
+calm
+grass 3 22 1
+k _170
+say it breaks out, and the fight goes on
+press bag
+k _200 R3 _80 R3 _80
+k _25
+write 0x03005000 4 15838
+k A3 _60 A3
+catching 5
+k _60
+expect 1
+pic fight

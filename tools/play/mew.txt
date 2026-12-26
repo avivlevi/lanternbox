@@ -1,0 +1,16 @@
+# Mew behind the harbour: over the water from the quay to the truck, on the back of a creature
+state build/ui_kit.state
+badges
+mon 9,60,1000,150,57,55,17,163
+rt 2
+var 0x407e 3
+flag 0x87
+go 1 4 33 8
+noreplay
+k _60
+legend 1
+k R3 _20 A3 _60
+mash 260 4
+pic water
+k R250 _10 U70 _30
+pic land

@@ -1,0 +1,27 @@
+# choosing the first creature, and the app is closed while its words wait, and again after the yes: the kept state goes on, and the talk with it
+state build/lab.state
+loose 1
+rt 2
+roam 0 1
+k _30
+towards 6.5 6 200
+towards 9.5 6 200
+stick 0 -1 60
+loose 0
+k _20 A3 _20
+first 100
+keep build/firstmid.state
+state build/firstmid.state
+first 110 90
+pic again
+first 310 1500 1
+first 410 90
+keep build/firstmid.state
+state build/firstmid.state
+pic loaded
+mash 1500 2
+free
+k _40
+first -1
+mate 1
+pic after

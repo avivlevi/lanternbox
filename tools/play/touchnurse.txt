@@ -1,0 +1,27 @@
+# the nurse's three lines with a finger: rest first, then nothing, then healing
+state build/ui_kit.state
+badges
+hp 3
+clock 20
+part 1
+go 5 4 7 4
+k U6 _20 A3
+asked
+says HEAL
+pic asks
+tap 168 79
+k _56
+pic rest
+free
+part 2
+k U6 _20 A3
+asked
+tap 168 93
+k _20
+free
+part 2
+k U6 _20 A3
+asked
+tap 168 65
+k _200
+pic heals

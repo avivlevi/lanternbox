@@ -1,0 +1,21 @@
+state build/ui_kit.state
+badges
+say start
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+grass 3 19
+expect 1
+press bag
+k _200 R3 _80 R3 _80
+pic balls
+k D3 _20 A3 _60 A3 _300
+pic throw
+mash 900 3
+pic after
+waits 3000 400
+free
+pic end
+k S3 _40 D3 _20 A3 _200
+pic team

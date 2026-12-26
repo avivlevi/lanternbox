@@ -1,0 +1,11 @@
+# how long a picture takes at the phone's sharpness while articuno is met: dark and rising, the place opening, its name, the fight
+state build/leg_articuno.state
+until 1500
+k _30
+speed 60
+k _30
+speed 90
+k _30
+speed 90
+k _80
+speed 200

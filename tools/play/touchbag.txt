@@ -1,0 +1,37 @@
+# the menu, the bag, a small list over it and the way back, only with a finger
+state build/ui_kit.state
+k S3 _40
+pic menu
+tap 190 44
+k _150
+pic bag
+says *POTION
+tap 152 66
+k _30
+pic asked
+says TOSS
+tap 198 144
+k _40
+says *SUPERPOTION
+swipe 150 90 0 -60
+pic rolled
+swipe 120 60 -50 0
+k _60
+pic pocket
+tap 20 60
+k _60
+pic pocketback
+k B3 _150
+pic back
+tap 190 89
+k _150
+screen 0808835d
+pic options
+tap 60 92
+pic option
+tap 60 142
+k _150
+pic closed
+tap 60 60
+k _40
+free

@@ -1,0 +1,22 @@
+state build/ui_kit.state
+badges
+say start
+loose 1
+go 3 0 8 10
+free
+pic pallet
+towards 6.5 8.2 200
+stick 0 -1 40
+k _150
+pic door
+free
+where 4 0
+stick 1 1 30
+stick 0 1 90
+pic room
+towards 4.5 8.9 90
+stick 0 1 90
+k _150
+free
+pic outside
+where 3 0

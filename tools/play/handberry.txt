@@ -1,0 +1,32 @@
+# a machine given, a berry used, and an egg and a small team in the menus made for a hand
+state build/ui_kit.state
+badges
+item 139 5
+item 142 3
+mon 25,14,0,0,15,57,19,70@2
+mon 1,14,0,0,33@1
+hold 0 13
+write 0x02021D18 4 1
+call 0x0804037C 0x02024478 45 0x02021D18
+write 0x02024029 1 4
+k _30
+movie shots/play/handberry/film.mp4 932x1356
+palm 1 2
+k S3 _50
+touch 7 3
+k _30
+touch 6 2
+k _30
+touch 8 1
+k _30
+touch 5 1
+k _60
+touch 7 4
+k _40
+touch 6 2
+k _30
+touch 8 0
+k _60
+palmis 1 0 2 0
+movie
+pic end

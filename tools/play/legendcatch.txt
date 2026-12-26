@@ -1,0 +1,28 @@
+# a legendary creature is caught in real time: the Pokédex knows it, and it is gone for good. Its ground is still there after the throw
+state build/ui_kit.state
+badges
+item 1 10
+mon 25,60,1000,110,85,98,86,21
+only
+calm
+go 1 120 7 7
+k _60
+legend 1 1
+mash 300
+until 600
+expect 1
+k _450
+ground 1
+press bag
+k _200 R3 _80 R3 _80
+k D3 _20 A3 _60 A3 _300
+mash 900 3
+pic after
+ground 1
+hurry 3000
+free
+last 403
+go 3 1 26 28
+go 1 120 7 7
+k _60
+legend 0

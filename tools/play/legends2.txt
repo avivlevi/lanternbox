@@ -1,0 +1,21 @@
+# the others; Rayquaza only after the two before it
+state build/ui_kit.state
+badges
+mon 6,80,1000,200,53,17,163,89
+rt 2
+go 1 120 7 6
+k _60
+legend 1
+pic registeel
+go 1 87 8 18
+k _60
+legend 1
+pic kyogre
+go 1 106 5 14
+k _60
+legend 1
+pic groudon
+go 2 10 7 12
+k _60
+legend 0
+pic noray

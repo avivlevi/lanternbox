@@ -1,0 +1,47 @@
+LANTERNBOX - HOW TO PLAY
+
+You need your own game file: the English FireRed, version 1.0 (.gba). There is no game in this download, and please do not ask for one.
+Optional: your own Explorers of Sky file (.nds). With it every Pokemon walks and fights with real movements; without it they are still drawings.
+
+ON A MAC (macOS 11 or later, Apple or Intel)
+1. Unpack the zip and move Lanternbox to Applications.
+2. Open it. The Mac will say that it cannot check the app: it is a free fan project without a paid Apple signature.
+3. If you want to go on: System Settings > Privacy & Security, scroll down to Security, and press "Open Anyway" (it is there for about an hour after step 2). This is needed once.
+
+ON WINDOWS (64 bit, Windows 10 version 1903 or later, a graphics card with OpenGL 4.1)
+1. Unpack the whole zip. Do not start the program from inside the zip.
+2. Open Lanternbox.exe in the unpacked folder. Keep the files beside it where they are.
+3. The program is not signed, so Windows may warn before it opens. If Smart App Control is on in your Windows 11, it may block the program, and Windows has no exception for a single app.
+This is a first version. It was tried only through CrossOver on a Mac, not yet on a real Windows computer. Reports are welcome.
+
+THE FIRST TIME
+Press "Choose game file", or drop your .gba file on the window. The file is copied and stays on your computer. Next time the game starts at once.
+Your save: menu (esc) > Files > Show my files. Keep a copy of game.sav if it matters to you.
+
+KEYS
+Move                      arrows or W A S D
+Talk, confirm             Z, K or space
+Back, run                 X, L or shift
+Run without holding       caps lock (again: off)
+Game menu, item           enter, backspace
+L and R                   Q and E
+Battle: moves             Z X C V, or K L J I, or 1 2 3 4
+Battle: dodge             space
+Battle: next Pokemon      shift
+Battle: bag, flee         B, R
+Map                       M
+Faster                    hold tab
+Settings                  esc (while a menu is open, esc goes back)
+Menus: move a Pokemon     backspace picks it up, in the team or in a box, and puts it down
+Full screen               F11 (on a Mac also cmd F)
+
+CONTROLLER
+Connect it before or during the game. The buttons on the screen change to those of an Xbox, PlayStation or Nintendo controller. All of them are listed in the settings under Controls > What each button does.
+A and B follow the letters on the controller. Settings > Controls > Controller puts A below or on the right by hand.
+In the menus the item button (View on an Xbox controller) picks a Pokemon up and puts it down.
+Press the left stick once to run without holding a button, and again to stop. Press the right stick for the settings.
+
+MOUSE
+Everything in the game's own windows can be clicked: a line, a creature, a letter, a place on the map, the buttons of a battle. Pokemon can be dragged: to change the order of the team, or between the team and the boxes. The wheel scrolls a list. The right button goes back.
+
+A fan project, not connected with Nintendo, Game Freak or The Pokemon Company.

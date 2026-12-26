@@ -1,0 +1,18 @@
+# leader 2 of eight is beaten, and the badge goes into the case (somebody else steps in first)
+state build/ui_kit.state
+badges
+say start
+mon 9,70,1000,250,57,58,44,56
+rt 2
+talk 7 5 3 3
+until 2500
+fight 5000
+free
+talk 7 5 3 3
+until 2500
+pic fight
+fight 5000
+badge 2
+pic over
+free
+pic end

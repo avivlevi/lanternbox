@@ -1,0 +1,4 @@
+#!/bin/zsh
+# simlock run --device ID -- COMMAND...   switches that simulator on if it is off, then runs the command
+id=$3; shift 4; xcrun simctl bootstatus $id -b >/dev/null || exit 1
+SIMLOCK_HELD=1 exec "$@"

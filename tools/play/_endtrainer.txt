@@ -1,0 +1,11 @@
+# film: a trainer is beaten, the list, Continue, and back to the walk
+state build/lass.state
+mon 19,17,120,0,33,98,158,116
+luck 5
+rt 2
+until 1500
+rec shots/film/endtrainer.mp4 1280 902
+fight 3000
+rt 1
+k _150
+rec

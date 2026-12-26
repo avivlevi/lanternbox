@@ -1,0 +1,17 @@
+# the ferry takes the champion to Navel Rock
+state build/ui_kit.state
+badges
+flag 0x84a
+flag 0x84b
+item 0x172 1
+item 0x173 1
+var 0x407e 3
+var 0x4076 5
+go 3 5 24 32
+noreplay
+k D3 _30 A3 _200
+pic talk
+mash 160 30
+pic more
+mash 160 30
+pic choices

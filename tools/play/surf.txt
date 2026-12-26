@@ -1,0 +1,15 @@
+state build/ui_kit.state
+badges
+say start
+mon 9,60,1000,150,57,15,70,19
+beside 3 0 0x10 0x15
+k A3 _120 A3 _60 A3 _60 A3 _60 A3 _200 A3 _100 A3 _200
+pic on
+k D48 _20
+pic ride
+k L32 R32
+pic ride2
+k U120 _30
+pic back
+free
+pic end

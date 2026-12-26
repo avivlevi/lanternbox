@@ -1,0 +1,14 @@
+# somebody taps through the opening and the prizes: they are shown all the same, only shorter
+state build/lass.state
+say start
+mon 19,17,120,0,33,98,158,116
+rt 2
+until 1500
+film a 12
+hurry 5000
+film
+people
+prize
+pic back
+free
+pic end
